@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
       - name: Quoted numbers against stored tables, and hashes of the frozen plans
         run: python3 tools/check_numbers.py
       - name: Recompute the main results
