@@ -1,0 +1,13 @@
+"""15_fish_ends.py -- EXPLORATORY follow-up: fishes show weak negative correlations at the widest separations. Compensation, or chromosome ends and middles behaving differently in every chromosome?"""
+import sys; sys.argv = ["x", "NONE"]; import regions as G, pandas as pd, numpy as np, warnings; warnings.filterwarnings("ignore"); src = open(G.H + "/08_axes.py").read().split("for g, k in (")[0]; exec(src); rows = []
+for g in ("fishes", "fishes_new"):
+    cur["Z"] = covs(g, 1)
+    for use in ([], ["pos"], ["pos", "rl"]):
+        cur["use"] = use; G.relative = patched if use else rel0
+        for far in (.01, .02): o, _ = C6.analyse(g, far=far, B=600); rows.append(dict(group=g, removed="+".join(use) or "nothing", distant=far, r_far=o["r_far"], lo=o["r_far_ci"][0], hi=o["r_far_ci"][1], VR=o["VR"], VR_lo=o["VR_ci"][0], VR_hi=o["VR_ci"][1])); print({a: (round(float(b), 3) if not isinstance(b, str) else b) for a, b in rows[-1].items()}, flush=True)
+    # end-end, end-middle and middle-middle pairs, same versus different chromosomes
+    G.relative = rel0; W, p, ch = C6.load(g); W = W[W.notna().mean(axis=1) > .5]; W = W.loc[:, W.notna().sum() >= min(30, .5 * len(W))]; R = rel0(W)[1]; C = R.corr(min_periods=20).values; z = cur["Z"].reindex(R.columns); q = p[p.species.isin(W.index)]; a = [c.split("|")[0] for c in R.columns]; M = q.pivot_table(index="species", columns="gene", values="chrom", aggfunc="first").reindex(columns=a).values; n = len(a); same = np.array([[0.] * n] * n); cod = pd.factorize(M.astype(str).ravel())[0].reshape(M.shape); ok = pd.notna(M)
+    for i in range(n): o = ok & ok[:, [i]]; same[i] = (o & (cod == cod[:, [i]])).sum(0) / np.maximum(o.sum(0), 1)
+    e = (z.pos < .15).values; iu = np.triu(np.ones((n, n), bool), 1) & np.isfinite(C); P = q.pivot_table(index="species", columns="gene", values="mid", aggfunc="first").reindex(columns=a).values; sep = np.array([np.nanmedian(np.where(ok & ok[:, [i]] & (cod == cod[:, [i]]), np.abs(P - P[:, [i]]), np.nan), 0) for i in range(n)]) / np.nanmedian(q.groupby(["species", "chrom"]).mid.max().groupby("species").sum())
+    for nm, m in (("end-end", e[:, None] & e[None]), ("end-middle", e[:, None] ^ e[None]), ("middle-middle", ~e[:, None] & ~e[None])): s = iu & m & (same >= .8) & (sep > .01); d = iu & m & (same <= .2); print(g, nm, "same chromosome, distant: %.3f (n %d) | different chromosomes: %.3f" % (C[s].mean(), s.sum(), C[d].mean()), flush=True); rows.append(dict(group=g, removed=nm, distant="same vs different", r_far=C[s].mean(), lo=C[d].mean()))
+pd.DataFrame(rows).to_csv(G.H + "/tables/fish_ends.csv", index=False)

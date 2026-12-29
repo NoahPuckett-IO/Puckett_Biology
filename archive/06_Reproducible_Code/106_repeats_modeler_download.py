@@ -1,0 +1,2 @@
+"""106_repeats_modeler_download.py -- 104_repeats_download.py with UCSC's repeatModeler track (a repeat library built anew for each genome). See FROZEN_PLAN_REPEATS_ADDENDUM.md. Run after loading the gene-regulation plugin's kernel."""
+_s = open("104_repeats_download.py").read(); assert _s.count('"repeatMasker"') == 1; _s = _s.replace('"repeatMasker"', '"repeatModeler"').replace("inputs/repeats_windows.csv", "inputs/repeats_windows_modeler.csv").replace("inputs/repeats_missing.json", "inputs/repeats_missing_modeler.json"); exec(compile(_s, "104 with repeatModeler", "exec"))

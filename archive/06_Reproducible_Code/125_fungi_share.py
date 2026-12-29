@@ -1,0 +1,4 @@
+"""125_fungi_share.py -- U4 of FROZEN_PLAN_FUNGI_ADDENDUM.md: the shared part of the true shift in fungi, with fit(comp(F)) of 116_components.py and 400 bootstrap samples of pairs."""
+import importlib, numpy as np, pandas as pd, warnings; warnings.filterwarnings("ignore"); C = importlib.import_module("116_components"); F = pd.read_pickle("inputs/frames_fungi.pkl"); P = C.comp(F); a, b = C.fit(P); rng = np.random.default_rng(0); B = []
+for _ in range(400): x = C.fit([P[i] for i in rng.integers(0, len(P), len(P))]); B.append(x[0] / max(x[0] + x[1], 1e-30))
+lo, hi = np.percentile(B, [2.5, 97.5]); s = a / (a + b); r = dict(pairs=len(P), shared=a, specific=b, share=s, lo=lo, hi=hi, U4_passes=bool(.15 <= s <= .75 and lo > .02)); print(r); pd.DataFrame([r]).to_csv("tables/fungi_share.csv", index=False)

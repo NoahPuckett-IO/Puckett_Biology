@@ -1,0 +1,26 @@
+"""35_figure_H.py -- figure H (where along chromosomes the shared shift lives; how the bird loss result behaves under attack), drawn only from tables/."""
+import os, numpy as np, pandas as pd, matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
+R = os.environ.get("BF", "/home/claude/Biology_Findings"); T = R + "/06_Reproducible_Code/tables/"; OUT = R + "/07_Figures_and_Visualizations/"; t = lambda n: pd.read_csv(T + n + ".csv")
+plt.rcParams.update({"font.size": 9, "axes.labelsize": 9, "axes.titlesize": 9, "legend.fontsize": 8, "xtick.labelsize": 8, "ytick.labelsize": 8, "axes.spines.top": False, "axes.spines.right": False, "legend.frameon": False, "axes.titlelocation": "left", "savefig.dpi": 400, "savefig.bbox": "tight"})
+B, O, K = "#0B6FA4", "#C8501E", "#6B6B6B"; f = plt.figure(figsize=(7.2, 5.4)); gs = f.add_gridspec(2, 2, wspace=.95, hspace=.6, width_ratios=[1.1, 1]); ax = [f.add_subplot(gs[:, 0]), f.add_subplot(gs[0, 1]), f.add_subplot(gs[1, 1])]
+nm = dict(lep="Butterflies, moths", fishes="Fishes", fishes_new="Fishes, set 2", birds="Birds", birds_new="Birds, set 2", mammals="Mammals", mammals_new="Mammals, set 2", squamates="Lizards, snakes", amphibians="Amphibians", plants="Land plants", insects="Other insects", sharks="Sharks, rays", reptiles3="Reptiles", amphibians3="Amphibians, set 2", invertebrates="Invertebrates")
+g = t("terminal_or_gradient").pivot(index="group", columns="regions", values="coordination"); d = t("dense_terminal").pivot(index="kind", columns="regions", values="coordination"); g.loc["dense"] = d.loc["between species"]; g.loc["dense_same"] = d.loc["same species"]; nm.update(dense="Dense maps, species", dense_same="Dense maps, one species")
+g = g.drop(index="invertebrates").sort_values("all"); y = np.arange(len(g))
+for i, (k, r) in enumerate(g.iterrows()): ax[0].plot([r["all"], r["drop outer 10%"]], [i, i], color=K, lw=.8)
+ax[0].plot(g["all"], y, "o", color=B, ms=4, label="All regions"); ax[0].plot(g["drop outer 10%"], y, "s", color=O, ms=4, mfc="white", label="Outer 10% removed"); ax[0].axvline(0, color=K, lw=.8); ax[0].set_yticks(y, [nm[k] for k in g.index]); ax[0].set(xlabel="Agreement between chromosomes", title="Gradient or chromosome ends?"); ax[0].legend(loc="upper center", bbox_to_anchor=(.5, -.12), ncol=2, borderpad=0, handletextpad=.2)
+w = t("terminal_windows"); w = w[(w.set == "birds") & w.window.isin(["0.0", "0.25", "0.75", "1.0"]) & w.quantity.isin(["loss", "net", "frag"])]; w["window"] = w.window.astype(float); lab = dict(loss="Loss", net="Net length", frag="Fragmentation")
+for q, c, m in (("loss", B, "o"), ("net", O, "s"), ("frag", "black", "^")): h = w[w.quantity == q].sort_values("window"); ax[1].plot(h.window, h.coordination, m + "-", color=c, ms=4.5, lw=1.1, label=lab[q])
+ax[1].axhline(0, color=K, lw=.8); ax[1].set_xticks([0, .25, .75, 1], ["0", "1/4", "3/4", "1"]); ax[1].set(xlabel="Window (position on chicken\nchromosome) minus centre", ylabel="Agreement", title="Bird alignments: one end"); ax[1].legend(loc="upper center", borderpad=0, handletextpad=.2, fontsize=7.5)
+L = t("loss_falsification").set_index("what"); M = t("loss_mechanisms").set_index("what"); rows = [("Frozen test W2", L.loc["W2 reproduced", "coordination"]), ("Without Galloanserae", M.loc["without pairs that contain Galloanserae", "coordination"]), ("Coverage at least 95%", L.loc["windows covered >= 95%", "coordination"]), ("No pseudocount", L.loc["no pseudocount, >=2 kb lost in both", "coordination"]), ("Top 3 pairs dropped", L.loc[[k for k in L.index if k.startswith("drop the 3")][0], "coordination"]), ("End windows dropped", M.loc["end windows dropped (1/4, 1/2, 3/4 only)", "coordination"])]
+y = np.arange(len(rows)); ax[2].barh(y, [r[1] for r in rows], color=[B] * 4 + [O] * 2, height=.6); ax[2].axvline(0, color=K, lw=.8); ax[2].set_yticks(y, [r[0] for r in rows]); ax[2].set_ylim(len(rows) - .5, -.5); ax[2].set(xlabel="Agreement of loss shifts", title="Attacks on the bird result")
+for q, l in zip(ax, "abc"): q.text(-.18 if l == "b" else (-.62 if l == "a" else -.75), 1.06, l, transform=q.transAxes, fontweight="bold", fontsize=11)
+# Shows: Where the shared shift lives: dot plot of chromosome agreement by group with and without the outer 10% (moths, fishes, plants remain; birds vanish); bird loss/net/fragmentation agree only at window u=1; attacks on bird loss result.
+# Changed: panels rearranged into a two-by-two layout so labels and legends do not overlap.
+# Methods:
+# 1. Panel a: agreement of precision-weighted position slopes across chromosomes (sign-flip statistic), from gene-to-gene regions, with all regions and with regions within 10% of a chromosome end removed; dense maps are Ensembl gene maps, 41 between-species and 12 same-species pairs.
+# 2. Panel b: bird alignments to chicken; for each window, its value minus the centre window, per pair and chromosome; agreement across chromosomes of loss, net length and fragmentation (number of separate alignment fills).
+# 3. Panel c: agreement of bird loss shifts under the frozen test and five exploratory variants; orange bars are the two variants under which it is no longer significant.
+f.savefig(OUT + "figure_H_where_and_attacks.png")
+import builtins; chk = getattr(builtins, "CHECK", None)
+if chk: chk(f, OUT + "figure_H_where_and_attacks.png")
+plt.close(f)

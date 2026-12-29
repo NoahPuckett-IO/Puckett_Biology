@@ -1,0 +1,17 @@
+"""136_share_model.py -- the model-based shared part (116) under other specifications, with 1,000 bootstrap samples instead of 60 (audit, point 1). Vectorised likelihood.
+Versions: base (mean zero: which species of a pair comes first is arbitrary, so the mean shift over pairs is zero by construction); a free mean; variances NOT scaled by the pair's regional variance; sampling variances inflated by a factor estimated from the data per group; by block jackknife (130). Pooled by random effects on the raw and on the logit scale."""
+import importlib, numpy as np, pandas as pd, scipy.optimize as so, warnings; warnings.filterwarnings("ignore"); C = importlib.import_module("116_components"); FR = {**C.FR, **C.NW}; rng = np.random.default_rng(0)
+def fit(P, mean=False, ff=False):
+    y = np.concatenate([p[0] for p in P]); v = np.concatenate([p[1] for p in P]); n = np.array([len(p[0]) for p in P]); ix = np.repeat(np.arange(len(P)), n); ag = lambda x: np.bincount(ix, weights=x, minlength=len(P))
+    def cost(t):
+        a, b = np.exp(np.clip(t[:2], -20, 8)); f = np.exp(np.clip(t[2], -1, 1.6)) if ff else 1.; w = 1 / (b + v * f); W = ag(w); h = 1 + a * W
+        if mean: s1 = ag(w); sy = ag(w * y); m = ((sy / h).sum()) / ((s1 / h).sum()); z = y - m; extra = np.log((s1 / h).sum())
+        else: z = y; extra = 0.
+        return np.log(h).sum() - np.log(w).sum() + w @ (z * z) - a * ((ag(w * z) ** 2) / h).sum() + extra
+    r = min((so.minimize(cost, s + ([.3] if ff else []), method="Nelder-Mead", options=dict(maxiter=500, xatol=1e-3, fatol=1e-4)) for s in ([-2., -2.], [-4., -1.], [-1., -4.])), key=lambda r: r.fun); e = np.exp(np.clip(r.x[:2], -20, 8)); return e[0] / e.sum()
+def pool(y, lo, hi):
+    v = ((hi - lo) / 3.92) ** 2; w = 1 / v; m = np.average(y, weights=w); Q = w @ (y - m) ** 2; t = max(0, (Q - len(y) + 1) / (w.sum() - w @ w / w.sum())); w = 1 / (v + t); s = 1 / np.sqrt(w.sum()); m = np.average(y, weights=w); return m, m - 1.96 * s, m + 1.96 * s
+jk = pd.read_csv("tables/noise_factor.csv").set_index("group").jackknife_factor; rows = []
+for g, F in FR.items():
+    P0 = C.comp(F); sc = [(x / np.sqrt(s), v / s) for x, v, s in P0]; raw = [(x / np.sqrt(np.median([q[2] for q in P0])), v / np.median([q[2] for q in P0])) for x, v, s in P0]; kj = jk.get(g, np.nan); bs = np.array([fit([sc[i] for i in rng.integers(0, len(sc), len(sc))]) for _ in range(1000 if g != "lep" else 400)]); r = dict(group=g, pairs=len(sc), base=fit(sc), lo=np.percentile(bs, 2.5), hi=np.percentile(bs, 97.5), free_mean=fit(sc, mean=True), unscaled=fit(raw), noise_factor_free=fit(sc, ff=True), noise_jackknife=fit([(x, v * kj) for x, v in sc]) if np.isfinite(kj) else np.nan); rows.append(r); print({a: round(float(b), 3) if not isinstance(b, str) else b for a, b in r.items()}, flush=True)
+D = pd.DataFrame(rows); D.to_csv("tables/share_models.csv", index=False); m = pool(D.base, D.lo, D.hi); lg = lambda p: np.log(p / (1 - p)); cl = lambda p: p.clip(.02, .98); z = pool(lg(cl(D.base)), lg(cl(D.lo)), lg(cl(D.hi))); ex = lambda q: 1 / (1 + np.exp(-np.array(q))); out = [dict(version="base, 1000 bootstraps", share=m[0], lo=m[1], hi=m[2]), dict(version="base, logit scale", share=ex(z[0]), lo=ex(z[1]), hi=ex(z[2]))] + [dict(version=c + ", median over groups", share=D[c].median(), lo=D[c].quantile(.25), hi=D[c].quantile(.75)) for c in ("base", "free_mean", "unscaled", "noise_factor_free", "noise_jackknife")]; print(pd.DataFrame(out).round(3).to_string()); pd.DataFrame(out).to_csv("tables/share_models_pooled.csv", index=False)

@@ -1,0 +1,11 @@
+{
+ "Perca flavescens": "HttpError: GET https://api.genome.ucsc.edu/getData/track?genome=GCF_004354835.1&track=repeatMasker&chrom=chr1&start=1317428&end=1357428&maxItemsOutput=5000 -> HTTP 400: '{ \"downloadTime\": \"2026:12:20T15:24:21Z\",",
+ "Perca fluviatilis": "HttpError: GET https://api.genome.ucsc.edu/getData/track?genome=GCF_010015445.1&track=repeatMasker&chrom=chr1&start=1441723&end=1481723&maxItemsOutput=5000 -> HTTP 400: '{ \"downloadTime\": \"2026:12:20T15:24:23Z\",",
+ "Etheostoma cragini": "HttpError: GET https://api.genome.ucsc.edu/getData/track?genome=GCF_013103735.1&track=repeatMasker&chrom=chr1&start=1014099&end=1054099&maxItemsOutput=5000 -> HTTP 400: '{ \"downloadTime\": \"2026:12:20T15:24:25Z\",",
+ "Etheostoma spectabile": "HttpError: GET https://api.genome.ucsc.edu/getData/track?genome=GCF_008692095.1&track=repeatMasker&chrom=chr5&start=1144188&end=1184188&maxItemsOutput=5000 -> HTTP 400: '{ \"downloadTime\": \"2026:12:20T15:24:27Z\",",
+ "Gasterosteus aculeatus": "HttpError: GET https://api.genome.ucsc.edu/getData/track?genome=GCF_964276395.1&track=repeatMasker&chrom=chr4&start=1064758&end=1104758&maxItemsOutput=5000 -> HTTP 400: '{ \"downloadTime\": \"2026:12:20T15:24:29Z\",",
+ "Gobio gobio": "HttpError: GET https://api.genome.ucsc.edu/getData/track?genome=GCF_949357685.1&track=repeatMasker&chrom=chr1&start=2599954&end=2639954&maxItemsOutput=5000 -> HTTP 400: '{ \"downloadTime\": \"2026:12:20T15:25:20Z\",",
+ "Echeneis naucrates": "HttpError: GET https://api.genome.ucsc.edu/getData/track?genome=GCF_900963305.2&track=repeatMasker&chrom=chr3&start=821764&end=861764&maxItemsOutput=5000 -> HTTP 400: '{ \"downloadTime\": \"2026:12:20T15:37:49Z\", \"",
+ "Pleurodeles waltl": "NetworkRefused: UCSC Genome Browser is reachable, but not with this request: api.genome.ucsc.edu answered 403 in the words of a network's proxy that accepts only the requests a plugin lists (X-Proxy-Error: 'request b",
+ "Triturus cristatus": "HttpError: GET https://api.genome.ucsc.edu/getData/track?genome=GCF_964204655.1&track=repeatMasker&chrom=chr6&start=58500174&end=58540174&maxItemsOutput=5000 -> HTTP 400: '{ \"downloadTime\": \"2026:12:20T16:08:59Z"
+}

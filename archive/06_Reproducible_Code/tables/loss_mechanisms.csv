@@ -1,0 +1,10 @@
+step,what,value,null_mean,p,trimmed,frac_trimmed_below_observed,pairs,chromosomes,coordination,lo,hi,null_sd
+1,coordination after dropping top 3 pairs; null = same trimming of sign-flipped data,0.012773432592116489,-0.02388203402288207,0.007998400319936013,,,,,,,,
+1,"one-factor model, heavy-tailed pair effects: full / trimmed coordination (medians)",0.03662149812170371,,,-0.0043572824638608235,0.803,,,,,,
+2,without pairs that contain Galloanserae,,,0.027697230276972302,,,24.0,16.0,0.03658517564854195,-0.0005749445827074105,0.08268909124677909,0.017413401814938764
+2,pair contribution against tree distance to chicken (Spearman),-0.13846153846153844,,0.4999579295724528,,,,,,,,
+M1,|shift| (scaled within pair) against chromosome length (Spearman),0.03498639567933638,,0.47667782261805813,,,,,,,,
+M1,8 largest chromosomes,,,0.07219278072192781,,,26.0,8.0,0.04985098082818619,-0.02090856591099809,0.13107312008706626,0.03272955464992326
+M1,8 smallest chromosomes,,,0.2648735126487351,,,26.0,8.0,0.019728881702664427,-0.04280421400935026,0.08583433900226875,0.033198835863434854
+M3,"end windows dropped (1/4, 1/2, 3/4 only)",,,0.45445455454454553,,,26.0,16.0,0.0009141281544568406,-0.03215443334839295,0.04305115734500019,0.01671403562324883
+M5,pair mean loss shift against log body-mass ratio (Pearson),-0.38893408442303234,,0.05466285490859253,,,25.0,,,,,

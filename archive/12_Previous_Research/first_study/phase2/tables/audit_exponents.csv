@@ -1,0 +1,2161 @@
+draw,half,group,definition,filtered,loss,p,n
+0,explore,All,mean,True,median,0.7583881267820111,798
+0,explore,All,mean,True,gamma,0.3719815322649025,798
+0,explore,Lepidoptera,mean,True,median,1.179915665936437,212
+0,explore,Plants,mean,True,median,1.312184451523713,227
+0,explore,Other animals,mean,True,median,1.4228962411927326,73
+0,explore,Other insects,mean,True,median,0.19389129040334574,91
+0,explore,Fungi,mean,True,median,5.601581797485399e-06,43
+0,explore,Vertebrates,mean,True,median,1.3283189011360998,143
+0,explore,All,mean,False,median,0.7880703861717564,805
+0,explore,All,mean,False,gamma,4.222133311872726,805
+0,explore,All,total,True,median,0.8792936523748741,798
+0,explore,All,total,True,gamma,4.778380721924894,798
+0,explore,All,median,True,median,0.8401562101349627,797
+0,explore,All,median,True,gamma,0.35921673924385805,797
+0,explore,All,split,True,median,0.7838143193349987,798
+0,explore,All,split,True,gamma,0.763785900782737,798
+0,explore,All,trim,True,median,0.8356916107917409,798
+0,explore,All,trim,True,gamma,0.6449673260237501,798
+0,confirm,All,mean,True,median,0.6465318011944801,849
+0,confirm,All,mean,True,gamma,0.916308301181349,849
+0,confirm,Lepidoptera,mean,True,median,2.2537311525688475,232
+0,confirm,Plants,mean,True,median,0.560407469685692,256
+0,confirm,Other animals,mean,True,median,0.625651701836215,63
+0,confirm,Other insects,mean,True,median,3.1485001655364497,87
+0,confirm,Fungi,mean,True,median,0.9189967241650469,45
+0,confirm,Vertebrates,mean,True,median,1.257827158895235,157
+0,confirm,All,mean,False,median,0.6675449035189668,855
+0,confirm,All,mean,False,gamma,0.711479290269023,855
+0,confirm,All,total,True,median,0.7280167594650507,849
+0,confirm,All,total,True,gamma,0.46335974249916057,849
+0,confirm,All,median,True,median,0.7321335101119455,849
+0,confirm,All,median,True,gamma,0.8683214349700272,849
+0,confirm,All,split,True,median,0.876579887655658,849
+0,confirm,All,split,True,gamma,0.7827573277257099,849
+0,confirm,All,trim,True,median,0.7016289589506207,849
+0,confirm,All,trim,True,gamma,0.7814109463203888,849
+1,explore,All,mean,True,median,0.42416421573496965,798
+1,explore,All,mean,True,gamma,0.5362099563061904,798
+1,explore,Lepidoptera,mean,True,median,1.3026339204287307,212
+1,explore,Plants,mean,True,median,1.0780007582478104,228
+1,explore,Other animals,mean,True,median,1.1923282154088206,73
+1,explore,Other insects,mean,True,median,0.23539683725857208,91
+1,explore,Fungi,mean,True,median,0.16720798883475238,42
+1,explore,Vertebrates,mean,True,median,1.3197532876597442,143
+1,explore,All,mean,False,median,0.4506875452207082,805
+1,explore,All,mean,False,gamma,0.7518404177357315,805
+1,explore,All,total,True,median,0.9191240361010035,798
+1,explore,All,total,True,gamma,4.012154907577787,798
+1,explore,All,median,True,median,0.4952938682056194,797
+1,explore,All,median,True,gamma,0.4628844565290423,797
+1,explore,All,split,True,median,0.47350236826008024,798
+1,explore,All,split,True,gamma,0.41941156937494317,798
+1,explore,All,trim,True,median,0.7471396547023154,798
+1,explore,All,trim,True,gamma,0.619035998148593,798
+1,confirm,All,mean,True,median,0.6505881955211035,847
+1,confirm,All,mean,True,gamma,0.7022855800290658,847
+1,confirm,Lepidoptera,mean,True,median,1.4126870162121048,232
+1,confirm,Plants,mean,True,median,0.7308607642415922,256
+1,confirm,Other animals,mean,True,median,0.3674885520741633,63
+1,confirm,Other insects,mean,True,median,2.9672870170606984,86
+1,confirm,Fungi,mean,True,median,1.1504221086905762,45
+1,confirm,Vertebrates,mean,True,median,0.9858749414147886,156
+1,confirm,All,mean,False,median,0.6849368106685232,856
+1,confirm,All,mean,False,gamma,1.7475426720904284,856
+1,confirm,All,total,True,median,0.518505635020191,847
+1,confirm,All,total,True,gamma,0.5504668667546713,847
+1,confirm,All,median,True,median,0.6186821478987035,847
+1,confirm,All,median,True,gamma,0.48278559442181945,847
+1,confirm,All,split,True,median,0.6063308565737378,847
+1,confirm,All,split,True,gamma,0.5656307076399842,847
+1,confirm,All,trim,True,median,0.7053684838464594,847
+1,confirm,All,trim,True,gamma,0.6841957161829872,847
+2,explore,All,mean,True,median,0.4361161271970553,795
+2,explore,All,mean,True,gamma,0.3238171836432391,795
+2,explore,Lepidoptera,mean,True,median,1.2011994131940587,212
+2,explore,Plants,mean,True,median,1.0342025009427906,227
+2,explore,Other animals,mean,True,median,1.4253920710031218,73
+2,explore,Other insects,mean,True,median,0.23269837401471302,91
+2,explore,Fungi,mean,True,median,0.1321302283338123,41
+2,explore,Vertebrates,mean,True,median,1.7652351384606115,142
+2,explore,All,mean,False,median,0.46232572298364727,805
+2,explore,All,mean,False,gamma,1.1384095506798069,805
+2,explore,All,total,True,median,0.40514973080115235,795
+2,explore,All,total,True,gamma,3.2185509491292756,795
+2,explore,All,median,True,median,0.7322951428330412,794
+2,explore,All,median,True,gamma,0.32413630661088194,794
+2,explore,All,split,True,median,0.6755787275791711,795
+2,explore,All,split,True,gamma,0.6923011189435463,795
+2,explore,All,trim,True,median,0.643633679436732,795
+2,explore,All,trim,True,gamma,0.6912151795403533,795
+2,confirm,All,mean,True,median,0.7795655981187428,848
+2,confirm,All,mean,True,gamma,0.6220935980960401,848
+2,confirm,Lepidoptera,mean,True,median,1.7425103546181195,232
+2,confirm,Plants,mean,True,median,0.84873421997366,256
+2,confirm,Other animals,mean,True,median,0.5012394368335756,63
+2,confirm,Other insects,mean,True,median,2.220121644975599,86
+2,confirm,Fungi,mean,True,median,1.2403449473716655,45
+2,confirm,Vertebrates,mean,True,median,2.057351397111764,157
+2,confirm,All,mean,False,median,0.8577878665512245,856
+2,confirm,All,mean,False,gamma,1.4928182051793522,856
+2,confirm,All,total,True,median,0.7485414244935666,848
+2,confirm,All,total,True,gamma,0.42020087473777384,848
+2,confirm,All,median,True,median,0.5608073153558819,848
+2,confirm,All,median,True,gamma,0.521172488880576,848
+2,confirm,All,split,True,median,0.457033179824482,848
+2,confirm,All,split,True,gamma,0.5930898576253365,848
+2,confirm,All,trim,True,median,0.5576375208854657,848
+2,confirm,All,trim,True,gamma,0.6161745175825646,848
+3,explore,All,mean,True,median,0.4658859781254751,798
+3,explore,All,mean,True,gamma,0.3529227549862684,798
+3,explore,Lepidoptera,mean,True,median,1.199127170809576,212
+3,explore,Plants,mean,True,median,0.810265630666601,227
+3,explore,Other animals,mean,True,median,1.448200941772265,73
+3,explore,Other insects,mean,True,median,0.1381477739407915,91
+3,explore,Fungi,mean,True,median,0.23642757326714628,43
+3,explore,Vertebrates,mean,True,median,1.6833237132248668,143
+3,explore,All,mean,False,median,0.47673316390041753,805
+3,explore,All,mean,False,gamma,1.1845924494723667,805
+3,explore,All,total,True,median,0.7839606730292163,798
+3,explore,All,total,True,gamma,4.570799654670312,798
+3,explore,All,median,True,median,0.8435990724325091,797
+3,explore,All,median,True,gamma,0.37708010040719686,797
+3,explore,All,split,True,median,0.8009800706627559,798
+3,explore,All,split,True,gamma,0.7563398639570911,798
+3,explore,All,trim,True,median,0.8087112373311048,798
+3,explore,All,trim,True,gamma,0.7116779371491408,798
+3,confirm,All,mean,True,median,0.5379513904293215,848
+3,confirm,All,mean,True,gamma,0.41107117634728313,848
+3,confirm,Lepidoptera,mean,True,median,1.3655018079195895,232
+3,confirm,Plants,mean,True,median,0.5322641561385872,256
+3,confirm,Other animals,mean,True,median,0.369617406697548,64
+3,confirm,Other insects,mean,True,median,2.5162858061294444,86
+3,confirm,Fungi,mean,True,median,0.9909269224383255,45
+3,confirm,Vertebrates,mean,True,median,1.439692353945263,156
+3,confirm,All,mean,False,median,0.5617282899395354,855
+3,confirm,All,mean,False,gamma,2.2691979364172314,855
+3,confirm,All,total,True,median,0.49215220207415367,848
+3,confirm,All,total,True,gamma,0.2432155168705905,848
+3,confirm,All,median,True,median,0.5326325409437974,848
+3,confirm,All,median,True,gamma,0.5725815439511037,848
+3,confirm,All,split,True,median,0.7520598620424943,848
+3,confirm,All,split,True,gamma,0.8632690607982676,848
+3,confirm,All,trim,True,median,0.5935602497395008,848
+3,confirm,All,trim,True,gamma,0.747797699771933,848
+4,explore,All,mean,True,median,0.4551799247294561,796
+4,explore,All,mean,True,gamma,0.3353546426781425,796
+4,explore,Lepidoptera,mean,True,median,1.012329895253029,212
+4,explore,Plants,mean,True,median,0.951182522094901,227
+4,explore,Other animals,mean,True,median,1.4038280964074779,73
+4,explore,Other insects,mean,True,median,0.15929111930452305,91
+4,explore,Fungi,mean,True,median,0.5508622697449355,42
+4,explore,Vertebrates,mean,True,median,0.9402779559507488,142
+4,explore,All,mean,False,median,0.46863557293128033,805
+4,explore,All,mean,False,gamma,0.5471338734356995,805
+4,explore,All,total,True,median,0.8269824862471361,796
+4,explore,All,total,True,gamma,2.6709956828862653,796
+4,explore,All,median,True,median,0.8233714764781541,795
+4,explore,All,median,True,gamma,0.41975591245439325,795
+4,explore,All,split,True,median,0.6182243302449864,796
+4,explore,All,split,True,gamma,0.6272219384783685,796
+4,explore,All,trim,True,median,0.791248269593554,796
+4,explore,All,trim,True,gamma,0.5655217596137433,796
+4,confirm,All,mean,True,median,0.5718489298443313,848
+4,confirm,All,mean,True,gamma,0.5107275693633467,848
+4,confirm,Lepidoptera,mean,True,median,0.5063176583670393,232
+4,confirm,Plants,mean,True,median,0.6048538639336449,256
+4,confirm,Other animals,mean,True,median,0.4556684494152558,63
+4,confirm,Other insects,mean,True,median,1.2614297254946791,86
+4,confirm,Fungi,mean,True,median,1.7068034732996606,45
+4,confirm,Vertebrates,mean,True,median,1.163335869930255,157
+4,confirm,All,mean,False,median,0.5910835942793612,855
+4,confirm,All,mean,False,gamma,1.1053773234805553,855
+4,confirm,All,total,True,median,0.5756745258960465,848
+4,confirm,All,total,True,gamma,0.6309115152969196,848
+4,confirm,All,median,True,median,0.546455938820086,848
+4,confirm,All,median,True,gamma,0.5419355744799804,848
+4,confirm,All,split,True,median,0.71748951079564,848
+4,confirm,All,split,True,gamma,0.7312754437717963,848
+4,confirm,All,trim,True,median,0.5906733492178846,848
+4,confirm,All,trim,True,gamma,0.7600510205299262,848
+5,explore,All,mean,True,median,0.47465929562908676,797
+5,explore,All,mean,True,gamma,0.3284718768671086,797
+5,explore,Lepidoptera,mean,True,median,1.2790888245112306,212
+5,explore,Plants,mean,True,median,0.9331578404879028,227
+5,explore,Other animals,mean,True,median,1.2766796221334833,73
+5,explore,Other insects,mean,True,median,0.1553115569665008,91
+5,explore,Fungi,mean,True,median,0.0964996375255617,42
+5,explore,Vertebrates,mean,True,median,1.3343493130529533,143
+5,explore,All,mean,False,median,0.4782035616662576,805
+5,explore,All,mean,False,gamma,3.0849160441061323,805
+5,explore,All,total,True,median,0.4241697895997927,797
+5,explore,All,total,True,gamma,2.380263361511804,797
+5,explore,All,median,True,median,0.4945572081793881,796
+5,explore,All,median,True,gamma,0.29456390654995074,796
+5,explore,All,split,True,median,0.5692405911429281,797
+5,explore,All,split,True,gamma,0.33641678691008525,797
+5,explore,All,trim,True,median,0.44356540202692446,797
+5,explore,All,trim,True,gamma,0.455976724311257,797
+5,confirm,All,mean,True,median,0.5756844168169205,847
+5,confirm,All,mean,True,gamma,0.6948266409201971,847
+5,confirm,Lepidoptera,mean,True,median,0.5288852727238738,232
+5,confirm,Plants,mean,True,median,0.5247262091413779,256
+5,confirm,Other animals,mean,True,median,0.4212440748202667,63
+5,confirm,Other insects,mean,True,median,2.8103756444005157,86
+5,confirm,Fungi,mean,True,median,0.9439067033255192,45
+5,confirm,Vertebrates,mean,True,median,2.6020756298602485,156
+5,confirm,All,mean,False,median,0.591039295602253,855
+5,confirm,All,mean,False,gamma,1.1398008609917838,855
+5,confirm,All,total,True,median,0.5402105896025969,847
+5,confirm,All,total,True,gamma,0.35379130241387974,847
+5,confirm,All,median,True,median,0.6531764483772119,847
+5,confirm,All,median,True,gamma,0.7320553494992786,847
+5,confirm,All,split,True,median,0.6079179048054507,847
+5,confirm,All,split,True,gamma,0.7318439243839471,847
+5,confirm,All,trim,True,median,0.6066596687007338,847
+5,confirm,All,trim,True,gamma,0.827782364259746,847
+6,explore,All,mean,True,median,0.4760123139449351,798
+6,explore,All,mean,True,gamma,0.384712484122982,798
+6,explore,Lepidoptera,mean,True,median,1.0958923380781354,212
+6,explore,Plants,mean,True,median,0.8416652196545726,227
+6,explore,Other animals,mean,True,median,1.302445143945088,73
+6,explore,Other insects,mean,True,median,0.14257742869169857,91
+6,explore,Fungi,mean,True,median,0.3222351812720224,43
+6,explore,Vertebrates,mean,True,median,1.1072858835728392,143
+6,explore,All,mean,False,median,0.4782602255644449,805
+6,explore,All,mean,False,gamma,4.213292218787268,805
+6,explore,All,total,True,median,0.752180446408174,798
+6,explore,All,total,True,gamma,3.6115567740936747,798
+6,explore,All,median,True,median,0.5871977830420875,797
+6,explore,All,median,True,gamma,0.3669981234467416,797
+6,explore,All,split,True,median,0.6203017198286669,798
+6,explore,All,split,True,gamma,0.5342709986352079,798
+6,explore,All,trim,True,median,0.7198682093405682,798
+6,explore,All,trim,True,gamma,0.5376309934712769,798
+6,confirm,All,mean,True,median,0.5968604353476851,849
+6,confirm,All,mean,True,gamma,0.555539644869717,849
+6,confirm,Lepidoptera,mean,True,median,1.4899495867945862,232
+6,confirm,Plants,mean,True,median,0.6835849852933695,256
+6,confirm,Other animals,mean,True,median,0.2931862433738805,64
+6,confirm,Other insects,mean,True,median,0.6791176572750126,86
+6,confirm,Fungi,mean,True,median,1.0487018933752543,45
+6,confirm,Vertebrates,mean,True,median,1.5797393056072844,157
+6,confirm,All,mean,False,median,0.6076648603038497,856
+6,confirm,All,mean,False,gamma,1.0387578580445236,856
+6,confirm,All,total,True,median,0.5855402219745649,849
+6,confirm,All,total,True,gamma,0.4006445246184623,849
+6,confirm,All,median,True,median,0.5183128672971962,849
+6,confirm,All,median,True,gamma,0.5462705964094826,849
+6,confirm,All,split,True,median,0.5989192156288885,849
+6,confirm,All,split,True,gamma,0.8521381622868193,849
+6,confirm,All,trim,True,median,0.6318134417892176,849
+6,confirm,All,trim,True,gamma,0.7375204064453307,849
+7,explore,All,mean,True,median,0.7867707072479833,797
+7,explore,All,mean,True,gamma,0.5744900609169866,797
+7,explore,Lepidoptera,mean,True,median,1.3259839878777402,212
+7,explore,Plants,mean,True,median,0.8437895026021937,228
+7,explore,Other animals,mean,True,median,1.2981988211085391,73
+7,explore,Other insects,mean,True,median,0.1821600388328601,91
+7,explore,Fungi,mean,True,median,0.35172910702123644,42
+7,explore,Vertebrates,mean,True,median,0.8968874483628712,142
+7,explore,All,mean,False,median,0.8158736785500722,805
+7,explore,All,mean,False,gamma,0.5420523821149472,805
+7,explore,All,total,True,median,0.9208263006729059,797
+7,explore,All,total,True,gamma,2.102795355658712,797
+7,explore,All,median,True,median,0.7954482393338893,796
+7,explore,All,median,True,gamma,0.3262966445346991,796
+7,explore,All,split,True,median,0.8589557232136014,797
+7,explore,All,split,True,gamma,0.4766174930550606,797
+7,explore,All,trim,True,median,0.8335791708970439,797
+7,explore,All,trim,True,gamma,0.7286407490448567,797
+7,confirm,All,mean,True,median,0.6806514839008321,851
+7,confirm,All,mean,True,gamma,0.49328384575346435,851
+7,confirm,Lepidoptera,mean,True,median,2.333434396781185,232
+7,confirm,Plants,mean,True,median,0.8056939179969338,256
+7,confirm,Other animals,mean,True,median,0.36737876542010306,64
+7,confirm,Other insects,mean,True,median,1.29625220451972,88
+7,confirm,Fungi,mean,True,median,0.8711883620108811,45
+7,confirm,Vertebrates,mean,True,median,2.455760502007531,157
+7,confirm,All,mean,False,median,0.7283100924587229,856
+7,confirm,All,mean,False,gamma,0.8528964653052478,856
+7,confirm,All,total,True,median,0.7958377656856014,851
+7,confirm,All,total,True,gamma,0.3742566208128646,851
+7,confirm,All,median,True,median,0.6813569204054023,851
+7,confirm,All,median,True,gamma,0.6034783378267963,851
+7,confirm,All,split,True,median,0.8354868341089887,851
+7,confirm,All,split,True,gamma,0.759624123184111,851
+7,confirm,All,trim,True,median,0.5538805206601854,851
+7,confirm,All,trim,True,gamma,0.5633773950970039,851
+8,explore,All,mean,True,median,0.8026161344078128,796
+8,explore,All,mean,True,gamma,0.3144352119729779,796
+8,explore,Lepidoptera,mean,True,median,1.3578403086285122,212
+8,explore,Plants,mean,True,median,0.947689804388348,227
+8,explore,Other animals,mean,True,median,1.625190474918513,73
+8,explore,Other insects,mean,True,median,0.21456392581806924,91
+8,explore,Fungi,mean,True,median,0.03103485003237273,42
+8,explore,Vertebrates,mean,True,median,1.0866186639069995,142
+8,explore,All,mean,False,median,0.8857084685959199,805
+8,explore,All,mean,False,gamma,3.4336053535622657,805
+8,explore,All,total,True,median,0.984158762922225,796
+8,explore,All,total,True,gamma,2.558228104500484,796
+8,explore,All,median,True,median,0.4456327058201085,795
+8,explore,All,median,True,gamma,0.3676403590279214,795
+8,explore,All,split,True,median,0.5948883433775013,796
+8,explore,All,split,True,gamma,0.44295197499350003,796
+8,explore,All,trim,True,median,0.8020877397011601,796
+8,explore,All,trim,True,gamma,0.31239793982121533,796
+8,confirm,All,mean,True,median,0.5140429499036624,848
+8,confirm,All,mean,True,gamma,0.7922443759528665,848
+8,confirm,Lepidoptera,mean,True,median,0.6891384964463173,232
+8,confirm,Plants,mean,True,median,0.629117306266447,256
+8,confirm,Other animals,mean,True,median,0.4555569376431511,63
+8,confirm,Other insects,mean,True,median,1.208845203042932,86
+8,confirm,Fungi,mean,True,median,1.1964941737120516,45
+8,confirm,Vertebrates,mean,True,median,1.2437564602718043,157
+8,confirm,All,mean,False,median,0.5958687052849988,856
+8,confirm,All,mean,False,gamma,1.9653934416131578,856
+8,confirm,All,total,True,median,0.4842003233994374,848
+8,confirm,All,total,True,gamma,0.3519365011989677,848
+8,confirm,All,median,True,median,0.6024848313149821,848
+8,confirm,All,median,True,gamma,0.6417228562734374,848
+8,confirm,All,split,True,median,0.7090003702444186,848
+8,confirm,All,split,True,gamma,0.7122335804406702,848
+8,confirm,All,trim,True,median,0.6791633233266491,848
+8,confirm,All,trim,True,gamma,0.7285924093679302,848
+9,explore,All,mean,True,median,0.8591883569254203,798
+9,explore,All,mean,True,gamma,0.35051570219018335,798
+9,explore,Lepidoptera,mean,True,median,1.8128997195435514,212
+9,explore,Plants,mean,True,median,1.135811235948079,228
+9,explore,Other animals,mean,True,median,1.368180575451866,73
+9,explore,Other insects,mean,True,median,0.3026125186932101,91
+9,explore,Fungi,mean,True,median,0.04856630841771781,42
+9,explore,Vertebrates,mean,True,median,1.7025961682303143,143
+9,explore,All,mean,False,median,0.8743176318229384,805
+9,explore,All,mean,False,gamma,0.6500021665405993,805
+9,explore,All,total,True,median,1.1366040924316618,798
+9,explore,All,total,True,gamma,3.3295289212351142,798
+9,explore,All,median,True,median,0.4660205193471624,797
+9,explore,All,median,True,gamma,0.3861950633608716,797
+9,explore,All,split,True,median,0.8799965021307311,798
+9,explore,All,split,True,gamma,0.6462626447933746,798
+9,explore,All,trim,True,median,0.853218792076577,798
+9,explore,All,trim,True,gamma,0.6928980678383867,798
+9,confirm,All,mean,True,median,0.7839854195402909,847
+9,confirm,All,mean,True,gamma,0.7664966420005386,847
+9,confirm,Lepidoptera,mean,True,median,1.0878042296940609,232
+9,confirm,Plants,mean,True,median,0.72016789651628,256
+9,confirm,Other animals,mean,True,median,0.4521951856897765,63
+9,confirm,Other insects,mean,True,median,4.0407798925172855,86
+9,confirm,Fungi,mean,True,median,1.1807491809478772,45
+9,confirm,Vertebrates,mean,True,median,2.116217913287046,156
+9,confirm,All,mean,False,median,0.9389002370555714,855
+9,confirm,All,mean,False,gamma,2.3017692919466417,855
+9,confirm,All,total,True,median,0.8125777018847803,847
+9,confirm,All,total,True,gamma,0.39751254063262764,847
+9,confirm,All,median,True,median,0.5529862330611014,847
+9,confirm,All,median,True,gamma,0.5713642427629875,847
+9,confirm,All,split,True,median,0.783180743294341,847
+9,confirm,All,split,True,gamma,0.8517227693664916,847
+9,confirm,All,trim,True,median,0.6614472120592421,847
+9,confirm,All,trim,True,gamma,0.6325425556035774,847
+10,explore,All,mean,True,median,0.41707420917322585,797
+10,explore,All,mean,True,gamma,0.5111604402274457,797
+10,explore,Lepidoptera,mean,True,median,1.6293739841118606,212
+10,explore,Plants,mean,True,median,0.9058611314452534,227
+10,explore,Other animals,mean,True,median,1.479114402587435,73
+10,explore,Other insects,mean,True,median,0.10216414675358969,91
+10,explore,Fungi,mean,True,median,0.2112917799973994,42
+10,explore,Vertebrates,mean,True,median,1.6297900384915744,143
+10,explore,All,mean,False,median,0.630063265149157,805
+10,explore,All,mean,False,gamma,3.9190753068506217,805
+10,explore,All,total,True,median,0.8103496871128363,797
+10,explore,All,total,True,gamma,5.629589612057679,797
+10,explore,All,median,True,median,0.47084194444194294,796
+10,explore,All,median,True,gamma,0.4231577847394047,796
+10,explore,All,split,True,median,0.6195196830779776,797
+10,explore,All,split,True,gamma,0.4016101236405799,797
+10,explore,All,trim,True,median,0.6442451758177468,797
+10,explore,All,trim,True,gamma,0.56267665250737,797
+10,confirm,All,mean,True,median,0.586490592797178,848
+10,confirm,All,mean,True,gamma,0.7999039048520117,848
+10,confirm,Lepidoptera,mean,True,median,0.46607989721863147,232
+10,confirm,Plants,mean,True,median,0.5916994732939651,256
+10,confirm,Other animals,mean,True,median,0.4357088856179882,64
+10,confirm,Other insects,mean,True,median,1.833817786468541,86
+10,confirm,Fungi,mean,True,median,1.183143750048798,45
+10,confirm,Vertebrates,mean,True,median,1.0539686895195008,156
+10,confirm,All,mean,False,median,0.672892162688606,856
+10,confirm,All,mean,False,gamma,2.0661424629104532,856
+10,confirm,All,total,True,median,0.6029523051289063,848
+10,confirm,All,total,True,gamma,0.7160606105563369,848
+10,confirm,All,median,True,median,0.5457771627823593,848
+10,confirm,All,median,True,gamma,0.6520375264997247,848
+10,confirm,All,split,True,median,0.9152654295809781,848
+10,confirm,All,split,True,gamma,0.8209456115186805,848
+10,confirm,All,trim,True,median,0.5678003584334608,848
+10,confirm,All,trim,True,gamma,0.7959646301189837,848
+11,explore,All,mean,True,median,0.8153463915618934,795
+11,explore,All,mean,True,gamma,0.49524842692443544,795
+11,explore,Lepidoptera,mean,True,median,1.1505078909165183,212
+11,explore,Plants,mean,True,median,0.7904773527874267,227
+11,explore,Other animals,mean,True,median,1.5059195462587063,73
+11,explore,Other insects,mean,True,median,0.3131366460028328,91
+11,explore,Fungi,mean,True,median,0.1286631623354254,41
+11,explore,Vertebrates,mean,True,median,1.4960418518932483,142
+11,explore,All,mean,False,median,0.7838089048442032,805
+11,explore,All,mean,False,gamma,3.2137353080878897,805
+11,explore,All,total,True,median,0.7174613017309661,795
+11,explore,All,total,True,gamma,4.120399312488311,795
+11,explore,All,median,True,median,0.6739671438870496,794
+11,explore,All,median,True,gamma,0.31043080654842803,794
+11,explore,All,split,True,median,0.7897521179874228,795
+11,explore,All,split,True,gamma,0.6728330520273411,795
+11,explore,All,trim,True,median,0.7491708700282692,795
+11,explore,All,trim,True,gamma,0.6312853621238603,795
+11,confirm,All,mean,True,median,0.6158871339676163,849
+11,confirm,All,mean,True,gamma,0.8301576507228433,849
+11,confirm,Lepidoptera,mean,True,median,1.164558694039331,232
+11,confirm,Plants,mean,True,median,0.7690539283227529,257
+11,confirm,Other animals,mean,True,median,0.19633103612009833,64
+11,confirm,Other insects,mean,True,median,0.5124263306210156,86
+11,confirm,Fungi,mean,True,median,1.1614531643164194,45
+11,confirm,Vertebrates,mean,True,median,1.1911794898838497,156
+11,confirm,All,mean,False,median,0.6695390831964397,855
+11,confirm,All,mean,False,gamma,1.6491622958433736,855
+11,confirm,All,total,True,median,0.7389500182099449,849
+11,confirm,All,total,True,gamma,0.5465556443101974,849
+11,confirm,All,median,True,median,0.6945626213226783,849
+11,confirm,All,median,True,gamma,0.7129208230076058,849
+11,confirm,All,split,True,median,0.6536949484297097,849
+11,confirm,All,split,True,gamma,0.8435099417041986,849
+11,confirm,All,trim,True,median,0.5695827601559408,849
+11,confirm,All,trim,True,gamma,0.5946203925787877,849
+12,explore,All,mean,True,median,0.4735017080825731,796
+12,explore,All,mean,True,gamma,0.33813509490195426,796
+12,explore,Lepidoptera,mean,True,median,1.1715759759705022,212
+12,explore,Plants,mean,True,median,0.7756386366497856,227
+12,explore,Other animals,mean,True,median,1.2401790167646538,73
+12,explore,Other insects,mean,True,median,0.1426351273355516,91
+12,explore,Fungi,mean,True,median,0.3877457726094356,42
+12,explore,Vertebrates,mean,True,median,1.0950785263382465,142
+12,explore,All,mean,False,median,0.4846797128542789,805
+12,explore,All,mean,False,gamma,0.49476378312250446,805
+12,explore,All,total,True,median,0.43924094136617536,796
+12,explore,All,total,True,gamma,2.738300458119289,796
+12,explore,All,median,True,median,0.5307582657664894,795
+12,explore,All,median,True,gamma,0.3111203109452022,795
+12,explore,All,split,True,median,0.7205482285796814,796
+12,explore,All,split,True,gamma,0.757989071048658,796
+12,explore,All,trim,True,median,0.8050559499927685,796
+12,explore,All,trim,True,gamma,0.6556530187534935,796
+12,confirm,All,mean,True,median,0.5259808623159076,848
+12,confirm,All,mean,True,gamma,0.7952758698297374,848
+12,confirm,Lepidoptera,mean,True,median,0.49028887097532264,232
+12,confirm,Plants,mean,True,median,0.49517361523473646,256
+12,confirm,Other animals,mean,True,median,0.5162198596455599,63
+12,confirm,Other insects,mean,True,median,2.544244802569358,86
+12,confirm,Fungi,mean,True,median,0.321765624349264,45
+12,confirm,Vertebrates,mean,True,median,1.0772242770899403,157
+12,confirm,All,mean,False,median,0.5407910043812387,856
+12,confirm,All,mean,False,gamma,0.9614247594291964,856
+12,confirm,All,total,True,median,0.4964757617168844,848
+12,confirm,All,total,True,gamma,0.33276329743751415,848
+12,confirm,All,median,True,median,0.5738984339359143,848
+12,confirm,All,median,True,gamma,0.7217057495668364,848
+12,confirm,All,split,True,median,0.4440196533133727,848
+12,confirm,All,split,True,gamma,0.4880038345423547,848
+12,confirm,All,trim,True,median,0.5264916417938433,848
+12,confirm,All,trim,True,gamma,0.795809221908147,848
+13,explore,All,mean,True,median,0.9012612427553646,796
+13,explore,All,mean,True,gamma,0.35453390841923166,796
+13,explore,Lepidoptera,mean,True,median,1.2868884662131972,212
+13,explore,Plants,mean,True,median,0.7698648929849974,227
+13,explore,Other animals,mean,True,median,2.236111593841995,73
+13,explore,Other insects,mean,True,median,0.23633532219087258,91
+13,explore,Fungi,mean,True,median,0.13322830287674198,41
+13,explore,Vertebrates,mean,True,median,1.5113683228531707,143
+13,explore,All,mean,False,median,0.9551230303548585,805
+13,explore,All,mean,False,gamma,0.5106599732143712,805
+13,explore,All,total,True,median,1.0643542053329105,796
+13,explore,All,total,True,gamma,3.0158254639333064,796
+13,explore,All,median,True,median,0.4823304198056465,795
+13,explore,All,median,True,gamma,0.36062535855750844,795
+13,explore,All,split,True,median,0.44085604037198955,796
+13,explore,All,split,True,gamma,0.5213128256694207,796
+13,explore,All,trim,True,median,0.6973657314118661,796
+13,explore,All,trim,True,gamma,0.6412351531438402,796
+13,confirm,All,mean,True,median,0.7399135099075037,848
+13,confirm,All,mean,True,gamma,1.0428537379275347,848
+13,confirm,Lepidoptera,mean,True,median,0.8778995488499629,232
+13,confirm,Plants,mean,True,median,0.5633940883305643,257
+13,confirm,Other animals,mean,True,median,0.5566440120474595,63
+13,confirm,Other insects,mean,True,median,1.3255348791065888,86
+13,confirm,Fungi,mean,True,median,1.0952651255591541,45
+13,confirm,Vertebrates,mean,True,median,1.557768983475987,156
+13,confirm,All,mean,False,median,0.7772095822415851,855
+13,confirm,All,mean,False,gamma,1.6782582103960568,855
+13,confirm,All,total,True,median,0.6186408132017409,848
+13,confirm,All,total,True,gamma,0.40021398147539283,848
+13,confirm,All,median,True,median,0.771174475404121,848
+13,confirm,All,median,True,gamma,0.715106734138689,848
+13,confirm,All,split,True,median,0.8706315643733926,848
+13,confirm,All,split,True,gamma,0.8116048729227566,848
+13,confirm,All,trim,True,median,0.663016124061659,848
+13,confirm,All,trim,True,gamma,0.8167205104932144,848
+14,explore,All,mean,True,median,0.45397373256154816,799
+14,explore,All,mean,True,gamma,0.4830506295553011,799
+14,explore,Lepidoptera,mean,True,median,1.3933530772919032,212
+14,explore,Plants,mean,True,median,0.9335439782471232,228
+14,explore,Other animals,mean,True,median,1.2481160351367364,73
+14,explore,Other insects,mean,True,median,0.14126722713477963,91
+14,explore,Fungi,mean,True,median,0.18508760492449136,43
+14,explore,Vertebrates,mean,True,median,1.3303212647188374,143
+14,explore,All,mean,False,median,0.46436402579170116,805
+14,explore,All,mean,False,gamma,0.7042289991111386,805
+14,explore,All,total,True,median,0.4397552730390931,799
+14,explore,All,total,True,gamma,3.0409139622785175,799
+14,explore,All,median,True,median,0.49636037584263915,798
+14,explore,All,median,True,gamma,0.41826754730976734,798
+14,explore,All,split,True,median,0.7280141726656844,799
+14,explore,All,split,True,gamma,0.5780337888961439,799
+14,explore,All,trim,True,median,0.7515856556135895,799
+14,explore,All,trim,True,gamma,0.3267330073732754,799
+14,confirm,All,mean,True,median,1.0136029486435543,847
+14,confirm,All,mean,True,gamma,0.8600323341006293,847
+14,confirm,Lepidoptera,mean,True,median,1.217878927272803,232
+14,confirm,Plants,mean,True,median,1.1320621290838073,256
+14,confirm,Other animals,mean,True,median,0.3673095887044211,63
+14,confirm,Other insects,mean,True,median,2.3669037069561645,86
+14,confirm,Fungi,mean,True,median,0.9802085742518031,45
+14,confirm,Vertebrates,mean,True,median,2.192042032918418,156
+14,confirm,All,mean,False,median,0.9971492888466542,856
+14,confirm,All,mean,False,gamma,1.9877077485827832,856
+14,confirm,All,total,True,median,1.220908195969805,847
+14,confirm,All,total,True,gamma,0.8542486632965605,847
+14,confirm,All,median,True,median,0.7429452319319787,847
+14,confirm,All,median,True,gamma,0.8237789298782532,847
+14,confirm,All,split,True,median,0.8343361869878364,847
+14,confirm,All,split,True,gamma,0.8958347086640112,847
+14,confirm,All,trim,True,median,0.9035700504300083,847
+14,confirm,All,trim,True,gamma,0.7447465163492953,847
+15,explore,All,mean,True,median,0.6139645825711479,797
+15,explore,All,mean,True,gamma,0.34550694183570146,797
+15,explore,Lepidoptera,mean,True,median,1.3188743027895562,212
+15,explore,Plants,mean,True,median,1.092660838052262,227
+15,explore,Other animals,mean,True,median,1.124315892166989,73
+15,explore,Other insects,mean,True,median,0.19107697788167446,91
+15,explore,Fungi,mean,True,median,0.1539394168643091,42
+15,explore,Vertebrates,mean,True,median,1.1533382365210534,143
+15,explore,All,mean,False,median,0.8400065960754444,805
+15,explore,All,mean,False,gamma,4.39693212338059,805
+15,explore,All,total,True,median,0.973851405106444,797
+15,explore,All,total,True,gamma,5.1645696574179825,797
+15,explore,All,median,True,median,0.4391083960780713,796
+15,explore,All,median,True,gamma,0.459889881318887,796
+15,explore,All,split,True,median,0.9380702639935748,797
+15,explore,All,split,True,gamma,0.4538554331785673,797
+15,explore,All,trim,True,median,0.9271125377594948,797
+15,explore,All,trim,True,gamma,0.6392337221652895,797
+15,confirm,All,mean,True,median,0.6572959447598814,850
+15,confirm,All,mean,True,gamma,0.4886069261310885,850
+15,confirm,Lepidoptera,mean,True,median,1.5809435977817148,232
+15,confirm,Plants,mean,True,median,0.5079019421018697,256
+15,confirm,Other animals,mean,True,median,0.9408867616866653,64
+15,confirm,Other insects,mean,True,median,1.9254240893512988,88
+15,confirm,Fungi,mean,True,median,1.1789734980162032,45
+15,confirm,Vertebrates,mean,True,median,0.9870506948338135,156
+15,confirm,All,mean,False,median,0.6804837901338044,856
+15,confirm,All,mean,False,gamma,1.8778306723174554,856
+15,confirm,All,total,True,median,0.6093974245344477,850
+15,confirm,All,total,True,gamma,0.7728273748455006,850
+15,confirm,All,median,True,median,0.6124975721103767,850
+15,confirm,All,median,True,gamma,0.8594737933526433,850
+15,confirm,All,split,True,median,0.5784313301774514,850
+15,confirm,All,split,True,gamma,0.7598617795247344,850
+15,confirm,All,trim,True,median,0.7127618396521197,850
+15,confirm,All,trim,True,gamma,0.7598666142534333,850
+16,explore,All,mean,True,median,0.698685670158976,796
+16,explore,All,mean,True,gamma,0.6259499331727728,796
+16,explore,Lepidoptera,mean,True,median,0.9166375011207486,212
+16,explore,Plants,mean,True,median,0.8948526240314503,228
+16,explore,Other animals,mean,True,median,1.9256360280981852,73
+16,explore,Other insects,mean,True,median,0.21456455895161283,91
+16,explore,Fungi,mean,True,median,5.19551549281919e-05,41
+16,explore,Vertebrates,mean,True,median,1.4917909074295266,142
+16,explore,All,mean,False,median,0.8414846104799588,805
+16,explore,All,mean,False,gamma,0.9232722669330684,805
+16,explore,All,total,True,median,0.7468338477268671,796
+16,explore,All,total,True,gamma,3.3181016115423785,796
+16,explore,All,median,True,median,0.7293522838616648,795
+16,explore,All,median,True,gamma,0.39362151257208144,795
+16,explore,All,split,True,median,0.6892506073772073,796
+16,explore,All,split,True,gamma,0.4969769243689634,796
+16,explore,All,trim,True,median,0.650673597508223,796
+16,explore,All,trim,True,gamma,0.8226029214136632,796
+16,confirm,All,mean,True,median,0.5070120241834217,847
+16,confirm,All,mean,True,gamma,0.4058079006355647,847
+16,confirm,Lepidoptera,mean,True,median,0.4219491540956019,232
+16,confirm,Plants,mean,True,median,0.5685936412612538,256
+16,confirm,Other animals,mean,True,median,0.34942016866360526,64
+16,confirm,Other insects,mean,True,median,2.533478967981934,85
+16,confirm,Fungi,mean,True,median,1.9277969887406265,45
+16,confirm,Vertebrates,mean,True,median,0.9351286372702009,156
+16,confirm,All,mean,False,median,0.519292137254885,855
+16,confirm,All,mean,False,gamma,2.5108045764279687,855
+16,confirm,All,total,True,median,0.5185918840500814,847
+16,confirm,All,total,True,gamma,0.669681229462475,847
+16,confirm,All,median,True,median,0.5798364894663195,847
+16,confirm,All,median,True,gamma,0.6125860911196481,847
+16,confirm,All,split,True,median,0.6047432643471058,847
+16,confirm,All,split,True,gamma,0.7181603637974633,847
+16,confirm,All,trim,True,median,0.5454513942155834,847
+16,confirm,All,trim,True,gamma,0.6465682545878518,847
+17,explore,All,mean,True,median,0.8679321158254495,797
+17,explore,All,mean,True,gamma,0.31867290956409716,797
+17,explore,Lepidoptera,mean,True,median,1.2259034199202652,212
+17,explore,Plants,mean,True,median,1.4689388719163108,227
+17,explore,Other animals,mean,True,median,1.6550741128512998,73
+17,explore,Other insects,mean,True,median,0.15897725318190084,91
+17,explore,Fungi,mean,True,median,0.051446873461883764,42
+17,explore,Vertebrates,mean,True,median,1.3256072382092694,143
+17,explore,All,mean,False,median,0.8918572258055697,805
+17,explore,All,mean,False,gamma,3.816826092154599,805
+17,explore,All,total,True,median,0.9708474571215722,797
+17,explore,All,total,True,gamma,4.620434829592736,797
+17,explore,All,median,True,median,0.7071275505570114,796
+17,explore,All,median,True,gamma,0.3563883662926607,796
+17,explore,All,split,True,median,0.6925572555095683,797
+17,explore,All,split,True,gamma,0.4133660669453658,797
+17,explore,All,trim,True,median,0.8629167798579539,797
+17,explore,All,trim,True,gamma,0.49878460772814825,797
+17,confirm,All,mean,True,median,0.565021852577853,848
+17,confirm,All,mean,True,gamma,0.7597656144669063,848
+17,confirm,Lepidoptera,mean,True,median,0.5143190682830201,232
+17,confirm,Plants,mean,True,median,0.5050079086644997,256
+17,confirm,Other animals,mean,True,median,0.45556714015143046,63
+17,confirm,Other insects,mean,True,median,2.0589580938659697,87
+17,confirm,Fungi,mean,True,median,0.9344208085544685,45
+17,confirm,Vertebrates,mean,True,median,1.0191165001331226,156
+17,confirm,All,mean,False,median,0.6000334612875441,856
+17,confirm,All,mean,False,gamma,2.0702748547179404,856
+17,confirm,All,total,True,median,0.5657495968873222,848
+17,confirm,All,total,True,gamma,0.7219969600307647,848
+17,confirm,All,median,True,median,0.5190082612329587,848
+17,confirm,All,median,True,gamma,0.769829197656401,848
+17,confirm,All,split,True,median,0.557819433097005,848
+17,confirm,All,split,True,gamma,0.6833896182272382,848
+17,confirm,All,trim,True,median,0.5686862637992376,848
+17,confirm,All,trim,True,gamma,0.8021145451162491,848
+18,explore,All,mean,True,median,0.4904164790182761,798
+18,explore,All,mean,True,gamma,0.33348788131489204,798
+18,explore,Lepidoptera,mean,True,median,1.378377781792787,212
+18,explore,Plants,mean,True,median,1.418210067144121,228
+18,explore,Other animals,mean,True,median,1.3279148352077386,73
+18,explore,Other insects,mean,True,median,0.22728522517123995,91
+18,explore,Fungi,mean,True,median,0.13240592386582825,43
+18,explore,Vertebrates,mean,True,median,1.6816244810014362,142
+18,explore,All,mean,False,median,0.7653170391580384,805
+18,explore,All,mean,False,gamma,3.3377935308504334,805
+18,explore,All,total,True,median,0.98340993658685,798
+18,explore,All,total,True,gamma,2.9188699722032876,798
+18,explore,All,median,True,median,0.9272515669624909,797
+18,explore,All,median,True,gamma,0.40803558540941964,797
+18,explore,All,split,True,median,0.8413026114162973,798
+18,explore,All,split,True,gamma,0.5331598909954864,798
+18,explore,All,trim,True,median,0.8191603436912681,798
+18,explore,All,trim,True,gamma,0.7285031312085074,798
+18,confirm,All,mean,True,median,0.6094073885424842,847
+18,confirm,All,mean,True,gamma,0.6178967989514379,847
+18,confirm,Lepidoptera,mean,True,median,0.8517355885573704,232
+18,confirm,Plants,mean,True,median,0.5377485729308114,256
+18,confirm,Other animals,mean,True,median,0.7535722628420124,63
+18,confirm,Other insects,mean,True,median,2.364144183744849,86
+18,confirm,Fungi,mean,True,median,0.9129537619060908,45
+18,confirm,Vertebrates,mean,True,median,1.2039086091313493,156
+18,confirm,All,mean,False,median,0.6276061788622886,855
+18,confirm,All,mean,False,gamma,0.6699226148711354,855
+18,confirm,All,total,True,median,0.538656798948232,847
+18,confirm,All,total,True,gamma,0.3133942043178986,847
+18,confirm,All,median,True,median,0.6804933010274101,847
+18,confirm,All,median,True,gamma,0.6724463937255922,847
+18,confirm,All,split,True,median,0.5910776402879783,847
+18,confirm,All,split,True,gamma,0.6704707840686127,847
+18,confirm,All,trim,True,median,0.5648306116975057,847
+18,confirm,All,trim,True,gamma,0.7841271214205126,847
+19,explore,All,mean,True,median,0.8814749376392196,797
+19,explore,All,mean,True,gamma,0.45572290201888027,797
+19,explore,Lepidoptera,mean,True,median,1.5752430886142985,212
+19,explore,Plants,mean,True,median,0.6612177404641945,227
+19,explore,Other animals,mean,True,median,1.385104485957868,73
+19,explore,Other insects,mean,True,median,0.2850711230755765,91
+19,explore,Fungi,mean,True,median,0.24927786113801886,42
+19,explore,Vertebrates,mean,True,median,2.0838691383744408,143
+19,explore,All,mean,False,median,0.9543786561061138,805
+19,explore,All,mean,False,gamma,0.4707709508055922,805
+19,explore,All,total,True,median,0.8835183632368471,797
+19,explore,All,total,True,gamma,3.7385874645890778,797
+19,explore,All,median,True,median,0.8307776141051414,796
+19,explore,All,median,True,gamma,0.3435974744807843,796
+19,explore,All,split,True,median,0.8429303629492075,797
+19,explore,All,split,True,gamma,0.5382803825170189,797
+19,explore,All,trim,True,median,0.9279170875625362,797
+19,explore,All,trim,True,gamma,0.6489628618301714,797
+19,confirm,All,mean,True,median,0.5834718176232946,850
+19,confirm,All,mean,True,gamma,0.5500096542913575,850
+19,confirm,Lepidoptera,mean,True,median,1.4662929121329296,232
+19,confirm,Plants,mean,True,median,0.45894220667212854,256
+19,confirm,Other animals,mean,True,median,0.8907268011521621,63
+19,confirm,Other insects,mean,True,median,1.8712599314089888,88
+19,confirm,Fungi,mean,True,median,1.2909413475085576,45
+19,confirm,Vertebrates,mean,True,median,1.0524536812582237,157
+19,confirm,All,mean,False,median,0.6142734985239857,856
+19,confirm,All,mean,False,gamma,1.1542096357357812,856
+19,confirm,All,total,True,median,0.6286151974645615,850
+19,confirm,All,total,True,gamma,0.7460498626994163,850
+19,confirm,All,median,True,median,0.604201819126549,850
+19,confirm,All,median,True,gamma,0.7358509513909199,850
+19,confirm,All,split,True,median,0.5759178743893234,850
+19,confirm,All,split,True,gamma,0.6197882419724803,850
+19,confirm,All,trim,True,median,0.5523046596084908,850
+19,confirm,All,trim,True,gamma,0.6693223086527854,850
+20,explore,All,mean,True,median,1.0548439080783012,798
+20,explore,All,mean,True,gamma,0.29538076350426207,798
+20,explore,Lepidoptera,mean,True,median,1.4306764611854366,212
+20,explore,Plants,mean,True,median,1.5700697525441913,228
+20,explore,Other animals,mean,True,median,1.3618394241372622,73
+20,explore,Other insects,mean,True,median,0.21923014286022677,91
+20,explore,Fungi,mean,True,median,0.1909520284092027,42
+20,explore,Vertebrates,mean,True,median,1.6570066751134145,143
+20,explore,All,mean,False,median,1.0508242091379554,805
+20,explore,All,mean,False,gamma,0.7538361864614486,805
+20,explore,All,total,True,median,1.156668962809351,798
+20,explore,All,total,True,gamma,3.8945582882653236,798
+20,explore,All,median,True,median,0.9139062372938377,797
+20,explore,All,median,True,gamma,0.3517133773532987,797
+20,explore,All,split,True,median,0.8641954211679712,798
+20,explore,All,split,True,gamma,0.7512973833154609,798
+20,explore,All,trim,True,median,0.9855708459377408,798
+20,explore,All,trim,True,gamma,0.6782931439758846,798
+20,confirm,All,mean,True,median,0.47929188234108805,847
+20,confirm,All,mean,True,gamma,0.5132745341301646,847
+20,confirm,Lepidoptera,mean,True,median,0.357997683923305,232
+20,confirm,Plants,mean,True,median,0.6514052981050262,257
+20,confirm,Other animals,mean,True,median,0.3376370357434984,63
+20,confirm,Other insects,mean,True,median,0.6987621223596552,86
+20,confirm,Fungi,mean,True,median,1.0440573197303828,45
+20,confirm,Vertebrates,mean,True,median,1.5913032776980076,155
+20,confirm,All,mean,False,median,0.5416452043368836,855
+20,confirm,All,mean,False,gamma,1.2570444491886008,855
+20,confirm,All,total,True,median,0.5570048791082022,847
+20,confirm,All,total,True,gamma,0.4439482902445786,847
+20,confirm,All,median,True,median,0.5311410252958918,847
+20,confirm,All,median,True,gamma,0.7621061663358398,847
+20,confirm,All,split,True,median,0.7000021078206008,847
+20,confirm,All,split,True,gamma,0.7256765823028402,847
+20,confirm,All,trim,True,median,0.5890935896982376,847
+20,confirm,All,trim,True,gamma,0.6906522636940842,847
+21,explore,All,mean,True,median,0.4826250626199308,798
+21,explore,All,mean,True,gamma,0.37709069568086395,798
+21,explore,Lepidoptera,mean,True,median,1.033754669383027,212
+21,explore,Plants,mean,True,median,1.266522255301446,227
+21,explore,Other animals,mean,True,median,1.5596720183878658,73
+21,explore,Other insects,mean,True,median,0.21680080152280515,91
+21,explore,Fungi,mean,True,median,0.21329722936154177,43
+21,explore,Vertebrates,mean,True,median,1.1646251256680331,143
+21,explore,All,mean,False,median,0.7953233079609575,805
+21,explore,All,mean,False,gamma,1.1999246354199213,805
+21,explore,All,total,True,median,0.9494780138095213,798
+21,explore,All,total,True,gamma,4.926597871426077,798
+21,explore,All,median,True,median,0.952479494191874,797
+21,explore,All,median,True,gamma,0.2921097342670385,797
+21,explore,All,split,True,median,0.7449973386649936,798
+21,explore,All,split,True,gamma,0.39822085230679727,798
+21,explore,All,trim,True,median,0.8064097440316385,798
+21,explore,All,trim,True,gamma,0.5202787176858792,798
+21,confirm,All,mean,True,median,0.7684012094586333,848
+21,confirm,All,mean,True,gamma,0.7230736977727031,848
+21,confirm,Lepidoptera,mean,True,median,1.7130410502090305,232
+21,confirm,Plants,mean,True,median,0.7442291075810528,256
+21,confirm,Other animals,mean,True,median,0.42101306279422096,64
+21,confirm,Other insects,mean,True,median,1.3624864267273507,86
+21,confirm,Fungi,mean,True,median,1.1530447450032781,45
+21,confirm,Vertebrates,mean,True,median,1.0248766473138493,156
+21,confirm,All,mean,False,median,0.9288494235823674,855
+21,confirm,All,mean,False,gamma,2.2032635921577617,855
+21,confirm,All,total,True,median,0.9039599008981976,848
+21,confirm,All,total,True,gamma,0.26105254034356457,848
+21,confirm,All,median,True,median,0.6287965698915958,848
+21,confirm,All,median,True,gamma,0.733576964776558,848
+21,confirm,All,split,True,median,0.7499469381926526,848
+21,confirm,All,split,True,gamma,0.8099086321424007,848
+21,confirm,All,trim,True,median,0.7478963148728497,848
+21,confirm,All,trim,True,gamma,0.8915788658234806,848
+22,explore,All,mean,True,median,0.4755901269208265,797
+22,explore,All,mean,True,gamma,0.37437276575092565,797
+22,explore,Lepidoptera,mean,True,median,1.3138610980802101,212
+22,explore,Plants,mean,True,median,0.7899750756400071,227
+22,explore,Other animals,mean,True,median,1.4218692372188293,73
+22,explore,Other insects,mean,True,median,0.23270448743434607,92
+22,explore,Fungi,mean,True,median,0.1574831675430747,41
+22,explore,Vertebrates,mean,True,median,1.7053753368506965,143
+22,explore,All,mean,False,median,0.7862343754389556,805
+22,explore,All,mean,False,gamma,1.281130774224853,805
+22,explore,All,total,True,median,0.7200271308388609,797
+22,explore,All,total,True,gamma,1.8906224338296531,797
+22,explore,All,median,True,median,0.4688277809337873,796
+22,explore,All,median,True,gamma,0.3317982049355094,796
+22,explore,All,split,True,median,0.6605416631252399,797
+22,explore,All,split,True,gamma,0.497724702989974,797
+22,explore,All,trim,True,median,0.824788894961726,797
+22,explore,All,trim,True,gamma,0.7053009354349136,797
+22,confirm,All,mean,True,median,0.6481405739205746,848
+22,confirm,All,mean,True,gamma,0.6160831835978315,848
+22,confirm,Lepidoptera,mean,True,median,1.2558737635273212,232
+22,confirm,Plants,mean,True,median,1.0248262925777873,256
+22,confirm,Other animals,mean,True,median,0.42094626167460836,63
+22,confirm,Other insects,mean,True,median,2.9632681788802544,86
+22,confirm,Fungi,mean,True,median,0.8709328703977484,45
+22,confirm,Vertebrates,mean,True,median,1.0000100327202406,157
+22,confirm,All,mean,False,median,0.6574304888369578,856
+22,confirm,All,mean,False,gamma,1.2900335245028625,856
+22,confirm,All,total,True,median,0.8117849378599904,848
+22,confirm,All,total,True,gamma,0.8429835053748373,848
+22,confirm,All,median,True,median,0.6439902343281918,848
+22,confirm,All,median,True,gamma,0.578886911294225,848
+22,confirm,All,split,True,median,0.8877999153020479,848
+22,confirm,All,split,True,gamma,0.8462110795735075,848
+22,confirm,All,trim,True,median,0.7161291568519014,848
+22,confirm,All,trim,True,gamma,0.7635012542056576,848
+23,explore,All,mean,True,median,0.784687403003711,797
+23,explore,All,mean,True,gamma,0.37056738825186536,797
+23,explore,Lepidoptera,mean,True,median,1.3120537837809785,212
+23,explore,Plants,mean,True,median,0.766795010421052,228
+23,explore,Other animals,mean,True,median,1.5989531168790025,73
+23,explore,Other insects,mean,True,median,0.1589773856591693,91
+23,explore,Fungi,mean,True,median,0.22044320797938632,41
+23,explore,Vertebrates,mean,True,median,1.0088815181773967,143
+23,explore,All,mean,False,median,0.790804717920597,805
+23,explore,All,mean,False,gamma,3.1954419507110203,805
+23,explore,All,total,True,median,0.9457228789919303,797
+23,explore,All,total,True,gamma,2.766861872690152,797
+23,explore,All,median,True,median,0.9349069981168733,796
+23,explore,All,median,True,gamma,0.2719969149201363,796
+23,explore,All,split,True,median,0.7310659999255852,797
+23,explore,All,split,True,gamma,0.6644563448733368,797
+23,explore,All,trim,True,median,0.838275382730274,797
+23,explore,All,trim,True,gamma,0.569338332539916,797
+23,confirm,All,mean,True,median,0.6959678249176597,846
+23,confirm,All,mean,True,gamma,0.7808070804101727,846
+23,confirm,Lepidoptera,mean,True,median,1.5257581715939028,232
+23,confirm,Plants,mean,True,median,0.6777974628991803,256
+23,confirm,Other animals,mean,True,median,0.4673813996255111,63
+23,confirm,Other insects,mean,True,median,2.0808516807502286,86
+23,confirm,Fungi,mean,True,median,1.412448649630503,45
+23,confirm,Vertebrates,mean,True,median,1.092968354019635,155
+23,confirm,All,mean,False,median,0.7228297485578118,855
+23,confirm,All,mean,False,gamma,1.3374657294041032,855
+23,confirm,All,total,True,median,0.6046555362370237,846
+23,confirm,All,total,True,gamma,0.41616487785560086,846
+23,confirm,All,median,True,median,0.6284858361820223,846
+23,confirm,All,median,True,gamma,0.7920428751686103,846
+23,confirm,All,split,True,median,0.8921401989015892,846
+23,confirm,All,split,True,gamma,1.0004127890433574,846
+23,confirm,All,trim,True,median,0.6634258437516244,846
+23,confirm,All,trim,True,gamma,0.797972150119283,846
+24,explore,All,mean,True,median,0.9113208317715016,796
+24,explore,All,mean,True,gamma,0.3345839891117934,796
+24,explore,Lepidoptera,mean,True,median,1.232150717166635,212
+24,explore,Plants,mean,True,median,0.9587471754180785,227
+24,explore,Other animals,mean,True,median,1.8624802106937506,73
+24,explore,Other insects,mean,True,median,0.16611982010706403,91
+24,explore,Fungi,mean,True,median,0.18789290346410953,41
+24,explore,Vertebrates,mean,True,median,1.4222153646115485,143
+24,explore,All,mean,False,median,0.9361747848953389,805
+24,explore,All,mean,False,gamma,0.4861191532291253,805
+24,explore,All,total,True,median,0.8051816379237526,796
+24,explore,All,total,True,gamma,2.9343445154217602,796
+24,explore,All,median,True,median,0.9500093091102918,795
+24,explore,All,median,True,gamma,0.4505160980074066,795
+24,explore,All,split,True,median,0.6950902213276724,796
+24,explore,All,split,True,gamma,0.418172392426582,796
+24,explore,All,trim,True,median,0.8957794868761961,796
+24,explore,All,trim,True,gamma,0.6511782674704963,796
+24,confirm,All,mean,True,median,0.6546929587437784,846
+24,confirm,All,mean,True,gamma,0.5043531375613193,846
+24,confirm,Lepidoptera,mean,True,median,2.27478870582411,232
+24,confirm,Plants,mean,True,median,0.5607653590748041,256
+24,confirm,Other animals,mean,True,median,0.36700425226028627,63
+24,confirm,Other insects,mean,True,median,2.219267022058589,86
+24,confirm,Fungi,mean,True,median,0.9519159857736547,45
+24,confirm,Vertebrates,mean,True,median,1.3922542360307648,155
+24,confirm,All,mean,False,median,0.7512028871769065,855
+24,confirm,All,mean,False,gamma,0.8990447281929018,855
+24,confirm,All,total,True,median,0.757849552077695,846
+24,confirm,All,total,True,gamma,0.7463811210909401,846
+24,confirm,All,median,True,median,0.7441593538790324,846
+24,confirm,All,median,True,gamma,0.9152058199466316,846
+24,confirm,All,split,True,median,0.8759841605171369,846
+24,confirm,All,split,True,gamma,0.8359830835547781,846
+24,confirm,All,trim,True,median,0.6663386938535396,846
+24,confirm,All,trim,True,gamma,0.7469240039586771,846
+25,explore,All,mean,True,median,0.423921885894153,796
+25,explore,All,mean,True,gamma,0.30368948540047797,796
+25,explore,Lepidoptera,mean,True,median,1.2159601757387026,212
+25,explore,Plants,mean,True,median,1.014310161669249,227
+25,explore,Other animals,mean,True,median,1.6034874473748764,73
+25,explore,Other insects,mean,True,median,0.27625353026524474,92
+25,explore,Fungi,mean,True,median,0.16285208280649724,41
+25,explore,Vertebrates,mean,True,median,1.3301516846376251,142
+25,explore,All,mean,False,median,0.430631293261514,805
+25,explore,All,mean,False,gamma,0.4505124475221016,805
+25,explore,All,total,True,median,0.6903430204244558,796
+25,explore,All,total,True,gamma,2.9094682757484325,796
+25,explore,All,median,True,median,0.46750741410028596,795
+25,explore,All,median,True,gamma,0.38509565610761204,795
+25,explore,All,split,True,median,0.8568424723856752,796
+25,explore,All,split,True,gamma,0.7193997421366389,796
+25,explore,All,trim,True,median,0.7650925115161282,796
+25,explore,All,trim,True,gamma,0.6233587221085565,796
+25,confirm,All,mean,True,median,0.802185841967048,847
+25,confirm,All,mean,True,gamma,0.7511937477318773,847
+25,confirm,Lepidoptera,mean,True,median,1.411328191828054,232
+25,confirm,Plants,mean,True,median,0.4819138405124968,256
+25,confirm,Other animals,mean,True,median,0.42222942294542276,63
+25,confirm,Other insects,mean,True,median,0.689020885325641,86
+25,confirm,Fungi,mean,True,median,2.3441874025127745,45
+25,confirm,Vertebrates,mean,True,median,2.4065306566786577,156
+25,confirm,All,mean,False,median,0.8097956237257651,855
+25,confirm,All,mean,False,gamma,1.1866322919370267,855
+25,confirm,All,total,True,median,0.7731904559832709,847
+25,confirm,All,total,True,gamma,0.4161494842531202,847
+25,confirm,All,median,True,median,0.6728500549680758,847
+25,confirm,All,median,True,gamma,0.5625940581045958,847
+25,confirm,All,split,True,median,0.8542048194232122,847
+25,confirm,All,split,True,gamma,0.7854812404473138,847
+25,confirm,All,trim,True,median,0.907946168209498,847
+25,confirm,All,trim,True,gamma,0.8541138118135403,847
+26,explore,All,mean,True,median,0.415367147905772,797
+26,explore,All,mean,True,gamma,0.33542467853671015,797
+26,explore,Lepidoptera,mean,True,median,1.1557261069824123,212
+26,explore,Plants,mean,True,median,0.47012020388545056,228
+26,explore,Other animals,mean,True,median,2.1123077939201735,73
+26,explore,Other insects,mean,True,median,0.1637630461407062,91
+26,explore,Fungi,mean,True,median,0.04788884197633361,41
+26,explore,Vertebrates,mean,True,median,1.5226157286033355,143
+26,explore,All,mean,False,median,0.4183751727924103,805
+26,explore,All,mean,False,gamma,0.5077428941828568,805
+26,explore,All,total,True,median,0.4043219295580619,797
+26,explore,All,total,True,gamma,2.4232154820715213,797
+26,explore,All,median,True,median,0.41999567357483747,796
+26,explore,All,median,True,gamma,0.3459465241624101,796
+26,explore,All,split,True,median,0.6141909713877985,797
+26,explore,All,split,True,gamma,0.4375705655116053,797
+26,explore,All,trim,True,median,0.608632694961366,797
+26,explore,All,trim,True,gamma,0.5093652670573621,797
+26,confirm,All,mean,True,median,0.5598496056291953,848
+26,confirm,All,mean,True,gamma,0.6046614480723492,848
+26,confirm,Lepidoptera,mean,True,median,0.5178084678085236,232
+26,confirm,Plants,mean,True,median,0.4457638057839153,256
+26,confirm,Other animals,mean,True,median,0.3494141501417604,63
+26,confirm,Other insects,mean,True,median,3.4383232961140027,86
+26,confirm,Fungi,mean,True,median,1.3007546599884467,45
+26,confirm,Vertebrates,mean,True,median,1.2554445895592425,157
+26,confirm,All,mean,False,median,0.6044678878987204,855
+26,confirm,All,mean,False,gamma,0.8776706616680704,855
+26,confirm,All,total,True,median,0.4838127648632696,848
+26,confirm,All,total,True,gamma,0.36437345205168864,848
+26,confirm,All,median,True,median,0.5151902054125237,848
+26,confirm,All,median,True,gamma,0.6422238184746254,848
+26,confirm,All,split,True,median,0.7130215085624831,848
+26,confirm,All,split,True,gamma,0.8273087580732773,848
+26,confirm,All,trim,True,median,0.577523908030603,848
+26,confirm,All,trim,True,gamma,0.7462209433451181,848
+27,explore,All,mean,True,median,0.4404169190588995,797
+27,explore,All,mean,True,gamma,0.3796226903505782,797
+27,explore,Lepidoptera,mean,True,median,1.21319477722628,212
+27,explore,Plants,mean,True,median,1.0992709283697022,227
+27,explore,Other animals,mean,True,median,1.5275415445253324,73
+27,explore,Other insects,mean,True,median,0.16611383364686205,91
+27,explore,Fungi,mean,True,median,0.2604568974312233,42
+27,explore,Vertebrates,mean,True,median,1.7386206641102846,143
+27,explore,All,mean,False,median,0.456150179139146,805
+27,explore,All,mean,False,gamma,1.1463232940441337,805
+27,explore,All,total,True,median,0.7144070421185731,797
+27,explore,All,total,True,gamma,3.216387789779385,797
+27,explore,All,median,True,median,0.46341392725596364,796
+27,explore,All,median,True,gamma,0.48589301495067927,796
+27,explore,All,split,True,median,0.7193254284845477,797
+27,explore,All,split,True,gamma,0.507377436399649,797
+27,explore,All,trim,True,median,0.7315331598462351,797
+27,explore,All,trim,True,gamma,0.8005419315726768,797
+27,confirm,All,mean,True,median,0.6462776680935364,849
+27,confirm,All,mean,True,gamma,0.8422566198489738,849
+27,confirm,Lepidoptera,mean,True,median,2.263323126452585,232
+27,confirm,Plants,mean,True,median,0.47130263720504884,256
+27,confirm,Other animals,mean,True,median,0.3591292755727815,63
+27,confirm,Other insects,mean,True,median,2.035222538922003,87
+27,confirm,Fungi,mean,True,median,0.9463462332240735,45
+27,confirm,Vertebrates,mean,True,median,2.447369878237516,157
+27,confirm,All,mean,False,median,0.677376525213836,856
+27,confirm,All,mean,False,gamma,1.461873607957949,856
+27,confirm,All,total,True,median,0.7120004765681827,849
+27,confirm,All,total,True,gamma,0.5037582532511656,849
+27,confirm,All,median,True,median,0.5646124873722849,849
+27,confirm,All,median,True,gamma,0.5799556845608254,849
+27,confirm,All,split,True,median,0.7079916708981852,849
+27,confirm,All,split,True,gamma,0.8107253511707344,849
+27,confirm,All,trim,True,median,0.6152188502699523,849
+27,confirm,All,trim,True,gamma,0.7559409388775268,849
+28,explore,All,mean,True,median,0.43511255329915705,797
+28,explore,All,mean,True,gamma,0.2990814541978376,797
+28,explore,Lepidoptera,mean,True,median,1.2938740801056943,212
+28,explore,Plants,mean,True,median,0.8801838951386406,227
+28,explore,Other animals,mean,True,median,1.4635072843549375,73
+28,explore,Other insects,mean,True,median,0.19571125802685901,91
+28,explore,Fungi,mean,True,median,0.18226960252536054,42
+28,explore,Vertebrates,mean,True,median,1.3295837884260713,143
+28,explore,All,mean,False,median,0.4511542381900722,805
+28,explore,All,mean,False,gamma,0.5010424829626495,805
+28,explore,All,total,True,median,0.4592630627653565,797
+28,explore,All,total,True,gamma,4.028834381959344,797
+28,explore,All,median,True,median,0.9149509941412993,796
+28,explore,All,median,True,gamma,0.36471814396070046,796
+28,explore,All,split,True,median,0.6221030395818157,797
+28,explore,All,split,True,gamma,0.41019790114853133,797
+28,explore,All,trim,True,median,0.7494940632381999,797
+28,explore,All,trim,True,gamma,0.6132542055695746,797
+28,confirm,All,mean,True,median,0.676921245912807,849
+28,confirm,All,mean,True,gamma,0.9827971507140156,849
+28,confirm,Lepidoptera,mean,True,median,1.9094535423163086,232
+28,confirm,Plants,mean,True,median,0.6097471341109494,256
+28,confirm,Other animals,mean,True,median,0.5690490921084136,63
+28,confirm,Other insects,mean,True,median,2.7693457501648813,86
+28,confirm,Fungi,mean,True,median,1.5904934158302348,45
+28,confirm,Vertebrates,mean,True,median,0.9837569806505263,158
+28,confirm,All,mean,False,median,0.7239593627470056,856
+28,confirm,All,mean,False,gamma,1.5474449197393405,856
+28,confirm,All,total,True,median,0.5887750041278901,849
+28,confirm,All,total,True,gamma,0.5349356447541864,849
+28,confirm,All,median,True,median,0.6212077261405644,849
+28,confirm,All,median,True,gamma,0.6869754750296274,849
+28,confirm,All,split,True,median,0.7670278660006791,849
+28,confirm,All,split,True,gamma,0.9786981904105763,849
+28,confirm,All,trim,True,median,0.6345734419734489,849
+28,confirm,All,trim,True,gamma,0.7759957564354112,849
+29,explore,All,mean,True,median,0.8570489976444969,797
+29,explore,All,mean,True,gamma,0.3021650329802869,797
+29,explore,Lepidoptera,mean,True,median,1.2001111255113819,212
+29,explore,Plants,mean,True,median,0.9906368289290443,227
+29,explore,Other animals,mean,True,median,1.7928465570389476,73
+29,explore,Other insects,mean,True,median,0.2540355212641499,91
+29,explore,Fungi,mean,True,median,0.13430517640335227,42
+29,explore,Vertebrates,mean,True,median,1.523239021679106,143
+29,explore,All,mean,False,median,0.865684296707818,805
+29,explore,All,mean,False,gamma,0.5009386068839093,805
+29,explore,All,total,True,median,0.9660467174283842,797
+29,explore,All,total,True,gamma,3.34563674877291,797
+29,explore,All,median,True,median,0.9191455898865485,796
+29,explore,All,median,True,gamma,0.2920825138723005,796
+29,explore,All,split,True,median,0.715350055244216,797
+29,explore,All,split,True,gamma,0.5498078562470174,797
+29,explore,All,trim,True,median,0.819051311228197,797
+29,explore,All,trim,True,gamma,0.4479397836454547,797
+29,confirm,All,mean,True,median,0.6382244914156092,849
+29,confirm,All,mean,True,gamma,0.43181870738899286,849
+29,confirm,Lepidoptera,mean,True,median,1.3797169529439293,232
+29,confirm,Plants,mean,True,median,0.8486839876822203,257
+29,confirm,Other animals,mean,True,median,0.4357325207152421,64
+29,confirm,Other insects,mean,True,median,1.8361668889673235,86
+29,confirm,Fungi,mean,True,median,1.5046656954232098,45
+29,confirm,Vertebrates,mean,True,median,1.0859946433449388,156
+29,confirm,All,mean,False,median,0.6731506366857634,856
+29,confirm,All,mean,False,gamma,1.003318844953794,856
+29,confirm,All,total,True,median,0.6817071264269186,849
+29,confirm,All,total,True,gamma,0.7327343399731412,849
+29,confirm,All,median,True,median,0.6022538478756206,849
+29,confirm,All,median,True,gamma,0.6360882437244361,849
+29,confirm,All,split,True,median,0.8546162087328806,849
+29,confirm,All,split,True,gamma,0.7595494148502374,849
+29,confirm,All,trim,True,median,0.6269485281852387,849
+29,confirm,All,trim,True,gamma,0.7825771772356495,849
+30,explore,All,mean,True,median,0.8254462165655059,796
+30,explore,All,mean,True,gamma,0.2992898279861446,796
+30,explore,Lepidoptera,mean,True,median,1.1999145713378778,212
+30,explore,Plants,mean,True,median,0.8632385524812921,227
+30,explore,Other animals,mean,True,median,1.947595295223571,73
+30,explore,Other insects,mean,True,median,0.21456392545062636,91
+30,explore,Fungi,mean,True,median,0.0986996161214117,42
+30,explore,Vertebrates,mean,True,median,1.3033888512088732,142
+30,explore,All,mean,False,median,0.9567648637831625,805
+30,explore,All,mean,False,gamma,1.5945694207405932,805
+30,explore,All,total,True,median,0.9301845183767765,796
+30,explore,All,total,True,gamma,2.720922521129826,796
+30,explore,All,median,True,median,0.41224635539571175,795
+30,explore,All,median,True,gamma,0.34536210058514893,795
+30,explore,All,split,True,median,0.8776277589739414,796
+30,explore,All,split,True,gamma,0.7501534652395677,796
+30,explore,All,trim,True,median,0.8874036777270732,796
+30,explore,All,trim,True,gamma,0.5942876775691949,796
+30,confirm,All,mean,True,median,0.6487718131061,848
+30,confirm,All,mean,True,gamma,0.8220610196445354,848
+30,confirm,Lepidoptera,mean,True,median,0.8717024922844839,232
+30,confirm,Plants,mean,True,median,0.4675686742517798,256
+30,confirm,Other animals,mean,True,median,0.4715505968584451,63
+30,confirm,Other insects,mean,True,median,1.0655869186333597,86
+30,confirm,Fungi,mean,True,median,1.4573048136453617,45
+30,confirm,Vertebrates,mean,True,median,1.107902901269913,157
+30,confirm,All,mean,False,median,0.719775062756456,856
+30,confirm,All,mean,False,gamma,1.9633882071438353,856
+30,confirm,All,total,True,median,0.5696511807713849,848
+30,confirm,All,total,True,gamma,0.3472883255692573,848
+30,confirm,All,median,True,median,0.589512989339079,848
+30,confirm,All,median,True,gamma,0.7069194549645684,848
+30,confirm,All,split,True,median,0.7285916730859064,848
+30,confirm,All,split,True,gamma,0.7856992995497184,848
+30,confirm,All,trim,True,median,0.6851727311890413,848
+30,confirm,All,trim,True,gamma,0.7375584206374631,848
+31,explore,All,mean,True,median,0.9674478812543726,798
+31,explore,All,mean,True,gamma,0.6278763905138196,798
+31,explore,Lepidoptera,mean,True,median,1.4729046041973752,212
+31,explore,Plants,mean,True,median,1.0825618683345932,227
+31,explore,Other animals,mean,True,median,1.3006627109071893,73
+31,explore,Other insects,mean,True,median,0.24568394729995854,91
+31,explore,Fungi,mean,True,median,0.1806342695845028,43
+31,explore,Vertebrates,mean,True,median,1.739023174489742,143
+31,explore,All,mean,False,median,1.016511315826561,805
+31,explore,All,mean,False,gamma,1.2584414031238484,805
+31,explore,All,total,True,median,0.8305311201169561,798
+31,explore,All,total,True,gamma,4.672993404043918,798
+31,explore,All,median,True,median,0.41963661933169727,797
+31,explore,All,median,True,gamma,0.32536833215306504,797
+31,explore,All,split,True,median,0.9331232244735648,798
+31,explore,All,split,True,gamma,0.7001656835716272,798
+31,explore,All,trim,True,median,0.8464155651907436,798
+31,explore,All,trim,True,gamma,0.7466647243081771,798
+31,confirm,All,mean,True,median,0.6714671098493719,848
+31,confirm,All,mean,True,gamma,0.9211001515223064,848
+31,confirm,Lepidoptera,mean,True,median,1.1071163445395102,232
+31,confirm,Plants,mean,True,median,0.5987754356891726,256
+31,confirm,Other animals,mean,True,median,0.33968748997124204,63
+31,confirm,Other insects,mean,True,median,2.0309480025431923,86
+31,confirm,Fungi,mean,True,median,0.8304338218101559,45
+31,confirm,Vertebrates,mean,True,median,2.3801292342526055,157
+31,confirm,All,mean,False,median,0.7167914580691898,856
+31,confirm,All,mean,False,gamma,1.0401971593042125,856
+31,confirm,All,total,True,median,0.6546527549653448,848
+31,confirm,All,total,True,gamma,0.5747020198446251,848
+31,confirm,All,median,True,median,0.5222062365406266,848
+31,confirm,All,median,True,gamma,0.7609127656898063,848
+31,confirm,All,split,True,median,0.7760378022951552,848
+31,confirm,All,split,True,gamma,0.9377967804725054,848
+31,confirm,All,trim,True,median,0.721045278309154,848
+31,confirm,All,trim,True,gamma,0.8954058806235532,848
+32,explore,All,mean,True,median,0.4483854151749703,796
+32,explore,All,mean,True,gamma,0.33105927165543936,796
+32,explore,Lepidoptera,mean,True,median,1.149975203159218,212
+32,explore,Plants,mean,True,median,1.0038628086506836,227
+32,explore,Other animals,mean,True,median,1.5198840406367158,73
+32,explore,Other insects,mean,True,median,0.2630390809766679,91
+32,explore,Fungi,mean,True,median,0.2012520794128327,42
+32,explore,Vertebrates,mean,True,median,1.6868863406802181,142
+32,explore,All,mean,False,median,0.4721351388881499,805
+32,explore,All,mean,False,gamma,0.5053373121411162,805
+32,explore,All,total,True,median,0.4275477314490807,796
+32,explore,All,total,True,gamma,3.6868638375751077,796
+32,explore,All,median,True,median,0.6183786649576621,795
+32,explore,All,median,True,gamma,0.41626948844149897,795
+32,explore,All,split,True,median,0.6925388814269176,796
+32,explore,All,split,True,gamma,0.6238428491032721,796
+32,explore,All,trim,True,median,0.746442393719041,796
+32,explore,All,trim,True,gamma,0.5687333213262978,796
+32,confirm,All,mean,True,median,0.6396911319693794,846
+32,confirm,All,mean,True,gamma,0.8924129922376837,846
+32,confirm,Lepidoptera,mean,True,median,1.107659184198631,232
+32,confirm,Plants,mean,True,median,0.5233511183780308,256
+32,confirm,Other animals,mean,True,median,0.3737764384841642,63
+32,confirm,Other insects,mean,True,median,2.600922620380586,86
+32,confirm,Fungi,mean,True,median,0.44613770393447744,45
+32,confirm,Vertebrates,mean,True,median,1.1938797100426386,155
+32,confirm,All,mean,False,median,0.6733556313092522,855
+32,confirm,All,mean,False,gamma,1.2279488507939238,855
+32,confirm,All,total,True,median,0.7599409402556908,846
+32,confirm,All,total,True,gamma,0.8981976462829977,846
+32,confirm,All,median,True,median,0.5562345529911903,846
+32,confirm,All,median,True,gamma,0.6494640055929984,846
+32,confirm,All,split,True,median,0.6214685285967616,846
+32,confirm,All,split,True,gamma,0.7036806733043376,846
+32,confirm,All,trim,True,median,0.6029397996978644,846
+32,confirm,All,trim,True,gamma,0.7044352843862189,846
+33,explore,All,mean,True,median,0.7532391161398472,800
+33,explore,All,mean,True,gamma,0.6157327849550038,800
+33,explore,Lepidoptera,mean,True,median,1.133365627455959,212
+33,explore,Plants,mean,True,median,1.0879970140606277,228
+33,explore,Other animals,mean,True,median,1.4778822521368138,73
+33,explore,Other insects,mean,True,median,0.19571125779192414,92
+33,explore,Fungi,mean,True,median,0.16303618187942523,43
+33,explore,Vertebrates,mean,True,median,1.6937448774853703,143
+33,explore,All,mean,False,median,0.8879693801646927,805
+33,explore,All,mean,False,gamma,3.9945995891734163,805
+33,explore,All,total,True,median,0.8699242602551355,800
+33,explore,All,total,True,gamma,2.491749241661053,800
+33,explore,All,median,True,median,0.7804310553554591,799
+33,explore,All,median,True,gamma,0.3783475964302855,799
+33,explore,All,split,True,median,0.7232484659735371,800
+33,explore,All,split,True,gamma,0.7469643706832411,800
+33,explore,All,trim,True,median,0.7118378486017405,800
+33,explore,All,trim,True,gamma,0.5331595552969005,800
+33,confirm,All,mean,True,median,0.5457855380653044,848
+33,confirm,All,mean,True,gamma,0.6571496250634156,848
+33,confirm,Lepidoptera,mean,True,median,0.7520700797566842,232
+33,confirm,Plants,mean,True,median,0.5379014978018289,256
+33,confirm,Other animals,mean,True,median,0.5378725540338992,63
+33,confirm,Other insects,mean,True,median,0.9842866908026027,88
+33,confirm,Fungi,mean,True,median,0.602392653521498,45
+33,confirm,Vertebrates,mean,True,median,0.965471462455675,155
+33,confirm,All,mean,False,median,0.5755847642765779,855
+33,confirm,All,mean,False,gamma,1.9683279425007605,855
+33,confirm,All,total,True,median,0.572763078882578,848
+33,confirm,All,total,True,gamma,0.46337954679379034,848
+33,confirm,All,median,True,median,0.6613502145598805,848
+33,confirm,All,median,True,gamma,0.7460679969808237,848
+33,confirm,All,split,True,median,0.4794132441064626,848
+33,confirm,All,split,True,gamma,0.6339859088666191,848
+33,confirm,All,trim,True,median,0.5719582558607719,848
+33,confirm,All,trim,True,gamma,0.6581614929678122,848
+34,explore,All,mean,True,median,0.6910239470020987,796
+34,explore,All,mean,True,gamma,0.5104480500293196,796
+34,explore,Lepidoptera,mean,True,median,1.1350720804770287,212
+34,explore,Plants,mean,True,median,1.0003256639367764,227
+34,explore,Other animals,mean,True,median,1.5061907924579803,73
+34,explore,Other insects,mean,True,median,0.1772340102513324,91
+34,explore,Fungi,mean,True,median,0.23351853379427134,42
+34,explore,Vertebrates,mean,True,median,1.3817168900965318,142
+34,explore,All,mean,False,median,0.7398669974679807,805
+34,explore,All,mean,False,gamma,3.473258374130391,805
+34,explore,All,total,True,median,1.0306752837141666,796
+34,explore,All,total,True,gamma,3.9968536306108553,796
+34,explore,All,median,True,median,0.4769989729684011,795
+34,explore,All,median,True,gamma,0.3175254348110682,795
+34,explore,All,split,True,median,0.8724017265986889,796
+34,explore,All,split,True,gamma,0.547681288891586,796
+34,explore,All,trim,True,median,0.7578977226952294,796
+34,explore,All,trim,True,gamma,0.6183106865847904,796
+34,confirm,All,mean,True,median,0.5743048588737324,849
+34,confirm,All,mean,True,gamma,0.409660673791319,849
+34,confirm,Lepidoptera,mean,True,median,0.6474643325531717,232
+34,confirm,Plants,mean,True,median,0.47855219439215474,256
+34,confirm,Other animals,mean,True,median,0.33748214943671195,64
+34,confirm,Other insects,mean,True,median,2.0696712073522514,86
+34,confirm,Fungi,mean,True,median,1.2352814375864278,45
+34,confirm,Vertebrates,mean,True,median,1.5692176035580052,157
+34,confirm,All,mean,False,median,0.6018967485050489,855
+34,confirm,All,mean,False,gamma,2.1352208690829615,855
+34,confirm,All,total,True,median,0.7254045626380594,849
+34,confirm,All,total,True,gamma,0.4605953226098646,849
+34,confirm,All,median,True,median,0.7269226538243472,849
+34,confirm,All,median,True,gamma,0.8466183131767813,849
+34,confirm,All,split,True,median,0.6091186130651668,849
+34,confirm,All,split,True,gamma,0.6474194861001401,849
+34,confirm,All,trim,True,median,0.6852351024226255,849
+34,confirm,All,trim,True,gamma,0.7904961599043223,849
+35,explore,All,mean,True,median,0.5183634609664174,797
+35,explore,All,mean,True,gamma,0.39035582080400366,797
+35,explore,Lepidoptera,mean,True,median,0.9772966934069804,212
+35,explore,Plants,mean,True,median,0.8377183017578189,227
+35,explore,Other animals,mean,True,median,1.7923771795572503,73
+35,explore,Other insects,mean,True,median,0.14125628752453903,91
+35,explore,Fungi,mean,True,median,0.5347601095780621,42
+35,explore,Vertebrates,mean,True,median,1.1279328188039728,143
+35,explore,All,mean,False,median,0.5244442471307007,805
+35,explore,All,mean,False,gamma,0.5168442992026481,805
+35,explore,All,total,True,median,0.4508166058496328,797
+35,explore,All,total,True,gamma,4.805591254659828,797
+35,explore,All,median,True,median,0.8249962734710122,796
+35,explore,All,median,True,gamma,0.4372247156559944,796
+35,explore,All,split,True,median,0.7053927159856841,797
+35,explore,All,split,True,gamma,0.44959265487919337,797
+35,explore,All,trim,True,median,0.7789630622238125,797
+35,explore,All,trim,True,gamma,0.5530590238464768,797
+35,confirm,All,mean,True,median,0.5329319055271095,849
+35,confirm,All,mean,True,gamma,0.9622041726376535,849
+35,confirm,Lepidoptera,mean,True,median,0.5539202789584354,232
+35,confirm,Plants,mean,True,median,0.7147123058164417,256
+35,confirm,Other animals,mean,True,median,0.33445860869125305,64
+35,confirm,Other insects,mean,True,median,2.0695325115851664,86
+35,confirm,Fungi,mean,True,median,0.5666269205378154,45
+35,confirm,Vertebrates,mean,True,median,0.9998297788207974,157
+35,confirm,All,mean,False,median,0.6016027954609989,856
+35,confirm,All,mean,False,gamma,2.427656004220245,856
+35,confirm,All,total,True,median,0.6759458258576043,849
+35,confirm,All,total,True,gamma,0.5495654329570161,849
+35,confirm,All,median,True,median,0.5474507139649911,849
+35,confirm,All,median,True,gamma,0.6733276104382847,849
+35,confirm,All,split,True,median,0.6854238138950351,849
+35,confirm,All,split,True,gamma,0.8507925506961983,849
+35,confirm,All,trim,True,median,0.5669871587996365,849
+35,confirm,All,trim,True,gamma,0.7747698870360891,849
+36,explore,All,mean,True,median,0.45614986791377754,796
+36,explore,All,mean,True,gamma,0.34004971670330963,796
+36,explore,Lepidoptera,mean,True,median,1.1475259625578418,212
+36,explore,Plants,mean,True,median,0.7482730049816597,227
+36,explore,Other animals,mean,True,median,1.417191905340709,73
+36,explore,Other insects,mean,True,median,0.22560707871227748,91
+36,explore,Fungi,mean,True,median,0.18880613991578502,41
+36,explore,Vertebrates,mean,True,median,1.6316762751224867,143
+36,explore,All,mean,False,median,0.46530479746787023,805
+36,explore,All,mean,False,gamma,0.5541197291416281,805
+36,explore,All,total,True,median,0.7140662190006243,796
+36,explore,All,total,True,gamma,2.449371430540793,796
+36,explore,All,median,True,median,0.3991899191807976,795
+36,explore,All,median,True,gamma,0.3363528206864408,795
+36,explore,All,split,True,median,0.4399977417283653,796
+36,explore,All,split,True,gamma,0.631862545390597,796
+36,explore,All,trim,True,median,0.742679054092159,796
+36,explore,All,trim,True,gamma,0.597948081704373,796
+36,confirm,All,mean,True,median,0.921704632541482,850
+36,confirm,All,mean,True,gamma,0.8187157283705148,850
+36,confirm,Lepidoptera,mean,True,median,1.4467184956587689,232
+36,confirm,Plants,mean,True,median,0.8192659443959308,256
+36,confirm,Other animals,mean,True,median,0.32095798698178146,64
+36,confirm,Other insects,mean,True,median,1.525293375597869,86
+36,confirm,Fungi,mean,True,median,1.266084243685267,45
+36,confirm,Vertebrates,mean,True,median,2.4826376283381135,158
+36,confirm,All,mean,False,median,0.9110282165428356,856
+36,confirm,All,mean,False,gamma,1.1224316570403636,856
+36,confirm,All,total,True,median,0.8585388019811334,850
+36,confirm,All,total,True,gamma,0.9082109296180103,850
+36,confirm,All,median,True,median,0.6896025564719716,850
+36,confirm,All,median,True,gamma,0.7312689332145924,850
+36,confirm,All,split,True,median,0.7629301324446485,850
+36,confirm,All,split,True,gamma,1.0547727268257816,850
+36,confirm,All,trim,True,median,0.805702286175275,850
+36,confirm,All,trim,True,gamma,0.767416494457347,850
+37,explore,All,mean,True,median,0.4124699225281511,798
+37,explore,All,mean,True,gamma,0.563395917304816,798
+37,explore,Lepidoptera,mean,True,median,1.0287446565186422,212
+37,explore,Plants,mean,True,median,0.607903000020838,227
+37,explore,Other animals,mean,True,median,1.5058753565075103,73
+37,explore,Other insects,mean,True,median,0.13938244178501635,91
+37,explore,Fungi,mean,True,median,0.4007249124911261,43
+37,explore,Vertebrates,mean,True,median,1.0679207893775549,143
+37,explore,All,mean,False,median,0.4317944761467773,805
+37,explore,All,mean,False,gamma,1.3353202963210649,805
+37,explore,All,total,True,median,0.7387180335419672,798
+37,explore,All,total,True,gamma,3.7620219999723417,798
+37,explore,All,median,True,median,0.4619711688995917,797
+37,explore,All,median,True,gamma,0.36913541765197355,797
+37,explore,All,split,True,median,0.7746590018873503,798
+37,explore,All,split,True,gamma,0.5796176052082729,798
+37,explore,All,trim,True,median,0.7327992006803881,798
+37,explore,All,trim,True,gamma,0.6491456247555359,798
+37,confirm,All,mean,True,median,0.6348051663857607,847
+37,confirm,All,mean,True,gamma,0.8696034172905912,847
+37,confirm,Lepidoptera,mean,True,median,1.4610919201427885,232
+37,confirm,Plants,mean,True,median,0.6053838836515869,256
+37,confirm,Other animals,mean,True,median,0.3673229301742458,64
+37,confirm,Other insects,mean,True,median,0.5591750739109139,85
+37,confirm,Fungi,mean,True,median,0.6904553257894297,45
+37,confirm,Vertebrates,mean,True,median,1.3026355601812851,156
+37,confirm,All,mean,False,median,0.685092225975742,855
+37,confirm,All,mean,False,gamma,2.4844515151419966,855
+37,confirm,All,total,True,median,0.6415426755096773,847
+37,confirm,All,total,True,gamma,0.4435650466503416,847
+37,confirm,All,median,True,median,0.6872295539224825,847
+37,confirm,All,median,True,gamma,0.5505765737573158,847
+37,confirm,All,split,True,median,0.8608821886967601,847
+37,confirm,All,split,True,gamma,0.8877753456929827,847
+37,confirm,All,trim,True,median,0.7028763224014555,847
+37,confirm,All,trim,True,gamma,0.757495535114595,847
+38,explore,All,mean,True,median,0.467550261807429,796
+38,explore,All,mean,True,gamma,0.31709685073299604,796
+38,explore,Lepidoptera,mean,True,median,1.3396456572461373,212
+38,explore,Plants,mean,True,median,0.7799545672209888,227
+38,explore,Other animals,mean,True,median,1.5929897069391787,73
+38,explore,Other insects,mean,True,median,0.40687380828795694,91
+38,explore,Fungi,mean,True,median,0.06429474798975725,42
+38,explore,Vertebrates,mean,True,median,1.353772259179882,142
+38,explore,All,mean,False,median,0.4852299014958024,805
+38,explore,All,mean,False,gamma,3.769586780956437,805
+38,explore,All,total,True,median,0.4504221696011592,796
+38,explore,All,total,True,gamma,3.517004058264835,796
+38,explore,All,median,True,median,0.44945780030550075,795
+38,explore,All,median,True,gamma,0.40733435087657033,795
+38,explore,All,split,True,median,0.6592016721011922,796
+38,explore,All,split,True,gamma,0.5519834459821371,796
+38,explore,All,trim,True,median,0.7226510339059384,796
+38,explore,All,trim,True,gamma,0.6364183167013098,796
+38,confirm,All,mean,True,median,0.9287502322370859,849
+38,confirm,All,mean,True,gamma,0.747603386506982,849
+38,confirm,Lepidoptera,mean,True,median,0.6267639696052311,232
+38,confirm,Plants,mean,True,median,0.9299443226942457,256
+38,confirm,Other animals,mean,True,median,0.367461517566641,63
+38,confirm,Other insects,mean,True,median,1.492798283640209,86
+38,confirm,Fungi,mean,True,median,1.2070080489814072,45
+38,confirm,Vertebrates,mean,True,median,3.170029999926552,158
+38,confirm,All,mean,False,median,0.9726214504717525,856
+38,confirm,All,mean,False,gamma,2.5166168454145197,856
+38,confirm,All,total,True,median,0.7618213656746085,849
+38,confirm,All,total,True,gamma,0.5376639361062567,849
+38,confirm,All,median,True,median,0.6153277533902742,849
+38,confirm,All,median,True,gamma,0.7104795218668198,849
+38,confirm,All,split,True,median,0.8757906398741169,849
+38,confirm,All,split,True,gamma,1.057373488383041,849
+38,confirm,All,trim,True,median,0.8521589459755996,849
+38,confirm,All,trim,True,gamma,0.8247030463338297,849
+39,explore,All,mean,True,median,0.6274667538673503,797
+39,explore,All,mean,True,gamma,0.3558911703019959,797
+39,explore,Lepidoptera,mean,True,median,1.2867387427908958,212
+39,explore,Plants,mean,True,median,0.5125318853807943,227
+39,explore,Other animals,mean,True,median,1.0677895741421468,73
+39,explore,Other insects,mean,True,median,0.2327044960079604,91
+39,explore,Fungi,mean,True,median,0.20874842893133808,42
+39,explore,Vertebrates,mean,True,median,1.1148503427886738,143
+39,explore,All,mean,False,median,0.6743475146316278,805
+39,explore,All,mean,False,gamma,0.4823574096977705,805
+39,explore,All,total,True,median,0.43477087269742015,797
+39,explore,All,total,True,gamma,3.1693773212068446,797
+39,explore,All,median,True,median,0.8293967832796655,796
+39,explore,All,median,True,gamma,0.4145585864789119,796
+39,explore,All,split,True,median,0.4813903860026418,797
+39,explore,All,split,True,gamma,0.4453280533577964,797
+39,explore,All,trim,True,median,0.7663211837746563,797
+39,explore,All,trim,True,gamma,0.6856647648057318,797
+39,confirm,All,mean,True,median,0.6945904274129711,847
+39,confirm,All,mean,True,gamma,0.4725308440285346,847
+39,confirm,Lepidoptera,mean,True,median,1.340031210467985,232
+39,confirm,Plants,mean,True,median,0.6770943979866546,256
+39,confirm,Other animals,mean,True,median,0.8381400052980298,63
+39,confirm,Other insects,mean,True,median,0.3697774275305381,86
+39,confirm,Fungi,mean,True,median,0.9804659286713551,45
+39,confirm,Vertebrates,mean,True,median,1.084375424023142,156
+39,confirm,All,mean,False,median,0.7837376691618329,856
+39,confirm,All,mean,False,gamma,2.9970347046125263,856
+39,confirm,All,total,True,median,0.7183224041163265,847
+39,confirm,All,total,True,gamma,0.3824551748294182,847
+39,confirm,All,median,True,median,0.6484592009736396,847
+39,confirm,All,median,True,gamma,0.7689613994291857,847
+39,confirm,All,split,True,median,0.7632169220831581,847
+39,confirm,All,split,True,gamma,0.8323165853227618,847
+39,confirm,All,trim,True,median,0.7967631151297009,847
+39,confirm,All,trim,True,gamma,0.6960608260849429,847
+40,explore,All,mean,True,median,0.4576066914931856,797
+40,explore,All,mean,True,gamma,0.32942251158635255,797
+40,explore,Lepidoptera,mean,True,median,1.080397172459512,212
+40,explore,Plants,mean,True,median,0.8166918494256509,228
+40,explore,Other animals,mean,True,median,1.8287801825654302,73
+40,explore,Other insects,mean,True,median,0.19348376796212652,91
+40,explore,Fungi,mean,True,median,0.2139313527348446,41
+40,explore,Vertebrates,mean,True,median,1.676310062680499,143
+40,explore,All,mean,False,median,0.4614962129749279,805
+40,explore,All,mean,False,gamma,0.4754619646061519,805
+40,explore,All,total,True,median,0.38893888395539494,797
+40,explore,All,total,True,gamma,3.57082120173709,797
+40,explore,All,median,True,median,0.527512271283958,796
+40,explore,All,median,True,gamma,0.47396491102699717,796
+40,explore,All,split,True,median,0.6739910160049241,797
+40,explore,All,split,True,gamma,0.6424825157365415,797
+40,explore,All,trim,True,median,0.7299618632656478,797
+40,explore,All,trim,True,gamma,0.5163829495266277,797
+40,confirm,All,mean,True,median,0.7917881590104319,848
+40,confirm,All,mean,True,gamma,0.8222539943564043,848
+40,confirm,Lepidoptera,mean,True,median,2.483974807160724,232
+40,confirm,Plants,mean,True,median,0.5120815151962711,256
+40,confirm,Other animals,mean,True,median,0.3901918352800149,63
+40,confirm,Other insects,mean,True,median,2.804689686834935,86
+40,confirm,Fungi,mean,True,median,1.476171374228426,45
+40,confirm,Vertebrates,mean,True,median,1.3729541555789797,157
+40,confirm,All,mean,False,median,0.8918477177229879,856
+40,confirm,All,mean,False,gamma,2.5490726039161617,856
+40,confirm,All,total,True,median,0.8695700634424535,848
+40,confirm,All,total,True,gamma,0.8625346898597563,848
+40,confirm,All,median,True,median,0.6919928715108941,848
+40,confirm,All,median,True,gamma,0.7341363833302617,848
+40,confirm,All,split,True,median,0.9053799809544718,848
+40,confirm,All,split,True,gamma,0.8618584631775199,848
+40,confirm,All,trim,True,median,0.8859418732140625,848
+40,confirm,All,trim,True,gamma,0.7863626287496197,848
+41,explore,All,mean,True,median,0.7239647709998238,796
+41,explore,All,mean,True,gamma,0.5771541533784607,796
+41,explore,Lepidoptera,mean,True,median,1.6845022343536098,212
+41,explore,Plants,mean,True,median,0.7813047970509096,227
+41,explore,Other animals,mean,True,median,1.4140435360138388,73
+41,explore,Other insects,mean,True,median,0.14135348119248575,91
+41,explore,Fungi,mean,True,median,0.33997873850291854,41
+41,explore,Vertebrates,mean,True,median,1.4244233571621565,143
+41,explore,All,mean,False,median,0.733383899630327,805
+41,explore,All,mean,False,gamma,0.5200229555298768,805
+41,explore,All,total,True,median,0.74451195170637,796
+41,explore,All,total,True,gamma,2.3481260848182397,796
+41,explore,All,median,True,median,0.8620284338176433,795
+41,explore,All,median,True,gamma,0.42596296161967073,795
+41,explore,All,split,True,median,0.6637882177746068,796
+41,explore,All,split,True,gamma,0.41249783836336773,796
+41,explore,All,trim,True,median,0.8177922365653848,796
+41,explore,All,trim,True,gamma,0.7392994137592535,796
+41,confirm,All,mean,True,median,0.5780955683667223,849
+41,confirm,All,mean,True,gamma,0.6474468790102679,849
+41,confirm,Lepidoptera,mean,True,median,0.42980931930080357,232
+41,confirm,Plants,mean,True,median,0.7008222331408798,256
+41,confirm,Other animals,mean,True,median,0.3245820803338422,64
+41,confirm,Other insects,mean,True,median,1.2502943008759464,87
+41,confirm,Fungi,mean,True,median,1.4793402988957784,45
+41,confirm,Vertebrates,mean,True,median,1.7748141851880808,156
+41,confirm,All,mean,False,median,0.5911182694626889,855
+41,confirm,All,mean,False,gamma,2.183348558799815,855
+41,confirm,All,total,True,median,0.5616726101735791,849
+41,confirm,All,total,True,gamma,0.30693045647450784,849
+41,confirm,All,median,True,median,0.5462719328176107,849
+41,confirm,All,median,True,gamma,0.4390757786175403,849
+41,confirm,All,split,True,median,0.7561575516665385,849
+41,confirm,All,split,True,gamma,0.861390034556665,849
+41,confirm,All,trim,True,median,0.7163754017234009,849
+41,confirm,All,trim,True,gamma,0.7942394960177859,849
+42,explore,All,mean,True,median,0.8134517591482513,796
+42,explore,All,mean,True,gamma,0.6513140705558523,796
+42,explore,Lepidoptera,mean,True,median,1.000021470438717,212
+42,explore,Plants,mean,True,median,0.7881995729100533,227
+42,explore,Other animals,mean,True,median,1.4791713590618611,73
+42,explore,Other insects,mean,True,median,0.16637495735441854,92
+42,explore,Fungi,mean,True,median,0.2323465103764459,41
+42,explore,Vertebrates,mean,True,median,1.3769807773037173,142
+42,explore,All,mean,False,median,0.9140551103839422,805
+42,explore,All,mean,False,gamma,0.6897167568776774,805
+42,explore,All,total,True,median,0.8730210420636336,796
+42,explore,All,total,True,gamma,2.0968664538774457,796
+42,explore,All,median,True,median,0.4682881670996375,795
+42,explore,All,median,True,gamma,0.35268641368761705,795
+42,explore,All,split,True,median,0.7792231632488383,796
+42,explore,All,split,True,gamma,0.5616277308875071,796
+42,explore,All,trim,True,median,0.7369463121668237,796
+42,explore,All,trim,True,gamma,0.7196586195827521,796
+42,confirm,All,mean,True,median,0.5951998410473059,849
+42,confirm,All,mean,True,gamma,0.4305181795938444,849
+42,confirm,Lepidoptera,mean,True,median,0.7045819973331978,232
+42,confirm,Plants,mean,True,median,0.670848884134253,256
+42,confirm,Other animals,mean,True,median,0.5276916336928883,63
+42,confirm,Other insects,mean,True,median,2.735693016457069,87
+42,confirm,Fungi,mean,True,median,1.0195276028842075,45
+42,confirm,Vertebrates,mean,True,median,0.9855130952985305,157
+42,confirm,All,mean,False,median,0.6143310548784063,856
+42,confirm,All,mean,False,gamma,0.739734238654592,856
+42,confirm,All,total,True,median,0.7560131638058415,849
+42,confirm,All,total,True,gamma,0.9138835015994998,849
+42,confirm,All,median,True,median,0.5785622283253864,849
+42,confirm,All,median,True,gamma,0.5646375784702189,849
+42,confirm,All,split,True,median,0.5895612679038897,849
+42,confirm,All,split,True,gamma,0.7183689245797399,849
+42,confirm,All,trim,True,median,0.5587929315632569,849
+42,confirm,All,trim,True,gamma,0.7618184120111957,849
+43,explore,All,mean,True,median,0.5837875862820541,796
+43,explore,All,mean,True,gamma,0.477645140808871,796
+43,explore,Lepidoptera,mean,True,median,1.4208914174532987,212
+43,explore,Plants,mean,True,median,0.5433712717346076,227
+43,explore,Other animals,mean,True,median,1.2368150389438841,73
+43,explore,Other insects,mean,True,median,0.2283649090951416,91
+43,explore,Fungi,mean,True,median,3.0598919867663957e-07,41
+43,explore,Vertebrates,mean,True,median,1.574614003401577,143
+43,explore,All,mean,False,median,0.6135049689937334,805
+43,explore,All,mean,False,gamma,0.6811958707176843,805
+43,explore,All,total,True,median,0.3934056980108448,796
+43,explore,All,total,True,gamma,2.6241616950167037,796
+43,explore,All,median,True,median,0.6742138899558122,795
+43,explore,All,median,True,gamma,0.348332575765006,795
+43,explore,All,split,True,median,0.4408939085966972,796
+43,explore,All,split,True,gamma,0.484392053028247,796
+43,explore,All,trim,True,median,0.7767188870770667,796
+43,explore,All,trim,True,gamma,0.6296465963942656,796
+43,confirm,All,mean,True,median,0.6357402412978164,847
+43,confirm,All,mean,True,gamma,0.5553552766866279,847
+43,confirm,Lepidoptera,mean,True,median,1.973021305431108,232
+43,confirm,Plants,mean,True,median,0.7685597626269967,256
+43,confirm,Other animals,mean,True,median,0.4353883252741116,64
+43,confirm,Other insects,mean,True,median,0.5139639509135202,86
+43,confirm,Fungi,mean,True,median,0.9449249375716263,45
+43,confirm,Vertebrates,mean,True,median,1.0126752296117911,155
+43,confirm,All,mean,False,median,0.7232311777465719,855
+43,confirm,All,mean,False,gamma,0.8805031315749534,855
+43,confirm,All,total,True,median,0.6487791340095282,847
+43,confirm,All,total,True,gamma,0.7514762660597682,847
+43,confirm,All,median,True,median,0.7170652575755878,847
+43,confirm,All,median,True,gamma,0.7364175135919672,847
+43,confirm,All,split,True,median,0.567131059660197,847
+43,confirm,All,split,True,gamma,0.5722320299353889,847
+43,confirm,All,trim,True,median,0.6614670172662304,847
+43,confirm,All,trim,True,gamma,0.6777398644179301,847
+44,explore,All,mean,True,median,0.42874634700443004,799
+44,explore,All,mean,True,gamma,0.4897020391947693,799
+44,explore,Lepidoptera,mean,True,median,1.3156119950298857,212
+44,explore,Plants,mean,True,median,0.5865486358424071,228
+44,explore,Other animals,mean,True,median,1.4277104226984734,73
+44,explore,Other insects,mean,True,median,0.21456393243394437,91
+44,explore,Fungi,mean,True,median,0.0674762766415986,43
+44,explore,Vertebrates,mean,True,median,1.1197981826203676,143
+44,explore,All,mean,False,median,0.6907088317172071,805
+44,explore,All,mean,False,gamma,0.7161702322292005,805
+44,explore,All,total,True,median,0.7711620815138253,799
+44,explore,All,total,True,gamma,4.795691146078679,799
+44,explore,All,median,True,median,0.41716470425764635,798
+44,explore,All,median,True,gamma,0.37191291159340567,798
+44,explore,All,split,True,median,0.7688434390402114,799
+44,explore,All,split,True,gamma,0.4586151213250046,799
+44,explore,All,trim,True,median,0.7555915744132815,799
+44,explore,All,trim,True,gamma,0.30027395847008254,799
+44,confirm,All,mean,True,median,0.6533862388369449,850
+44,confirm,All,mean,True,gamma,0.6224409130195092,850
+44,confirm,Lepidoptera,mean,True,median,1.8914595658050852,232
+44,confirm,Plants,mean,True,median,0.6892830545910706,256
+44,confirm,Other animals,mean,True,median,0.57624815913299,63
+44,confirm,Other insects,mean,True,median,2.436387925545234,88
+44,confirm,Fungi,mean,True,median,1.057485035785433,45
+44,confirm,Vertebrates,mean,True,median,0.9806039954423068,157
+44,confirm,All,mean,False,median,0.6951557443673128,856
+44,confirm,All,mean,False,gamma,1.5271590253224299,856
+44,confirm,All,total,True,median,0.5497932646036051,850
+44,confirm,All,total,True,gamma,0.2716294855067975,850
+44,confirm,All,median,True,median,0.524870486771919,850
+44,confirm,All,median,True,gamma,0.5814342804027635,850
+44,confirm,All,split,True,median,0.769889034089717,850
+44,confirm,All,split,True,gamma,0.7384963585022086,850
+44,confirm,All,trim,True,median,0.6415518532937932,850
+44,confirm,All,trim,True,gamma,0.6621319482832355,850
+45,explore,All,mean,True,median,0.4713612837007255,798
+45,explore,All,mean,True,gamma,0.37273139796358756,798
+45,explore,Lepidoptera,mean,True,median,1.136182390459998,212
+45,explore,Plants,mean,True,median,0.8035084411321868,227
+45,explore,Other animals,mean,True,median,1.478276198511179,73
+45,explore,Other insects,mean,True,median,0.22539273163381768,91
+45,explore,Fungi,mean,True,median,0.18788606385024056,43
+45,explore,Vertebrates,mean,True,median,1.5493716622996776,143
+45,explore,All,mean,False,median,0.4879574552018586,805
+45,explore,All,mean,False,gamma,0.517293516679345,805
+45,explore,All,total,True,median,0.6073567778451464,798
+45,explore,All,total,True,gamma,2.7230036598670813,798
+45,explore,All,median,True,median,0.47248478845103425,797
+45,explore,All,median,True,gamma,0.4300247795992742,797
+45,explore,All,split,True,median,0.6775733641648217,798
+45,explore,All,split,True,gamma,0.4728711513945251,798
+45,explore,All,trim,True,median,0.6869411351525007,798
+45,explore,All,trim,True,gamma,0.6133877799681721,798
+45,confirm,All,mean,True,median,0.6748821888187797,849
+45,confirm,All,mean,True,gamma,0.6257544309410569,849
+45,confirm,Lepidoptera,mean,True,median,0.7068305115556348,232
+45,confirm,Plants,mean,True,median,0.6452786324615192,257
+45,confirm,Other animals,mean,True,median,0.3418380859136058,64
+45,confirm,Other insects,mean,True,median,2.132971306803759,86
+45,confirm,Fungi,mean,True,median,0.679540089936546,45
+45,confirm,Vertebrates,mean,True,median,1.1725740489493297,156
+45,confirm,All,mean,False,median,0.6855630316025821,855
+45,confirm,All,mean,False,gamma,1.8339210239763877,855
+45,confirm,All,total,True,median,0.5715333693676836,849
+45,confirm,All,total,True,gamma,0.49458769534909436,849
+45,confirm,All,median,True,median,0.6822935690145566,849
+45,confirm,All,median,True,gamma,0.7443891671760642,849
+45,confirm,All,split,True,median,0.6915702862007647,849
+45,confirm,All,split,True,gamma,0.7094337314502143,849
+45,confirm,All,trim,True,median,0.600661884250255,849
+45,confirm,All,trim,True,gamma,0.6967567647069335,849
+46,explore,All,mean,True,median,0.47096775590461176,796
+46,explore,All,mean,True,gamma,0.48983746404381007,796
+46,explore,Lepidoptera,mean,True,median,1.2437179847330904,212
+46,explore,Plants,mean,True,median,1.4321237337823844,227
+46,explore,Other animals,mean,True,median,1.4689160187543395,73
+46,explore,Other insects,mean,True,median,0.22539272934091073,91
+46,explore,Fungi,mean,True,median,0.00014862732614784617,41
+46,explore,Vertebrates,mean,True,median,1.6857713302595154,143
+46,explore,All,mean,False,median,0.48886091260202835,805
+46,explore,All,mean,False,gamma,0.5630692378655422,805
+46,explore,All,total,True,median,0.4556638077636352,796
+46,explore,All,total,True,gamma,3.3878058998548695,796
+46,explore,All,median,True,median,0.49036396234755103,795
+46,explore,All,median,True,gamma,0.42143654783007856,795
+46,explore,All,split,True,median,0.7304827292089848,796
+46,explore,All,split,True,gamma,0.68753413740482,796
+46,explore,All,trim,True,median,0.7448625230695283,796
+46,explore,All,trim,True,gamma,0.3136413713312978,796
+46,confirm,All,mean,True,median,0.5280455589892531,849
+46,confirm,All,mean,True,gamma,0.4212698705671113,849
+46,confirm,Lepidoptera,mean,True,median,1.2276294458998505,232
+46,confirm,Plants,mean,True,median,0.5452471464752698,257
+46,confirm,Other animals,mean,True,median,0.5919578685347432,63
+46,confirm,Other insects,mean,True,median,0.6379853981823231,86
+46,confirm,Fungi,mean,True,median,1.0108112623409715,45
+46,confirm,Vertebrates,mean,True,median,2.444673332773021,157
+46,confirm,All,mean,False,median,0.5796829152275815,855
+46,confirm,All,mean,False,gamma,1.6917835452788024,855
+46,confirm,All,total,True,median,0.6820886151699921,849
+46,confirm,All,total,True,gamma,0.6137243671956966,849
+46,confirm,All,median,True,median,0.551051268717154,849
+46,confirm,All,median,True,gamma,0.647999681497417,849
+46,confirm,All,split,True,median,0.6617723157119682,849
+46,confirm,All,split,True,gamma,0.6222372701135896,849
+46,confirm,All,trim,True,median,0.6512269396254293,849
+46,confirm,All,trim,True,gamma,0.7953618368548381,849
+47,explore,All,mean,True,median,1.0633581833776775,797
+47,explore,All,mean,True,gamma,0.584510272316643,797
+47,explore,Lepidoptera,mean,True,median,1.2623707276360374,212
+47,explore,Plants,mean,True,median,1.4690846025656716,227
+47,explore,Other animals,mean,True,median,1.4085547670619605,73
+47,explore,Other insects,mean,True,median,0.25780099914863197,91
+47,explore,Fungi,mean,True,median,0.3362733795786452,43
+47,explore,Vertebrates,mean,True,median,1.3993763572665638,142
+47,explore,All,mean,False,median,1.085916355771668,805
+47,explore,All,mean,False,gamma,0.6716350127272791,805
+47,explore,All,total,True,median,1.1377053808048931,797
+47,explore,All,total,True,gamma,3.6276269123977394,797
+47,explore,All,median,True,median,0.7854510211430111,796
+47,explore,All,median,True,gamma,0.34263557046381815,796
+47,explore,All,split,True,median,0.8001348946549595,797
+47,explore,All,split,True,gamma,0.6473458755121472,797
+47,explore,All,trim,True,median,0.8974626117949859,797
+47,explore,All,trim,True,gamma,0.7368896563105956,797
+47,confirm,All,mean,True,median,0.5495298300929606,851
+47,confirm,All,mean,True,gamma,0.4852177118101591,851
+47,confirm,Lepidoptera,mean,True,median,0.611402227278182,232
+47,confirm,Plants,mean,True,median,0.6316046271271156,256
+47,confirm,Other animals,mean,True,median,3.6144419144060933,63
+47,confirm,Other insects,mean,True,median,0.521429251877148,88
+47,confirm,Fungi,mean,True,median,1.1506360716956174,45
+47,confirm,Vertebrates,mean,True,median,2.617424883629103,158
+47,confirm,All,mean,False,median,0.5774281107649919,856
+47,confirm,All,mean,False,gamma,1.321658522384865,856
+47,confirm,All,total,True,median,0.521228046545794,851
+47,confirm,All,total,True,gamma,0.43661786140996844,851
+47,confirm,All,median,True,median,0.5900454798318621,851
+47,confirm,All,median,True,gamma,0.583911437105162,851
+47,confirm,All,split,True,median,0.6078588172897892,851
+47,confirm,All,split,True,gamma,0.7409702062516674,851
+47,confirm,All,trim,True,median,0.5382721423986288,851
+47,confirm,All,trim,True,gamma,0.7960480176880519,851
+48,explore,All,mean,True,median,0.45447541828929133,797
+48,explore,All,mean,True,gamma,0.36164568752798865,797
+48,explore,Lepidoptera,mean,True,median,1.0198602596958304,212
+48,explore,Plants,mean,True,median,1.2655898330728181,227
+48,explore,Other animals,mean,True,median,1.5278866138489542,73
+48,explore,Other insects,mean,True,median,0.1627091122985481,91
+48,explore,Fungi,mean,True,median,3.0620801625176476e-07,43
+48,explore,Vertebrates,mean,True,median,1.3769223063493023,142
+48,explore,All,mean,False,median,0.47599113432000634,805
+48,explore,All,mean,False,gamma,1.0567203177049067,805
+48,explore,All,total,True,median,0.7974293967020022,797
+48,explore,All,total,True,gamma,4.547839348005527,797
+48,explore,All,median,True,median,0.49003893940400167,796
+48,explore,All,median,True,gamma,0.43253006663857124,796
+48,explore,All,split,True,median,0.7481987564010101,797
+48,explore,All,split,True,gamma,0.43153984631788045,797
+48,explore,All,trim,True,median,0.7384202524310354,797
+48,explore,All,trim,True,gamma,0.5179234509035731,797
+48,confirm,All,mean,True,median,0.5788271272758094,848
+48,confirm,All,mean,True,gamma,0.46778411768907235,848
+48,confirm,Lepidoptera,mean,True,median,0.44285362105276505,232
+48,confirm,Plants,mean,True,median,0.440829884813179,256
+48,confirm,Other animals,mean,True,median,0.36741158267498175,63
+48,confirm,Other insects,mean,True,median,2.141717934387221,86
+48,confirm,Fungi,mean,True,median,1.0362701621256702,45
+48,confirm,Vertebrates,mean,True,median,1.0233610328170513,157
+48,confirm,All,mean,False,median,0.608184607102339,856
+48,confirm,All,mean,False,gamma,2.062371162811644,856
+48,confirm,All,total,True,median,0.5774508291019268,848
+48,confirm,All,total,True,gamma,0.6180795988730086,848
+48,confirm,All,median,True,median,0.5909781984488203,848
+48,confirm,All,median,True,gamma,0.592469909933018,848
+48,confirm,All,split,True,median,0.509102818146408,848
+48,confirm,All,split,True,gamma,0.5913841984570722,848
+48,confirm,All,trim,True,median,0.4694939374135135,848
+48,confirm,All,trim,True,gamma,0.595849155231772,848
+49,explore,All,mean,True,median,0.41234055014888343,798
+49,explore,All,mean,True,gamma,0.3361874634433004,798
+49,explore,Lepidoptera,mean,True,median,1.1438147404661612,212
+49,explore,Plants,mean,True,median,1.1180127908910689,228
+49,explore,Other animals,mean,True,median,1.4263401359571113,73
+49,explore,Other insects,mean,True,median,0.18983501114602164,91
+49,explore,Fungi,mean,True,median,0.1071884700479411,42
+49,explore,Vertebrates,mean,True,median,1.3294621634263142,143
+49,explore,All,mean,False,median,0.4206341287615764,805
+49,explore,All,mean,False,gamma,0.66191361604981,805
+49,explore,All,total,True,median,0.7751313373768585,798
+49,explore,All,total,True,gamma,4.099145807151307,798
+49,explore,All,median,True,median,0.3942757182502182,797
+49,explore,All,median,True,gamma,0.4351529203748253,797
+49,explore,All,split,True,median,0.6544843508724806,798
+49,explore,All,split,True,gamma,0.40242349389474125,798
+49,explore,All,trim,True,median,0.8559988730664305,798
+49,explore,All,trim,True,gamma,0.5235139506159413,798
+49,confirm,All,mean,True,median,0.5902784509396756,847
+49,confirm,All,mean,True,gamma,0.9335642623836392,847
+49,confirm,Lepidoptera,mean,True,median,0.6113357690417516,232
+49,confirm,Plants,mean,True,median,0.7089550844310806,256
+49,confirm,Other animals,mean,True,median,0.46964076949595684,63
+49,confirm,Other insects,mean,True,median,1.285057039503319,86
+49,confirm,Fungi,mean,True,median,0.9688765878810031,45
+49,confirm,Vertebrates,mean,True,median,1.0141881465452178,156
+49,confirm,All,mean,False,median,0.7486496341562777,856
+49,confirm,All,mean,False,gamma,1.6755777487299588,856
+49,confirm,All,total,True,median,0.6238696946850057,847
+49,confirm,All,total,True,gamma,0.4483467590906284,847
+49,confirm,All,median,True,median,0.6227369068856092,847
+49,confirm,All,median,True,gamma,0.8896995527721431,847
+49,confirm,All,split,True,median,0.7463545304231248,847
+49,confirm,All,split,True,gamma,0.9145363904488744,847
+49,confirm,All,trim,True,median,0.5961647653816865,847
+49,confirm,All,trim,True,gamma,0.8071560133551365,847
+50,explore,All,mean,True,median,0.41339579949831895,796
+50,explore,All,mean,True,gamma,0.327380753922036,796
+50,explore,Lepidoptera,mean,True,median,1.339304427166797,212
+50,explore,Plants,mean,True,median,0.8907049547424006,227
+50,explore,Other animals,mean,True,median,1.9455631687998558,73
+50,explore,Other insects,mean,True,median,0.26707070869378785,91
+50,explore,Fungi,mean,True,median,0.17857925104045186,41
+50,explore,Vertebrates,mean,True,median,1.247460048581586,143
+50,explore,All,mean,False,median,0.6353492352980444,805
+50,explore,All,mean,False,gamma,1.219409337372367,805
+50,explore,All,total,True,median,0.6339207064691902,796
+50,explore,All,total,True,gamma,2.845473803255381,796
+50,explore,All,median,True,median,0.479292374352598,795
+50,explore,All,median,True,gamma,0.4607302537565228,795
+50,explore,All,split,True,median,0.5657677776754242,796
+50,explore,All,split,True,gamma,0.36591090379701124,796
+50,explore,All,trim,True,median,0.6867278270581676,796
+50,explore,All,trim,True,gamma,0.5019203944697369,796
+50,confirm,All,mean,True,median,0.7113073736793366,848
+50,confirm,All,mean,True,gamma,0.6195438779746271,848
+50,confirm,Lepidoptera,mean,True,median,1.6283537787215292,232
+50,confirm,Plants,mean,True,median,0.61274359390957,257
+50,confirm,Other animals,mean,True,median,0.337500875143001,63
+50,confirm,Other insects,mean,True,median,2.3079481559244295,86
+50,confirm,Fungi,mean,True,median,1.1083133005093542,45
+50,confirm,Vertebrates,mean,True,median,0.9710571951524556,156
+50,confirm,All,mean,False,median,0.7989690665476447,855
+50,confirm,All,mean,False,gamma,2.3805504307454974,855
+50,confirm,All,total,True,median,0.7720192884368675,848
+50,confirm,All,total,True,gamma,0.8099056881608527,848
+50,confirm,All,median,True,median,0.6012326889072166,848
+50,confirm,All,median,True,gamma,0.7499629096567392,848
+50,confirm,All,split,True,median,0.7707029159358589,848
+50,confirm,All,split,True,gamma,0.8774800523521803,848
+50,confirm,All,trim,True,median,0.7966897253532838,848
+50,confirm,All,trim,True,gamma,0.8493053151517294,848
+51,explore,All,mean,True,median,0.4124640129745406,796
+51,explore,All,mean,True,gamma,0.33656449451814097,796
+51,explore,Lepidoptera,mean,True,median,0.9304587184013894,212
+51,explore,Plants,mean,True,median,1.2019705260992881,227
+51,explore,Other animals,mean,True,median,1.4477176990973957,73
+51,explore,Other insects,mean,True,median,0.21420954291782793,91
+51,explore,Fungi,mean,True,median,0.01882784544919305,41
+51,explore,Vertebrates,mean,True,median,1.6641013389160668,143
+51,explore,All,mean,False,median,0.4235497826817698,805
+51,explore,All,mean,False,gamma,0.4963097978700887,805
+51,explore,All,total,True,median,0.7243074321520576,796
+51,explore,All,total,True,gamma,4.671995237170061,796
+51,explore,All,median,True,median,0.453158939924466,795
+51,explore,All,median,True,gamma,0.4220147771461816,795
+51,explore,All,split,True,median,0.7433112107479951,796
+51,explore,All,split,True,gamma,0.6981001105947509,796
+51,explore,All,trim,True,median,0.7831293798376012,796
+51,explore,All,trim,True,gamma,0.8557527764301199,796
+51,confirm,All,mean,True,median,0.5567425081210396,850
+51,confirm,All,mean,True,gamma,0.5990308189049643,850
+51,confirm,Lepidoptera,mean,True,median,1.5804675199321272,232
+51,confirm,Plants,mean,True,median,0.35264509803171323,256
+51,confirm,Other animals,mean,True,median,0.33741245231330774,63
+51,confirm,Other insects,mean,True,median,1.993460457025499,88
+51,confirm,Fungi,mean,True,median,0.7376183981109471,45
+51,confirm,Vertebrates,mean,True,median,2.4157213593426556,157
+51,confirm,All,mean,False,median,0.6894677216345577,856
+51,confirm,All,mean,False,gamma,1.5027793439242039,856
+51,confirm,All,total,True,median,0.6314402784545583,850
+51,confirm,All,total,True,gamma,0.5212804414706086,850
+51,confirm,All,median,True,median,0.592241279907036,850
+51,confirm,All,median,True,gamma,0.7453715876754696,850
+51,confirm,All,split,True,median,0.7908101869880989,850
+51,confirm,All,split,True,gamma,0.7641689986593357,850
+51,confirm,All,trim,True,median,0.5875362899524417,850
+51,confirm,All,trim,True,gamma,0.791231586046077,850
+52,explore,All,mean,True,median,0.7178043498915893,797
+52,explore,All,mean,True,gamma,0.5254533394035585,797
+52,explore,Lepidoptera,mean,True,median,1.2319298151573528,212
+52,explore,Plants,mean,True,median,0.9357239904016795,227
+52,explore,Other animals,mean,True,median,1.7723591530846574,73
+52,explore,Other insects,mean,True,median,0.20420210485313864,91
+52,explore,Fungi,mean,True,median,3.060415669427581e-07,42
+52,explore,Vertebrates,mean,True,median,1.6174029568996862,143
+52,explore,All,mean,False,median,0.7332912265329369,805
+52,explore,All,mean,False,gamma,0.5505789831309762,805
+52,explore,All,total,True,median,0.8341344257173041,797
+52,explore,All,total,True,gamma,2.3786740623287503,797
+52,explore,All,median,True,median,0.6171705684237679,796
+52,explore,All,median,True,gamma,0.4454343998701832,796
+52,explore,All,split,True,median,0.8693909249950746,797
+52,explore,All,split,True,gamma,0.4395702671833944,797
+52,explore,All,trim,True,median,0.778859842416832,797
+52,explore,All,trim,True,gamma,0.7140554529468212,797
+52,confirm,All,mean,True,median,0.7217132157809055,849
+52,confirm,All,mean,True,gamma,0.5031550925201284,849
+52,confirm,Lepidoptera,mean,True,median,0.9168224233441613,232
+52,confirm,Plants,mean,True,median,0.7295564996321766,256
+52,confirm,Other animals,mean,True,median,0.4270688359603733,64
+52,confirm,Other insects,mean,True,median,2.3279199376143445,86
+52,confirm,Fungi,mean,True,median,1.1641460894808533,45
+52,confirm,Vertebrates,mean,True,median,1.2551986974368805,157
+52,confirm,All,mean,False,median,0.8062038233553372,856
+52,confirm,All,mean,False,gamma,2.0928621876096507,856
+52,confirm,All,total,True,median,0.7906832280055395,849
+52,confirm,All,total,True,gamma,1.064771965168619,849
+52,confirm,All,median,True,median,0.6698617765598078,849
+52,confirm,All,median,True,gamma,0.7528227125586909,849
+52,confirm,All,split,True,median,0.7440482593950699,849
+52,confirm,All,split,True,gamma,0.6454483636387072,849
+52,confirm,All,trim,True,median,0.7020300237953475,849
+52,confirm,All,trim,True,gamma,0.724354459061342,849
+53,explore,All,mean,True,median,0.8554361377178541,795
+53,explore,All,mean,True,gamma,0.566452117329884,795
+53,explore,Lepidoptera,mean,True,median,1.5460552523940037,212
+53,explore,Plants,mean,True,median,1.0519991345648307,227
+53,explore,Other animals,mean,True,median,1.2623448455016908,73
+53,explore,Other insects,mean,True,median,0.43170751861363066,91
+53,explore,Fungi,mean,True,median,0.16386023789989482,41
+53,explore,Vertebrates,mean,True,median,1.2591192017254447,142
+53,explore,All,mean,False,median,0.894964296248176,805
+53,explore,All,mean,False,gamma,0.6185543936749487,805
+53,explore,All,total,True,median,0.9894603134641933,795
+53,explore,All,total,True,gamma,3.9147051982684022,795
+53,explore,All,median,True,median,0.8750353795000663,794
+53,explore,All,median,True,gamma,0.4777398721824523,794
+53,explore,All,split,True,median,0.9107180503115698,795
+53,explore,All,split,True,gamma,0.48759546277858995,795
+53,explore,All,trim,True,median,0.9029219313481686,795
+53,explore,All,trim,True,gamma,0.7164743802041954,795
+53,confirm,All,mean,True,median,0.5578810390173274,849
+53,confirm,All,mean,True,gamma,0.6662319345781464,849
+53,confirm,Lepidoptera,mean,True,median,1.1541138616060764,232
+53,confirm,Plants,mean,True,median,0.6091474483263093,256
+53,confirm,Other animals,mean,True,median,0.3407269538944207,63
+53,confirm,Other insects,mean,True,median,1.3186836621857658,88
+53,confirm,Fungi,mean,True,median,1.2141678223691172,45
+53,confirm,Vertebrates,mean,True,median,1.4372235042677879,156
+53,confirm,All,mean,False,median,0.585165881670605,855
+53,confirm,All,mean,False,gamma,1.5133652549807741,855
+53,confirm,All,total,True,median,0.5697068032017771,849
+53,confirm,All,total,True,gamma,0.9622102888550282,849
+53,confirm,All,median,True,median,0.652395825202468,849
+53,confirm,All,median,True,gamma,0.6797289493081561,849
+53,confirm,All,split,True,median,0.5685473684282839,849
+53,confirm,All,split,True,gamma,0.7686948554671352,849
+53,confirm,All,trim,True,median,0.5597958429480541,849
+53,confirm,All,trim,True,gamma,0.6757345687223923,849
+54,explore,All,mean,True,median,0.7558149367931177,796
+54,explore,All,mean,True,gamma,0.3324302578403721,796
+54,explore,Lepidoptera,mean,True,median,1.4539038936572029,212
+54,explore,Plants,mean,True,median,0.8995382676928542,227
+54,explore,Other animals,mean,True,median,1.2534047714613554,73
+54,explore,Other insects,mean,True,median,0.17053379691224746,91
+54,explore,Fungi,mean,True,median,0.22849919197637944,42
+54,explore,Vertebrates,mean,True,median,1.1309731004982764,142
+54,explore,All,mean,False,median,0.9480813966619609,805
+54,explore,All,mean,False,gamma,0.5021933302325524,805
+54,explore,All,total,True,median,0.8601087664721695,796
+54,explore,All,total,True,gamma,4.580165996465999,796
+54,explore,All,median,True,median,0.8279561955798522,795
+54,explore,All,median,True,gamma,0.4852084227828081,795
+54,explore,All,split,True,median,0.8122737035551589,796
+54,explore,All,split,True,gamma,0.4445757932567452,796
+54,explore,All,trim,True,median,0.8108260101151085,796
+54,explore,All,trim,True,gamma,0.6131882914538099,796
+54,confirm,All,mean,True,median,0.6199832605683407,849
+54,confirm,All,mean,True,gamma,1.0110386160734772,849
+54,confirm,Lepidoptera,mean,True,median,0.816651259398395,232
+54,confirm,Plants,mean,True,median,0.5968831117751032,256
+54,confirm,Other animals,mean,True,median,0.4653901965794392,64
+54,confirm,Other insects,mean,True,median,0.6562738970104859,86
+54,confirm,Fungi,mean,True,median,0.8506084153691602,45
+54,confirm,Vertebrates,mean,True,median,0.9718958409565182,157
+54,confirm,All,mean,False,median,0.6534232819913282,856
+54,confirm,All,mean,False,gamma,2.4263999758929704,856
+54,confirm,All,total,True,median,0.5774179999740242,849
+54,confirm,All,total,True,gamma,0.3447282156699586,849
+54,confirm,All,median,True,median,0.6234922420932186,849
+54,confirm,All,median,True,gamma,0.7549429196757685,849
+54,confirm,All,split,True,median,0.7683636599019309,849
+54,confirm,All,split,True,gamma,1.0383860410771415,849
+54,confirm,All,trim,True,median,0.6804049145804028,849
+54,confirm,All,trim,True,gamma,0.8153633481399263,849
+55,explore,All,mean,True,median,0.45663051024793805,798
+55,explore,All,mean,True,gamma,0.3348607461032618,798
+55,explore,Lepidoptera,mean,True,median,1.3010821070769893,212
+55,explore,Plants,mean,True,median,1.084620728008813,228
+55,explore,Other animals,mean,True,median,2.066211551072048,73
+55,explore,Other insects,mean,True,median,0.19028428297573485,91
+55,explore,Fungi,mean,True,median,0.03424995864954312,42
+55,explore,Vertebrates,mean,True,median,1.3234913750038622,143
+55,explore,All,mean,False,median,0.47070840422445054,805
+55,explore,All,mean,False,gamma,0.5680153198332062,805
+55,explore,All,total,True,median,0.8461095499832042,798
+55,explore,All,total,True,gamma,3.848212179398037,798
+55,explore,All,median,True,median,0.49965019674083694,797
+55,explore,All,median,True,gamma,0.38712211835570554,797
+55,explore,All,split,True,median,0.6575128068518807,798
+55,explore,All,split,True,gamma,0.4716812398511243,798
+55,explore,All,trim,True,median,0.772785232208841,798
+55,explore,All,trim,True,gamma,0.6652130264853715,798
+55,confirm,All,mean,True,median,0.867751904805044,847
+55,confirm,All,mean,True,gamma,0.5172217715444506,847
+55,confirm,Lepidoptera,mean,True,median,1.2211114256830522,232
+55,confirm,Plants,mean,True,median,0.5890988705670228,256
+55,confirm,Other animals,mean,True,median,0.5367645525998213,63
+55,confirm,Other insects,mean,True,median,0.5399523088478191,86
+55,confirm,Fungi,mean,True,median,1.18001938938581,45
+55,confirm,Vertebrates,mean,True,median,0.9888965092748989,156
+55,confirm,All,mean,False,median,0.9255815055452028,856
+55,confirm,All,mean,False,gamma,1.1710191435706652,856
+55,confirm,All,total,True,median,0.9265956186416754,847
+55,confirm,All,total,True,gamma,0.6003576351433938,847
+55,confirm,All,median,True,median,0.62438030233489,847
+55,confirm,All,median,True,gamma,0.7045110692102876,847
+55,confirm,All,split,True,median,0.8028717379313343,847
+55,confirm,All,split,True,gamma,0.8826572471217693,847
+55,confirm,All,trim,True,median,0.6036609517295065,847
+55,confirm,All,trim,True,gamma,0.6983363222861577,847
+56,explore,All,mean,True,median,0.6764644112226651,799
+56,explore,All,mean,True,gamma,0.311559739127641,799
+56,explore,Lepidoptera,mean,True,median,1.40821494336281,212
+56,explore,Plants,mean,True,median,0.7408662784139344,228
+56,explore,Other animals,mean,True,median,1.4790402048926163,73
+56,explore,Other insects,mean,True,median,0.15286940138369365,91
+56,explore,Fungi,mean,True,median,0.08343277106471235,43
+56,explore,Vertebrates,mean,True,median,2.011082689156804,143
+56,explore,All,mean,False,median,0.6837847437929517,805
+56,explore,All,mean,False,gamma,0.5332477517773448,805
+56,explore,All,total,True,median,0.7111499962607392,799
+56,explore,All,total,True,gamma,2.7338672871236036,799
+56,explore,All,median,True,median,0.6969051454193458,798
+56,explore,All,median,True,gamma,0.3439586902819694,798
+56,explore,All,split,True,median,0.47999304196331305,799
+56,explore,All,split,True,gamma,0.396722462678517,799
+56,explore,All,trim,True,median,0.8035016565793036,799
+56,explore,All,trim,True,gamma,0.4953904807729305,799
+56,confirm,All,mean,True,median,0.6879433269597368,848
+56,confirm,All,mean,True,gamma,0.9053623950413394,848
+56,confirm,Lepidoptera,mean,True,median,1.1622361658322224,232
+56,confirm,Plants,mean,True,median,0.5885230871027013,256
+56,confirm,Other animals,mean,True,median,0.35320695218126824,63
+56,confirm,Other insects,mean,True,median,2.4068918925186336,86
+56,confirm,Fungi,mean,True,median,1.5947591911676762,45
+56,confirm,Vertebrates,mean,True,median,1.1963622634305817,157
+56,confirm,All,mean,False,median,0.7093395324912508,856
+56,confirm,All,mean,False,gamma,2.655056281135502,856
+56,confirm,All,total,True,median,0.8174641818652705,848
+56,confirm,All,total,True,gamma,0.8761992135483615,848
+56,confirm,All,median,True,median,0.6424203035787367,848
+56,confirm,All,median,True,gamma,0.7193149544517569,848
+56,confirm,All,split,True,median,0.7801495433965739,848
+56,confirm,All,split,True,gamma,0.7574197875089789,848
+56,confirm,All,trim,True,median,0.7678552297250169,848
+56,confirm,All,trim,True,gamma,0.7530613056364343,848
+57,explore,All,mean,True,median,0.8947960149342671,797
+57,explore,All,mean,True,gamma,0.4447169070879307,797
+57,explore,Lepidoptera,mean,True,median,1.162513714429398,212
+57,explore,Plants,mean,True,median,1.0894849946271545,227
+57,explore,Other animals,mean,True,median,1.2751867148144151,73
+57,explore,Other insects,mean,True,median,0.2149107392459899,91
+57,explore,Fungi,mean,True,median,3.060796602719494e-07,42
+57,explore,Vertebrates,mean,True,median,0.9982155277246658,143
+57,explore,All,mean,False,median,0.9821278259946981,805
+57,explore,All,mean,False,gamma,3.212304862614552,805
+57,explore,All,total,True,median,0.9738899447015101,797
+57,explore,All,total,True,gamma,2.783014467264873,797
+57,explore,All,median,True,median,0.6592628168608053,796
+57,explore,All,median,True,gamma,0.4004616003285686,796
+57,explore,All,split,True,median,0.6895868519757726,797
+57,explore,All,split,True,gamma,0.6931225212216485,797
+57,explore,All,trim,True,median,0.8369156018579172,797
+57,explore,All,trim,True,gamma,0.5656950530255582,797
+57,confirm,All,mean,True,median,0.6453358383050735,849
+57,confirm,All,mean,True,gamma,0.6115453627991861,849
+57,confirm,Lepidoptera,mean,True,median,1.7630214099807338,232
+57,confirm,Plants,mean,True,median,0.5828884449994647,256
+57,confirm,Other animals,mean,True,median,0.3693027184550354,63
+57,confirm,Other insects,mean,True,median,1.1807245803171365,86
+57,confirm,Fungi,mean,True,median,1.1094921316137683,45
+57,confirm,Vertebrates,mean,True,median,1.122828974587295,158
+57,confirm,All,mean,False,median,0.6764661355128944,856
+57,confirm,All,mean,False,gamma,1.2811689905271655,856
+57,confirm,All,total,True,median,0.5955353476925217,849
+57,confirm,All,total,True,gamma,0.8240777372468917,849
+57,confirm,All,median,True,median,0.6395606130692512,849
+57,confirm,All,median,True,gamma,0.7929192814726739,849
+57,confirm,All,split,True,median,0.7745555361305437,849
+57,confirm,All,split,True,gamma,0.8745637300608259,849
+57,confirm,All,trim,True,median,0.6695971041642647,849
+57,confirm,All,trim,True,gamma,0.9044658210056228,849
+58,explore,All,mean,True,median,0.47237592152743724,796
+58,explore,All,mean,True,gamma,0.2674216711540986,796
+58,explore,Lepidoptera,mean,True,median,1.1871732234258932,212
+58,explore,Plants,mean,True,median,0.7445007304484623,227
+58,explore,Other animals,mean,True,median,2.322244604117855,73
+58,explore,Other insects,mean,True,median,0.2327044871197621,91
+58,explore,Fungi,mean,True,median,0.06047073478490294,41
+58,explore,Vertebrates,mean,True,median,1.4704173227004556,143
+58,explore,All,mean,False,median,0.4839619113103897,805
+58,explore,All,mean,False,gamma,1.6582166331129657,805
+58,explore,All,total,True,median,0.7044371093019596,796
+58,explore,All,total,True,gamma,2.3642107417790745,796
+58,explore,All,median,True,median,0.6957303411160597,795
+58,explore,All,median,True,gamma,0.3694304650839739,795
+58,explore,All,split,True,median,0.7390901141668637,796
+58,explore,All,split,True,gamma,0.5838320689395999,796
+58,explore,All,trim,True,median,0.8264643411255674,796
+58,explore,All,trim,True,gamma,0.711440089662747,796
+58,confirm,All,mean,True,median,0.5277366438293314,847
+58,confirm,All,mean,True,gamma,0.7324020282305327,847
+58,confirm,Lepidoptera,mean,True,median,0.7571478951822841,232
+58,confirm,Plants,mean,True,median,0.4718446722480817,256
+58,confirm,Other animals,mean,True,median,0.3381120905274456,63
+58,confirm,Other insects,mean,True,median,0.6211581914243546,86
+58,confirm,Fungi,mean,True,median,1.1979890378780904,45
+58,confirm,Vertebrates,mean,True,median,1.1240443493592114,156
+58,confirm,All,mean,False,median,0.5617412285808049,855
+58,confirm,All,mean,False,gamma,1.5703694759556792,855
+58,confirm,All,total,True,median,0.4670276490704503,847
+58,confirm,All,total,True,gamma,0.4579241068847375,847
+58,confirm,All,median,True,median,0.5286375020818055,847
+58,confirm,All,median,True,gamma,0.5299248738242017,847
+58,confirm,All,split,True,median,0.5738489601263478,847
+58,confirm,All,split,True,gamma,0.7056989083673049,847
+58,confirm,All,trim,True,median,0.5977681059697462,847
+58,confirm,All,trim,True,gamma,0.6626822722377064,847
+59,explore,All,mean,True,median,0.6874417899095049,797
+59,explore,All,mean,True,gamma,0.3088868275959089,797
+59,explore,Lepidoptera,mean,True,median,1.1763594981506207,212
+59,explore,Plants,mean,True,median,1.020045030294854,228
+59,explore,Other animals,mean,True,median,1.9466502433470412,73
+59,explore,Other insects,mean,True,median,0.2641348125722135,91
+59,explore,Fungi,mean,True,median,0.4764859303336876,42
+59,explore,Vertebrates,mean,True,median,1.8175503818966132,142
+59,explore,All,mean,False,median,0.7957860868177266,805
+59,explore,All,mean,False,gamma,0.8283750908465244,805
+59,explore,All,total,True,median,0.8436594381193787,797
+59,explore,All,total,True,gamma,2.89514852151081,797
+59,explore,All,median,True,median,0.7857508388298523,796
+59,explore,All,median,True,gamma,0.2949837266198184,796
+59,explore,All,split,True,median,0.6243855234256405,797
+59,explore,All,split,True,gamma,0.6557733372198944,797
+59,explore,All,trim,True,median,0.7245611430093138,797
+59,explore,All,trim,True,gamma,0.6230471418186451,797
+59,confirm,All,mean,True,median,0.5675071415986409,848
+59,confirm,All,mean,True,gamma,0.4441549237030437,848
+59,confirm,Lepidoptera,mean,True,median,0.6962936503037657,232
+59,confirm,Plants,mean,True,median,1.0090052656825985,256
+59,confirm,Other animals,mean,True,median,0.5108121218590571,64
+59,confirm,Other insects,mean,True,median,0.7672556406959168,86
+59,confirm,Fungi,mean,True,median,1.5742958878444566,45
+59,confirm,Vertebrates,mean,True,median,0.9847610428281858,156
+59,confirm,All,mean,False,median,0.6870223656675765,856
+59,confirm,All,mean,False,gamma,1.370010994133164,856
+59,confirm,All,total,True,median,0.776085752903373,848
+59,confirm,All,total,True,gamma,0.6723973569531791,848
+59,confirm,All,median,True,median,0.6084443331927358,848
+59,confirm,All,median,True,gamma,0.7031951901402166,848
+59,confirm,All,split,True,median,0.8407318375011609,848
+59,confirm,All,split,True,gamma,0.9008341346549905,848
+59,confirm,All,trim,True,median,0.6693625215295164,848
+59,confirm,All,trim,True,gamma,0.5730851589949603,848

@@ -1,0 +1,7 @@
+"""22_build_new.py -- regions for the never-used species and genes."""
+import os, sys, json, regions as G, pandas as pd, vert as VT; D = os.environ.get("GENES_NEW", G.H + "/inputs/genes_new"); old = json.load(open(G.R0 + "/data/genes/plan.json"))
+s = pd.read_csv(G.R0 + "/data/species.csv", low_memory=False).drop_duplicates("taxid").set_index("taxid").species.str.split().str[:2].str.join("_")
+for g in ("fishes", "birds", "mammals"):
+    f = f"{D}/{g}_new.genes.tsv"; f = f if os.path.exists(f) else f + ".gz"
+    used = set(pd.read_csv(f"{G.R0}/data/genes/{g}.genes.tsv.gz", sep="\t", header=None, usecols=[2])[2]); gg = VT.load_genes(f); p = pd.concat([pd.DataFrame(dict(species=s.get(k, str(k)), gene=d.index.values, chrom=d.acc.values, mid=d.mid.values)) for k, d in gg.items() if k not in old[g]["taxids"]]); n0 = p.gene.nunique(); p = p[~p.gene.isin(used)].drop_duplicates(["species", "gene"]); p.to_pickle(f"{G.H}/inputs/{g}_allnewpos.pkl")
+    n = p.species.nunique(); fr = p.groupby("gene").species.nunique(); p = p[p.gene.isin(fr[fr >= .7 * n].index)]; r = G.adjacency(p); W = r.pivot_table(index="species", columns="region", values="length", aggfunc="first"); ch = G.chains(W.columns); W.to_pickle(f"{G.H}/inputs/{g}_new_regions.pkl"); pd.to_pickle(dict(chains=ch), f"{G.H}/inputs/{g}_new_chains.pkl"); p.to_pickle(f"{G.H}/inputs/{g}_new_positions.pkl"); print(g, "species", n, "genes drawn", n0, "unused", p.gene.nunique(), "regions", W.shape[1], "runs", len(ch))

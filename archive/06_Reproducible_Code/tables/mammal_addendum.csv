@@ -1,0 +1,15 @@
+step,loss_claims_void,test,raw_p,holm_p,passes,observed,null_mean,null_95,p,control,median_abs_loss,median_abs_net,test_median_abs_loss,test_median_abs_net,pairs,difference,lo,hi,tail,end,chromosomes,coordination,null_sd,r,finite
+controls,False,,,,,,,,,,,,,,,,,,,,,,,,
+primary,,M1 loss,0.0217978202179782,0.0653934606539346,False,,,,,,,,,,,,,,,,,,,,
+primary,,M2a terminal loss contrast,0.0240975902409759,0.0653934606539346,False,,,,,,,,,,,,,,,,,,,,
+primary,,M4 inheritance across chromosome halves,0.0384807596201899,0.0653934606539346,False,,,,,,,,,,,,,,,,,,,,
+calibrated null (loss claims need this P < 0.05 as well as the Holm-adjusted frozen P),,M1,,,,0.05080639143100142,0.006762530897088365,0.04708033221791368,0.03896103896103896,,,,,,,,,,,,,,,,
+calibrated null (loss claims need this P < 0.05 as well as the Holm-adjusted frozen P),,M2a,,,,0.06675525303162591,0.0078934092805082,0.061882208516200105,0.03496503496503497,,,,,,,,,,,,,,,,
+control scale (secondary),,,,,,,,,,CanFam4/CanFam6,0.0819856917694373,0.0032644163836528,0.25910330077342547,0.0360610621155118,,,,,,,,,,,
+control scale (secondary),,,,,,,,,,Mm10/Mm39,0.0,0.0,0.25910330077342547,0.0360610621155118,,,,,,,,,,,
+control scale (secondary),,,,,,,,,,Rn6/Rn7,0.06994213777801081,0.013070204928592,0.25910330077342547,0.0360610621155118,,,,,,,,,,,
+M2b corrected,,,,,,,,,,,,,,,11.0,0.045368018747227,-0.042195509514957805,0.16526245955578828,0.22133893305334734,,,,,,
+M6 corrected,,,,,,,,,,,,,,,11.0,-0.022750255073563194,-0.2513363838681841,0.2037764215227039,0.5777711114444278,,,,,,
+M2a by end (secondary),,,,,,,,,0.008599140085991401,,,,,,11.0,,-0.03332167822561784,0.22501209628379518,,high-coordinate end,13.818181818181818,0.08386740768379106,0.02967992658236247,,
+M2a by end (secondary),,,,,,,,,0.12388761123887611,,,,,,11.0,,-0.035195543396915996,0.14600810138840026,,low-coordinate end,13.818181818181818,0.03449986544345228,0.029700001968909238,,
+"M4 sensitivity, h refitted per permutation",,,,,,,,0.22609546177017503,0.058941058941058944,,,,,,,,,,,,,,,0.2010653883064672,True

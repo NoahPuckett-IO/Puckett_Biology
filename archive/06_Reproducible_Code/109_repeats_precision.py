@@ -1,0 +1,8 @@
+"""109_repeats_precision.py -- AFTER the frozen repeat test failed: could it have seen the effect? Sampling error of each pair's repeat contrast, from resampling chromosomes, and the power to detect a slope of 1 (repeats explain the whole shift) or 0.5, given that error plus the observed extra scatter among pairs (repeat contrasts unrelated to the shift)."""
+import numpy as np, pandas as pd; rng = np.random.default_rng(0); rows = []
+for lab, w, p in (("repeatMasker", "inputs/repeats_windows.csv", "tables/repeats_pairs.csv"), ("repeatModeler", "inputs/repeats_windows_modeler.csv", "tables/repeats_modeler_pairs.csv")):
+    W = pd.read_csv(w); W["end"] = W.u < .2; W["x"] = -np.log(1 - W.F.clip(upper=.95)); C = W.groupby(["species", "chrom", "end"]).x.mean().unstack(); C = (C[True] - C[False]).rename("R").reset_index(); se = C.groupby("species").R.agg(lambda v: v.std(ddof=1) / np.sqrt(len(v))); q = pd.read_csv(p); v = q.a.map(se) ** 2 + q.b.map(se) ** 2; x = .70 * q.m.values; y = q.dR_F.values; sd = np.sqrt(np.mean(y ** 2)); c = lambda Y: (Y @ x) / np.sqrt((Y ** 2).sum(1) * np.sum(x ** 2)); n = len(x)
+    def power(b, s, B=4000):
+        Y = b * x + rng.normal(0, s, (B, n)); o = c(Y); f = rng.choice([-1, 1], (400, n)); N = np.array([c(y_ * f) for y_ in Y[:1000]]); return np.mean([(1 + np.sum(a >= k - 1e-12)) / 401 < .05 for a, k in zip(N, o[:1000])])
+    rows.append(dict(track=lab, pairs=n, sampling_se=np.sqrt(v.mean()), observed_spread=sd, expected_size=np.sqrt(np.mean(x ** 2)), power_full_noise_only=power(1, np.sqrt(v.mean())), power_full=power(1, sd), power_half=power(.5, sd)))
+R = pd.DataFrame(rows); R.to_csv("tables/repeats_precision.csv", index=False); print(R.round(3).to_string())

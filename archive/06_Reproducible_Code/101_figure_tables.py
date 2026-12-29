@@ -1,0 +1,11 @@
+"""101_figure_tables.py -- small tables behind figure E: pair means of gene-length and gap shifts in vertebrates, and profiles of length change along chromosomes for the clearest episodes and for same-species pairs."""
+import importlib, numpy as np, pandas as pd, warnings; warnings.filterwarnings("ignore"); P98 = importlib.import_module("98_pair_level"); M85 = P98.M85; T80 = P98.T80; T81 = importlib.import_module("81_gene_bodies"); S, P = M85.S, M85.P; out = []
+for g in ("fishes", "fishes_new", "birds", "birds_new", "mammals", "mammals_new", "squamates", "amphibians"):
+    fs, tree = T81.SETS[g]; D = {t: d for t, d in T81.load(fs).items() if t in T81.lin}
+    if tree: T = S.TREES[tree](); by = {T81.nm[t]: t for t in D}; pr = [(by[a], by[b]) for a, b, _ in S.disjoint_pairs(T, sorted(by))]
+    else: pr = [(a, b) for a, b, _ in P.taxonomy_pairs({t: T81.lin[t] for t in D})]
+    x = [T81.frames(D[a], D[b], k) for k, (a, b) in enumerate(pr)]; x = [i for i in x if i[0] is not None]; out += [dict(group=g, gene=a.mean(), gap=b.mean(), n=len(a)) for a, b in P98.join(pd.concat([i[0] for i in x]), pd.concat([i[1] for i in x]))]
+pd.DataFrame(out).to_csv("tables/figE_genes_gaps.csv", index=False); E = pd.read_csv("tables/episodic_pairs_ensembl.csv"); pick = list(E[E.kind == "between species"].sort_values("post", ascending=False).head(4)[["a", "b"]].itertuples(index=False, name=None)) + [("btaurus", "bihybrid"), ("mmpwkphj", "mmwsbeij")]; rows = []
+for a, b in pick:
+    x, y = T80.ens(a + "_gene_ensembl"), T80.ens(b + "_gene_ensembl"); f = P.pair_frame(x[["chrom", "mid"]], y[["chrom", "mid"]], 0); f["z"] = f.z.clip(*np.percentile(f.z, [2, 98])); f["r"] = f.z - f.groupby("c").z.transform("mean"); l = f.ll - f.groupby("c").ll.transform("mean"); f["r"] -= l * np.dot(l, f.r) / np.dot(l, l); f["bin"] = np.minimum((f.u * 20).astype(int), 9); q = f.groupby(["c", "bin"]).r.mean().unstack(); q = q[f.groupby("c").size() >= 50]; rows += [dict(a=a, b=b, bin=j, pos=(j + .5) / 20, mean=q[j].mean(), se=q[j].std() / np.sqrt(q[j].notna().sum()), chroms=len(q)) for j in q]
+R = pd.DataFrame(rows); R.to_csv("tables/figE_profiles.csv", index=False); print(R.pivot_table(index=["a", "b", "chroms"], columns="bin", values="mean").round(3).to_string()); print(pd.DataFrame(out)[["gene", "gap"]].corr(method="spearman"))

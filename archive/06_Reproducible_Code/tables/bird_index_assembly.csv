@@ -1,0 +1,7 @@
+what,r,p,n
+index against terminal fragmentation,0.0489019258758359,0.7329267073292671,
+interior-only index against terminal fragmentation,0.47256185666816725,0.0007999200079992001,
+"relatives predict the index, terminal fragmentation removed (phylogenetic regression)",0.7425102569919166,0.00024993751562109475,
+relatives predict the interior-only index,0.2614786149024763,0.05073731567108223,
+"interior-only alignment index against gene-based index, birds",-0.21732743953834824,,13.0
+"interior-only alignment index against gene-based index, birds_new",0.10470226935730106,,12.0

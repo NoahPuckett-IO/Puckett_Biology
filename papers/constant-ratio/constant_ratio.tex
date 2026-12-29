@@ -1,0 +1,253 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amssymb,amsmath,amsthm,mathtools}
+\usepackage{graphicx,booktabs,array}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=1.6em,itemsep=2pt,topsep=3pt}
+\graphicspath{{../../archive/07_Figures_and_Visualizations/}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
+\emergencystretch=2em
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\E}{\mathbb{E}}
+\DeclareMathOperator{\Cov}{Cov}
+\DeclareMathOperator{\Beta}{Beta}
+
+\title[A constant ratio can imitate any law up to the square]{Comparing parts with the whole: a constant ratio\\ can imitate any scaling law up to the square}
+\author{Noah Puckett}
+\thanks{This has not been peer reviewed, and the proofs have not been checked by a person. The mathematics and text were made by
+an AI system. The section \emph{Status and provenance} at the end has the details.}
+\date{20 December 2026}
+
+\begin{document}
+\begin{abstract}
+Comparative studies often ask whether the parts of a system change in proportion to the whole. A natural plot sets the
+variance among parts against the net change between two species. We show that this plot cannot answer the question. If parts
+and whole keep an exactly constant ratio, but species pairs differ in divergence, every law $a+c|u|^p$ with $0\le p\le 2$ can
+arise exactly, and none with $p>2$ can. The curve does not reveal the ratio either: each of these laws arises for every value
+of it. We then give a test that needs no divergence times. In simulation it held its $5\%$ level for five very different
+mixtures of divergence, with rejection rates of $4$ to $7\%$.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+Let $U$ be the net log change between two species and $s^2$ the variance among their parts, for example their chromosomes.
+Pairs with large $|U|$ tend to be older or faster-evolving, so $s^2$ rises with $|U|$ even when nothing about the ratio of the
+two changes. An earlier version of this project fitted an exponent near $0.7$ to chromosome data and read it as large changes
+becoming increasingly genome-wide. The results below show why that reading was not justified, and it is withdrawn.
+
+\subsection*{The model}
+For a pair of species let $V>0$ be the accumulated variance of the shared change, with any distribution $G$ such that
+$\E\sqrt V<\infty$. Given $V$, the shared change is $U\sim N(0,V)$. The variance $s^2$ among the $\nu+1$ parts satisfies
+$\nu s^2/(\rho V)\sim\chi^2_\nu$, independent of $U$. The ratio $\rho$ is the same for every pair. Write
+$m(u)=\E[V\mid U=u]$, so that $\E[s^2\mid U=u]=\rho\,m(u)$.
+
+\subsection*{Known ingredients}
+For the density $f$ of $U$ one has $m(u)f(u)=\int_u^\infty tf(t)\,dt$, and hence
+$f(u)=\frac{C}{m(u)}\exp\bigl(-\int_0^u\frac{t}{m(t)}\,dt\bigr)$. Cambanis, Fotopoulos and He \cite{CFH} give this for scale
+mixtures in any dimension, with credit to earlier authors, and $m$ is also the Stein kernel of a variance mixture
+\cite{Saumard}. An even density is a normal variance mixture exactly when $f(\sqrt x)$ is completely monotone \cite{AM}.
+
+\section{Which curves are possible}
+
+\begin{theorem}\label{thm:curves}
+Let $m\colon[0,\infty)\to(0,\infty)$ be continuous, and put
+\[
+H(x)=\exp\Bigl(-\frac12\int_0^x\frac{ds}{m(\sqrt s)}\Bigr).
+\]
+Then $m(u)=\E[V\mid U=u]$ for some $G$ with $\E\sqrt V<\infty$ if and only if $H$ is completely monotone and $H(x)\to0$ as
+$x\to\infty$. In that case $G$ is unique.
+\end{theorem}
+
+\begin{proof}
+Suppose first that $m$ arises from $G$. Let $K(u)=\int_u^\infty tf(t)\,dt=m(u)f(u)$, which is finite because $\E|U|<\infty$,
+and $K(\infty)=0$. Since $K'(u)=-uf(u)=-\frac{u}{m(u)}K(u)$, substituting $s=t^2$ gives $K(u)=K(0)H(u^2)$. So $H(\infty)=0$. Also
+\[
+K(u)=(2\pi)^{-1/2}\int\sqrt v\,e^{-u^2/2v}\,dG(v),
+\]
+so $H(x)$ is a mixture of exponentials $e^{-x/2v}$ and is completely monotone.
+
+Conversely, by Bernstein's theorem $H(x)=\int e^{-x\lambda}\,dQ(\lambda)$ with $Q$ a probability measure, because $H(0)=1$. $Q$
+has no mass at $0$ because $H(\infty)=0$. Put $v=1/(2\lambda)$ and $dG(v)\propto v^{-1/2}\,dQ$. This measure is finite when
+$\int\lambda^{1/2}\,dQ<\infty$, which holds because $\int\lambda\,dQ=-H'(0^+)=1/(2m(0))<\infty$. After normalising,
+$\E\sqrt V=1/\int v^{-1/2}\,dQ<\infty$ and $K(u)\propto H(u^2)$. Then $\E[V\mid u]=K/f=-uK/K'=m(u)$. Uniqueness follows from
+uniqueness of Laplace transforms.
+\end{proof}
+
+\begin{corollary}\label{cor:range}
+For every $a,c>0$ and $0\le p\le 2$ the curve $m(u)=a+c|u|^p$ is produced exactly by a constant ratio. For $p>2$ it is
+impossible.
+\end{corollary}
+
+\begin{proof}
+For $0\le p\le 2$ the function $x\mapsto a+cx^{p/2}$ is a Bernstein function, so its reciprocal is completely monotone. Then
+$\psi(x)=\frac12\int_0^x\frac{ds}{a+cs^{p/2}}$ has a completely monotone derivative, so $\psi$ is a Bernstein function and
+$H=e^{-\psi}$ is completely monotone. Moreover $\psi(x)\to\infty$ exactly when $p\le 2$, logarithmically at $p=2$. For $p>2$ we
+have $\psi(\infty)<\infty$, so $H(\infty)>0$.
+\end{proof}
+
+A fitted floor, slope and exponent, however precise, therefore say nothing about whether the ratio is constant. An exponent
+above $2$ would.
+
+\begin{proposition}\label{prop:shape}
+\textup{(i)} $m$ never falls as $|u|$ grows: $m'(u)=-u\,\Cov(V,1/V\mid U=u)\ge0$, with equality for $u>0$ only if $V$ is constant.
+
+\textup{(ii)} The local slope
+$\frac{d\ln m}{d\ln u}=u^2\bigl(\E[1/V\mid u]-\frac1{m(u)}\bigr)$ is not bounded by $2$.
+\end{proposition}
+
+\begin{proof}
+The posterior density of $V$ is proportional to $v^{-1/2}e^{-u^2/2v}\,dG(v)$, and the derivative of its logarithm in $u$ is
+$-u/v$. So $m'=\Cov(V,-u/V\mid u)$, and $V$ and $1/V$ are oppositely ordered. For (ii), expand
+$\Cov(V,1/V\mid u)=1-m\,\E[1/V\mid u]$. Ages $0.01$ with weight $90\%$ and $1$ with weight $10\%$ give a steepest local slope of
+$4.95$.
+\end{proof}
+
+Part (i) is due to Cambanis, Fotopoulos and He \cite{CFH}. The limit of $2$ applies to laws of the form in
+Corollary~\ref{cor:range} and to long-run growth, since $\int^\infty\frac{t}{m(t)}\,dt$ must diverge.
+
+\section{The curve hides the ratio}
+
+\begin{proposition}\label{prop:hidden}
+Suppose only $y(u)=\E[s^2\mid U=u]=\rho\,m(u)$ is observed and $\rho$ is unknown. Let $y$ be continuous and positive, and put
+$\psi(x)=\frac12\int_0^x\frac{ds}{y(\sqrt s)}$.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $y$ is attained with ratio $\rho$ if and only if $e^{-\rho\psi}$ is completely monotone and $\psi(\infty)=\infty$.
+\item $y$ is attained with every $\rho>0$ if and only if $1/y(\sqrt s)$ is completely monotone and $\psi(\infty)=\infty$.
+\item Every $a+c|u|^p$ with $a,c>0$ and $0\le p\le 2$ is attained with every $\rho$, and with $p>2$ with none.
+\item Given the curve, the density of $U$ is $f(u)\propto\frac1{y(u)}\exp\bigl(-\rho\int_0^u\frac{t\,dt}{y(t)}\bigr)$, so $\rho$ is
+identified by the distribution of $U$ once the curve is known.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) is Theorem~\ref{thm:curves} with $m=y/\rho$, for which $H=e^{-\rho\psi}$. For (ii), $e^{-\rho\psi}$ is completely monotone for
+every $\rho>0$ exactly when $\psi$ is a Bernstein function, that is, when $\psi'=\frac1{2y(\sqrt\cdot)}$ is completely monotone. For
+(iii), Corollary~\ref{cor:range} showed that $1/(a+cs^{p/2})$ is completely monotone for $p\le2$ and that $\psi(\infty)<\infty$ for
+$p>2$. (iv) is the known density formula with $m=y/\rho$.
+\end{proof}
+
+\begin{remark}
+The condition in (ii) is strict. The curve from two equally weighted rates $\lambda=1$ and $5$ has
+$H=\frac12(e^{-x}+e^{-5x})$ and is attained with $\rho=1$. It is not attained with $\rho=\frac12$, because $\sqrt H$ would have to
+be the transform of an independent square root of a law on two points, and there is none.
+\end{remark}
+
+\section{Shared change in several dimensions}
+
+\begin{theorem}
+Let $\mathbf U\in\mathbb R^d$ with $\mathbf U\mid V\sim N(0,VI_d)$ and $u=|\mathbf U|$, and suppose $\E[V^{1-d/2}]<\infty$. Then
+$m(u)=\E[V\mid u]$ satisfies the condition of Theorem~\ref{thm:curves}, with the same $H$. For $d\le2$ every such curve is
+attained. For $d>2$ it is attained if also $\int\lambda^{1-d/2}\,dQ(\lambda)<\infty$. In particular $a+c|u|^p$ with $0\le p<2$ is
+attained in every dimension, and $p=2$ exactly when $d<2+1/c$.
+\end{theorem}
+
+\begin{proof}
+Let $f_d(u)=\int(2\pi v)^{-d/2}e^{-u^2/2v}\,dG(v)$. Since $\int_u^\infty te^{-t^2/2v}\,dt=ve^{-u^2/2v}$, again
+$K(u):=\int_u^\infty tf_d(t)\,dt=m(u)f_d(u)$ and $K'=-\frac umK$, so $K(u)=K(0)H(u^2)$. Also
+\[
+K(u)=(2\pi)^{-d/2}\int v^{1-d/2}e^{-u^2/2v}\,dG(v),
+\]
+a mixture of exponentials in $u^2$, so $H$ is completely monotone with $H(\infty)=0$.
+
+Conversely, given $H=\int e^{-x\lambda}\,dQ$, put $v=1/(2\lambda)$ and $dG\propto v^{d/2-1}\,dQ\propto\lambda^{1-d/2}\,dQ$. For
+$d\le2$ this is finite because $\int\lambda\,dQ<\infty$, and for $d>2$ under the stated condition. Then $K=mf_d$ gives
+$\E[V\mid u]=m(u)$. For $p<2$, $H$ falls faster than any power of $x$, so $Q$ has finite negative moments of every order. For $p=2$,
+$H(x)=(1+cx/a)^{-1/(2c)}$, so $Q$ is a gamma law with shape $1/(2c)$, and the condition becomes $d<2+1/c$.
+\end{proof}
+
+\section{A test without divergence times}
+
+\begin{theorem}\label{thm:test}
+Let $T=U^2+\nu s^2/\rho$ and $B=U^2/T$. Under the constant-ratio model $B\sim\Beta(\frac12,\frac\nu2)$, and $B$ is independent of
+$T$, for every $G$.
+\end{theorem}
+
+\begin{proof}
+Given $V$, the variables $U^2/V\sim\chi^2_1$ and $\nu s^2/(\rho V)\sim\chi^2_\nu$ are independent. Hence $B$ is
+$\Beta(\frac12,\frac\nu2)$ and independent of their sum, so of $T$. The law of $B$ does not involve $V$, so $B$ is independent of
+$(T,V)$.
+\end{proof}
+
+Any statistic can therefore be calibrated without divergence times: hold $T$ fixed, redraw $B$, and recompute. With $\rho$ known the
+calibration is exact. With $\rho$ estimated it is approximate, and its level is checked by simulation (Figure~\ref{fig:math}). An
+association between $B$ and $T$ means that the ratio changes with the amount of evolution. In simulated sets of $100$ pairs the test
+detected a changing ratio in $40$ to $100\%$ of cases.
+
+\begin{figure}[ht]\centering
+\includegraphics[width=.95\textwidth]{figure_C_mathematics}
+\caption{(a) Laws that a constant ratio reproduces exactly ($p\le2$), and one that it cannot. (b) Rejection rates of the test at the
+$5\%$ level, with $25$ degrees of freedom and $300$ simulated data sets of $100$ pairs.}\label{fig:math}
+\end{figure}
+
+\section{Application}
+
+\begin{table}[ht]
+\caption{Association between $B$ and $T$. A constant ratio gives zero.}\label{tab:data}
+\footnotesize\centering
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+\textit{Data} & \textit{Pairs} & \textit{Association} & \textit{P}\\
+\midrule
+Lepidoptera, matched chromosomes & 89 & $-0.10$ & $0.33$\\
+Birds, matched chromosomes & 30 & $0.02$ & $0.93$\\
+Fishes, matched chromosomes & 57 & $-0.11$ & $0.44$\\
+Mammals, matched chromosomes & 46 & $-0.03$ & $0.87$\\
+Bird body measurements & 9,535 & $0.06$ & $0.0005$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+No set of matched chromosomes rejects a constant ratio (Table~\ref{tab:data}). There is one caution. In Lepidoptera, dated branches do
+show a rising shared fraction, and this test missed it. With $89$ pairs it is less informative than real divergence times, which should
+be used when they are available. The bird-body data show a small, clear departure.
+
+\subsection*{Assumptions}
+Changes are normal, and parts have equal, independent variances. Chromosomes are correlated and unequal, so the chromosome tests were
+repeated with the degrees of freedom cut to $30\%$; the conclusions did not change. Measurement error inflates $s^2$ most in young pairs
+and imitates a rising shared fraction.
+
+\section{What is new}
+
+\begin{itemize}
+\item \emph{Known.} The formula for $m$, the fact that it never falls, and its form in several dimensions \cite{CFH}. The case $p=2$ is a
+Student $t$ law \cite{TKN}, studied in finance by Press and Dannenberg \cite{PD}.
+\item \emph{A short step from known results.} Theorem~\ref{thm:curves}, from the known formula and \cite{AM}. Polson and Scott
+\cite{PS} have a related criterion.
+\item \emph{Not found elsewhere.} The exact range $0\le p\le2$, and Proposition~\ref{prop:hidden}, which follows from standard facts on
+infinite divisibility \cite{Kelker}. The independence in Theorem~\ref{thm:test} is classical, and its use here was not found.
+\end{itemize}
+
+``Not found'' means that a finite search did not find it. Three related papers were not read \cite{FH1,FH2,Bryc}, and \cite{CFH} was
+read through an automatic account that garbled some formulas.
+
+\section*{Status and provenance}
+
+This paper has not been peer reviewed, and no person has checked the proofs. The mathematics, simulations and text were produced by
+Claude (Anthropic), an AI system, under the direction of the author. Two programs checked the results numerically: the first fitted
+mixtures to target curves, within $6\%$ for $p$ between $0.5$ and $2$ and missing by $85\%$ or more for $p=2.5$ and $3$, and the second
+rebuilt the mixing law by Laplace inversion. Scripts and tables are in \texttt{archive/06\_Reproducible\_Code} of
+\url{https://github.com/NoahPuckett-IO/Puckett_Biology}, and a short check is in \texttt{findings/08-Constant-Ratio-Laws/verify.py}.
+
+The content is that of the archived manuscript of 20 December 2026 and its companion file of proofs, brought together in one paper.
+
+\begin{thebibliography}{99}
+\bibitem{AM} D.~F. Andrews and C.~L. Mallows, Scale mixtures of normal distributions, \emph{J. Roy. Statist. Soc. Ser. B} 36 (1974), 99--102. \doi{10.1111/j.2517-6161.1974.tb00989.x}
+\bibitem{Bryc} W. Bryc, Remarks on properties of probability distributions determined by conditional moments, \emph{Probab. Theory Related Fields} 78 (1988), 51--62. \doi{10.1007/BF00718034}
+\bibitem{CFH} S. Cambanis, S.~B. Fotopoulos and L. He, On the conditional variance for scale mixtures of normal distributions, \emph{J. Multivariate Anal.} 74 (2000), 163--192. \doi{10.1006/jmva.1999.1888}
+\bibitem{FH1} S.~B. Fotopoulos and L. He, Error bounds for asymptotic expansion of the conditional variance of the scale mixtures of the multivariate normal distribution, \emph{Ann. Inst. Statist. Math.} 51 (1999), 731--747. \doi{10.1023/A:1004039431669}
+\bibitem{FH2} S.~B. Fotopoulos and L. He, The conditional variance for gamma mixtures of normal distributions, \emph{Statistics} 35 (2001), 319--330. \doi{10.1080/02331880108802739}
+\bibitem{Kelker} D. Kelker, Infinite divisibility and variance mixtures of the normal distribution, \emph{Ann. Math. Statist.} (1971). \doi{10.1214/aoms/1177693436}
+\bibitem{PS} N.~G. Polson and J.~G. Scott, Mixtures, envelopes and hierarchical duality, \emph{J. R. Stat. Soc. Ser. B} 78 (2015), 701--727. \doi{10.1111/rssb.12130}
+\bibitem{PD} Press and Dannenberg, Multiplicative Langevin process for volatilities produces observed Q-variance regularities, preprint (2026). \href{https://arxiv.org/abs/2606.00800}{arXiv:2606.00800}
+\bibitem{Saumard} A. Saumard, Weighted Poincar\'e inequalities, concentration inequalities and tail bounds related to Stein kernels in dimension one, \emph{Bernoulli} 25 (2019), 3978--4006. \doi{10.3150/19-BEJ1117}
+\bibitem{TKN} Takahashi, Kambe, Nakano et al., Probability density function of longitudinal velocity increment in homogeneous turbulence, \emph{J. Phys. Soc. Japan} 68 (1999), 86--96. \doi{10.1143/JPSJ.68.86}
+\end{thebibliography}
+\end{document}

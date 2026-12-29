@@ -1,0 +1,2 @@
+# Frozen plans are checked by SHA-256, so archived files keep their exact bytes.
+archive/** -text

@@ -1,0 +1,11 @@
+Source Biology_Findings(5).zip SHA256 877b84771878c7606b5d9321b08e27a7931062433ed2f28457214117350e467e
+All original entries preserved. New material by ChatGPT, 20 December 2026.
+Verified against the internal frozen mammal manifest (integrity only, not independent dating):
+Biology_Findings/08_Independent_Validation/FROZEN_PLAN_MAMMAL_ALIGNMENTS.md
+Biology_Findings/06_Reproducible_Code/150_mammal_nets_download.py
+Biology_Findings/06_Reproducible_Code/151_mammal_nets_test.py
+Biology_Findings/06_Reproducible_Code/132_nets_test.py
+Biology_Findings/06_Reproducible_Code/131_nets_download.py
+Biology_Findings/06_Reproducible_Code/124_core.py
+Biology_Findings/06_Reproducible_Code/50_shift.py
+Biology_Findings/06_Reproducible_Code/149_mammal_power.py

@@ -1,0 +1,16 @@
+"""53_profile.py -- EXPLORATORY. Shape of the shared positional pattern. Length-adjusted changes (within chromosome and species pair) are averaged in 8 position bins per chromosome; C[b,b'] = mean product of bin b on one chromosome and bin b' on ANOTHER, pooled over species pairs (each scaled to unit variance).
+If one genome-wide activity acts on one fixed landscape f, C = f f' (rank one). Compare the rank-one prediction learned on half of the chromosomes' pairs with the other half, against (i) no structure, (ii) an effect confined to the outermost bin."""
+import sys, importlib, regions as G, pandas as pd, numpy as np, warnings; warnings.filterwarnings("ignore"); S = importlib.import_module("50_shift"); X = importlib.import_module("52_shift_axes"); C6 = S.C6; rows = []; NB = 8; rng = np.random.default_rng(0)
+for g in sys.argv[1:] or ["lep", "fishes", "fishes_new", "birds", "birds_new", "mammals", "mammals_new"]:
+    W, p, ch = C6.load(g); W = W[W.notna().mean(axis=1) > .5]; T = S.TREES[g.replace("_new", "")](); pr = S.disjoint_pairs(T, list(W.index)); pos, L, K = S.layout(W, p); F = X.frame(W, pos, L, K, pr); F = F[F.groupby(["pair", "c"]).z.transform("size") >= 8].copy(); k = F.groupby(["pair", "c"]); F["z"] = F.z.clip(k.z.transform(lambda x: x.quantile(.05)), k.z.transform(lambda x: x.quantile(.95))); F["l"] = F.ll - k.ll.transform("mean"); F["e"] = F.z - k.z.transform("mean"); b = F.assign(n=F.e * F.l, d=F.l ** 2).groupby(["pair", "c"])[["n", "d"]].transform("sum"); F["e"] -= F.l * b.n / b.d; F["b"] = np.minimum((F.u * 2 * NB).astype(int), NB - 1); F["e"] /= F.groupby("pair").e.transform("std")
+    M = F.pivot_table(index=["pair", "c"], columns="b", values="e", aggfunc="mean").reindex(columns=range(NB)); A = M.notna().values.astype(float); Z = M.fillna(0).values; pid = M.index.get_level_values(0).values
+    def C(idx):
+        N = np.zeros((NB, NB)); D = np.zeros((NB, NB))
+        for q in np.unique(pid[idx]):
+            i = idx[pid[idx] == q]; s, a = Z[i].sum(0), A[i].sum(0); N += np.outer(s, s) - Z[i].T @ Z[i]; D += np.outer(a, a) - A[i].T @ A[i]
+        return N / np.maximum(D, 1)
+    full = C(np.arange(len(Z))); w, v = np.linalg.eigh(full); f = v[:, -1] * np.sqrt(max(w[-1], 0)); f *= np.sign(f[0]) if f[0] else 1; cv = []; print(g, "second pattern", np.round(v[:, -2] * np.sqrt(max(w[-2], 0)), 3))
+    for _ in range(100):
+        P = np.unique(pid); h = rng.permutation(P); tr = np.flatnonzero(np.isin(pid, h[: len(h) // 2])); te = np.flatnonzero(np.isin(pid, h[len(h) // 2:])); Ct, Ce = C(tr), C(te); w1, v1 = np.linalg.eigh(Ct); r1 = max(w1[-1], 0) * np.outer(v1[:, -1], v1[:, -1]); e1 = np.zeros((NB, NB)); e1[0, 0] = Ct[0, 0]; sse = lambda m: np.sum((Ce - m) ** 2); cv.append((sse(0 * Ct), sse(e1), sse(r1), sse(Ct)))
+    cv = np.mean(cv, 0); rows.append(dict(group=g, pairs=len(np.unique(pid)), eig1=w[-1], eig2=w[-2], eig_min=w[0], cv_none=1., cv_outermost=cv[1] / cv[0], cv_rank1=cv[2] / cv[0], cv_free=cv[3] / cv[0], **{f"f{i}": f[i] for i in range(NB)})); print(g, "f(end->centre)", np.round(f, 3), "| eig", np.round(w[::-1][:3], 4), "min %.4f" % w[0], "| held-out error vs none: outermost only %.2f, rank one %.2f, free %.2f" % tuple(cv[1:] / cv[0]), flush=True)
+pd.DataFrame(rows).to_csv(G.H + "/tables/shift_profile" + ("_all" if not sys.argv[1:] else "") + ".csv", index=False)

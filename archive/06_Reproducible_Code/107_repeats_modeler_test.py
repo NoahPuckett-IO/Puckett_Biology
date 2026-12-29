@@ -1,0 +1,2 @@
+"""107_repeats_modeler_test.py -- 105_repeats_test.py on the repeatModeler windows; writes tables/repeats_modeler_*.csv. Decides the question (FROZEN_PLAN_REPEATS_ADDENDUM.md)."""
+s = open("105_repeats_test.py").read().replace("inputs/repeats_windows.csv", "inputs/repeats_windows_modeler.csv").replace("tables/repeats_test.csv", "tables/repeats_modeler_test.csv").replace("tables/repeats_pairs.csv", "tables/repeats_modeler_pairs.csv"); exec(compile(s, "105 on repeatModeler", "exec"))

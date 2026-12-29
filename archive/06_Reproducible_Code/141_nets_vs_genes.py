@@ -1,0 +1,8 @@
+"""141_nets_vs_genes.py -- EXPLORATORY. For birds measured both ways, does the placement index from alignments to chicken (no genes) agree with the index from gene-to-gene regions (tables/trait_species.csv)? Species index from alignments: slope of window size (relative to the window mean over species) on closeness to the end, all chromosomes. Null: species labels permuted."""
+import importlib, numpy as np, pandas as pd; N2 = importlib.import_module("132_nets_test"); N = N2.N; rng = np.random.default_rng(9)
+D = pd.read_csv("tables/nets_species_windows.csv.gz"); D = D[D.code.isin(N.BIRDS)]; D["w"] = D.chrom + "_" + D.u.astype(str); W = D.pivot(index="code", columns="w", values="size"); W = W.loc[W.notna().mean(1) > .6, W.notna().mean() > .6]; Y = W.sub(W.mean(1), axis=0); Y = Y - Y.mean(); x = np.array([2 * abs(float(c.split("_")[1]) - .5) for c in W.columns])
+idx = pd.Series([np.polyfit(x[np.isfinite(y)], y[np.isfinite(y)], 1)[0] for y in Y.values], index=[N2.ALIAS.get(N.BIRDS[c], N.BIRDS[c]) for c in W.index])
+T = pd.read_csv("tables/trait_species.csv"); T = T[T.group.isin(["birds", "birds_new"])]; rows = []; sp = []
+for g, h in T.groupby("group"):
+    e = h.set_index("species").E; k = idx.index.intersection(e.index); a, b = idx[k].values, e[k].values; r = np.corrcoef(a, b)[0, 1]; nu = [np.corrcoef(rng.permutation(a), b)[0, 1] for _ in range(10000)]; sp.append(pd.DataFrame(dict(group=g, species=k, alignment_index=a, gene_index=b))); rows.append(dict(group=g, species=len(k), r=r, p=(1 + np.sum(np.array(nu) >= r)) / 10001))
+O = pd.DataFrame(rows); print(O.round(4).to_string()); O.to_csv("tables/nets_vs_genes.csv", index=False); pd.concat(sp).to_csv("tables/nets_vs_genes_species.csv", index=False)

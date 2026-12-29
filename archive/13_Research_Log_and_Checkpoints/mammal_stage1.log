@@ -1,0 +1,41 @@
+stage 1 start 2026-12-21T21:06:16Z
+skipped tracks: ['netAquChr2', 'netCriGriChoV2', 'netDanRer11', 'netEnhLutNer1', 'netGalGal6', 'netGalVar1', 'netHprcHs1', 'netMelGal5', 'netMonDom5', 'netPetMar3', 'netTarSyr2', 'netThaSir1', 'netXenLae2', 'netXenTro10']
+       role        a         b       time
+0      test  PanPan3   PanTro6   1.628654
+1      test  MacFas5  RheMac10   2.740648
+2      test  NasLar1   RhiRox1   6.221322
+3      test  GorGor6   PonAbe3   9.161255
+4      test  ChlSab2   PapAnu4   9.589977
+5      test  CalJac4   SaiBol1  14.220780
+6      test  BosTau9   OviAri4  14.526664
+7      test  FelCat9   NeoSch1  42.993245
+8      test  MicMur2   OtoGar3  47.479648
+9      test  EquCab3  SusScr11  56.368616
+10     test  ManPen1   NomLeu3  82.312507
+0   control  CanFam4   CanFam6   0.000000
+1   control     Mm10      Mm39   0.000000
+2   control      Rn6       Rn7   0.000000
+21:07:18 BosTau9  60
+21:08:18 CalJac4  60
+21:09:18 ChlSab2  60
+21:10:18 EquCab3  60
+21:11:18 FelCat9  60
+21:12:18 GorGor6  60
+21:13:18 MacFas5  60
+21:14:18 ManPen1  60
+21:15:18 MicMur2  60
+21:16:19 NasLar1  60
+21:17:19 NeoSch1  60
+21:18:19 NomLeu3  60
+21:19:19 OtoGar3  60
+21:20:19 OviAri4  60
+21:21:19 PanPan3  60
+21:22:19 PanTro6  60
+21:23:19 PapAnu4  60
+21:24:19 PonAbe3  60
+21:25:19 RheMac10  60
+21:26:19 RhiRox1  60
+21:27:19 SaiBol1  60
+21:28:19 SusScr11  60
+ALL DONE, stage 1
+stage 1 end 2026-12-21T21:28:19Z

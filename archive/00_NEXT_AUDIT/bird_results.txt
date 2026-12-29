@@ -1,0 +1,30 @@
+Full, remove three highest within each draw, median
+Observed [0.0493392  0.01277343 0.02118247] P [0.00500995 0.00907991 0.00428996]
+Positive pair scores 15 of 26 top three share of signed sum 0.7709817833048951
+Leave one out range [0.03580757 0.05396995]
+Exact five-window complete comparisons 400 of 416
+Matched chromosomes. Equal pair weights. Pair bootstrap percentile intervals, unadjusted.
+low 0.0077 [-0.03     0.05246] positive 6
+high 0.0722 [0.02287 0.1249 ] positive 16
+mid -0.00431 [-0.03569  0.03745] positive 7
+both 0.0374 [-0.00271  0.08416] positive 13
+asymmetry 0.04558 [0.0034  0.09436] positive 12
+cross 0.02206 [-0.01226  0.06221] positive 14
+high_minus_low 0.0645 [0.00371 0.12414] positive 17
+both_minus_mid 0.04171 [0.0103 0.075 ] positive 18
+Three largest contributions to W2             a        b     score      high       low
+pair                                                
+19    MerNub1  PicPub1  0.387630  0.416642  0.244656
+5     AmaVit1  AraMac1  0.302372  0.132916  0.314450
+6     CotJap2  MelGal5  0.299028  0.097552  0.206514
+High end after excluding W2 top 3 (descriptive) 0.05348462976468103
+Controls: descriptive W2 loss and net, plus high and low end loss
+26 CanFam4 CanFam6 [-0.0138  0.0793 -0.0355 -0.0962]
+27 Mm10 Mm39 [-0.0744  0.4251 -0.0035 -0.0984]
+28 Rn6 Rn7 [-0.0894 -0.0868 -0.0498 -0.0522]
+Omit pairs containing zebra finch or Anna hummingbird 24 0.04447479445459173 0.012259877401225987
+net-length control weighted numerator CanFam4 12 0.9512553123765298
+net-length control weighted numerator Mm10 11 4.676456418757752
+net-length control weighted numerator Rn6 11 -0.9553046805662515
+Constant-share constructed slopes RMS vs actual raw 0.18385280474811655 0.3904233552822433
+Subtract constructed log ratios, clip and rescore 0.03597204529355541 nominal P 0.026389736102638974

@@ -1,0 +1,7 @@
+"""93b_slim_ensembl.py LIST -- makes the small copy of the Ensembl tables kept in the archive: genes without a name are dropped (no script uses them) and Ensembl gene IDs are replaced by running numbers, the same in the coordinate and GC tables. Analyses give identical results. Output: inputs/ensembl.tar.xz."""
+import sys, os, shutil, subprocess, pandas as pd; D = "/tmp/slim/inputs"; shutil.rmtree("/tmp/slim", ignore_errors=True); [os.makedirs(f"{D}/{x}") for x in ("ensembl", "ensembl_gc")]; shutil.copy("inputs/ensembl/datasets.json", D + "/ensembl/")
+for f in open(sys.argv[1]).read().split():
+    if not f.startswith("inputs/ensembl/") or f.endswith("json"): continue
+    k = os.path.basename(f).replace("_gene_ensembl.tsv", ""); g = pd.read_csv(f, sep="\t", dtype=str); g = g[g.external_gene_name.notna()]; n = {x: str(i) for i, x in enumerate(pd.unique(g.ensembl_gene_id))}; g.assign(ensembl_gene_id=g.ensembl_gene_id.map(n)).to_csv(f"{D}/ensembl/{k}_gene_ensembl.tsv", sep="\t", index=False); c = f"inputs/ensembl_gc/{k}.tsv"
+    if os.path.exists(c): q = pd.read_csv(c, sep="\t", dtype=str); q = q[q.ensembl_gene_id.isin(n)]; q.assign(ensembl_gene_id=q.ensembl_gene_id.map(n)).to_csv(f"{D}/ensembl_gc/{k}.tsv", sep="\t", index=False)
+subprocess.run("cd /tmp/slim/inputs && tar cf - ensembl ensembl_gc | xz -T2 -6 > slim.tar.xz", shell=True, check=True); shutil.move(D + "/slim.tar.xz", "inputs/ensembl.tar.xz"); print(os.path.getsize("inputs/ensembl.tar.xz") / 1e6, "MB")

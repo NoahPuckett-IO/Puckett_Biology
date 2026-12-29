@@ -1,0 +1,7 @@
+test,gc_low_end,gc_quarter,gc_centre,gc_three_quarter,gc_high_end,high_minus_centre_positive,low_minus_centre_positive,chromosomes,median_genes,r,p_two_sided,before,after,p_after,after_random_covariate_mean,after_random_covariate_5,rank_of_after_among_random
+"(a) window GC, +/-0.5 Mb",49.63195092087311,43.22706802353349,43.133595728706496,43.72581266181412,51.913759539143626,13.0,12.0,16.0,16.5,,,,,,,,
+"(a) window GC, +/-1 Mb",49.54183276027851,44.19295712804528,44.31080128866799,45.28038015287731,52.00072649897349,13.0,9.0,16.0,30.5,,,,,,,,
+(b) oriented mean loss shift per chromosome against GC shift,,,,,,,,16.0,,-0.43337465583364626,0.0943905609439056,,,,,,
+(b) oriented high-end loss contrast per chromosome against high-end GC excess,,,,,,,,16.0,,-0.2427468509324146,0.36336366363363665,,,,,,
+(c) W2 loss shift: GC shift regressed out per pair,,,,,,,,,,,,0.04933919732846878,0.17357266739241398,0.00024993751562109475,0.11831077369802609,0.0692940746916514,0.958
+(d) high-end loss contrast: GC shift regressed out per pair,,,,,,,,,,,,0.0716512134951229,0.16015883940659173,0.00024993751562109475,0.1362692519969948,0.07673151540817377,0.751

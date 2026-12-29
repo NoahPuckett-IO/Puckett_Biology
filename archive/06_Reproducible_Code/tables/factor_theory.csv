@@ -1,0 +1,13 @@
+item,value,expected,p
+birds loss: coordination (estimates mean rho),0.0493391973284687,,
+Sheppard: predicted direction agreement,0.5157115332668755,,
+observed direction agreement,0.5195512820512821,,
+P(all 16 chromosomes same sign) at rho = 0.049,0.00042654030230824885,,
+P(all 16 chromosomes same sign) at rho = 0.100,0.00195857295209114,,
+P(all 16 chromosomes same sign) at rho = 0.200,0.011250944481112277,,
+P(all 16 chromosomes same sign) at rho = 0.400,0.06707877925202937,,
+expected unanimous pairs among 26 at fitted rho,0.01109004786001447,,
+majority count 11-16 of 16: observed / expected (constant rho),9.0,8.07454995485426,0.6948851768834989
+"majority count 11-16 of 16: observed / expected (rho varies, beta with concentration 2)",9.0,7.124433264296002,0.4095440456426689
+"dense maps: total variance keeps falling with the gap (first, last)",0.6015471224029734,0.38253353331837,
+"dense maps: no plateau within 15 regions, so the limit is not identifiable; lower bound = share at the largest gap",0.529069203663198,,

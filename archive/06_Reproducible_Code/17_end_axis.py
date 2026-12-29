@@ -1,0 +1,10 @@
+"""17_end_axis.py -- EXPLORATORY: when a genome grows, do its chromosome ends grow more than its middles? Species score = mean relative size of end regions minus middle regions; phylogenetic regression on species size."""
+import sys; sys.argv = ["x"]; import regions as G, pandas as pd, numpy as np, warnings; warnings.filterwarnings("ignore"); exec(open(G.H + "/08_axes.py").read().split("for g, k in (")[0]); rows = []
+TR = dict(lep=G.lep_tree, fishes=lambda: G.simple_tree("fish_tree.tre"), birds=lambda: G.simple_tree("bird_tree.tre"), mammals=G.mammal_tree)
+for g, k in (("lep", 4), ("fishes", 1), ("fishes_new", 1), ("birds", 1), ("birds_new", 1), ("mammals", 1), ("mammals_new", 1)):
+    W, p, ch = C6.load(g); T = TR[g.replace("_new", "")](); W = W[(W.notna().mean(axis=1) > .5) & W.index.isin(T.ix)]; X = G.blocks(W, ch, k) if k > 1 else W; X = X.loc[:, X.notna().sum() >= min(30, .5 * len(X))]; z = covs(g, k).reindex(X.columns); e = (z.pos < .15).values; S, R, c = G.relative(X); A0 = R.add(S, axis=0); mid = np.flatnonzero(~e); rg = np.random.default_rng(3).permutation(mid); S = A0.iloc[:, rg[::2]].mean(1); y = A0.loc[:, e].mean(1).values - A0.iloc[:, rg[1::2]].mean(1).values;   # genome growth and the ends-minus-middles score use different regions
+    V = T.vcv(list(X.index)); V = V / np.diag(V).mean(); best = None
+    for lam in (0, .25, .5, .75, 1.):
+        C = lam * V + (1 - lam) * np.diag(np.diag(V)) + 1e-3 * np.eye(len(V)); P = np.linalg.inv(C); Z = np.c_[np.ones(len(y)), S.values]; A = np.linalg.inv(Z.T @ P @ Z); b = A @ Z.T @ P @ y; r = y - Z @ b; s2 = r @ P @ r / (len(y) - 2); L = -.5 * (len(y) * np.log(s2) + np.linalg.slogdet(C)[1]); best = max(best or (-1e99,), (L, b[1], np.sqrt(s2 * A[1, 1]), lam))
+    rows.append(dict(group=g, species=len(y), slope=best[1], lo=best[1] - 1.96 * best[2], hi=best[1] + 1.96 * best[2], lam=best[3], sd_score=y.std())); print({a: (round(float(b), 3) if not isinstance(b, str) else b) for a, b in rows[-1].items()}, flush=True)
+pd.DataFrame(rows).to_csv(G.H + "/tables/end_axis_vs_size.csv", index=False)

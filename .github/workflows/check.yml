@@ -1,0 +1,26 @@
+name: Check numbers and hashes
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Quoted numbers against stored tables, and hashes of the frozen plans
+        run: python3 tools/check_numbers.py
+      - name: Recompute the main results
+        run: |
+          set -e
+          for f in findings/*/verify.py attempted/*/verify.py; do
+            echo "::group::$f"
+            python3 "$f"
+            echo "::endgroup::"
+          done
+      - name: Second program, from raw gene positions
+        run: sh findings/01-Shared-Shift/recheck.sh

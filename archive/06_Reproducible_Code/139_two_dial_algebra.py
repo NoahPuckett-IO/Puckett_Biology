@@ -1,0 +1,6 @@
+"""139_two_dial_algebra.py -- check by simulation of the two formulas of the two-dial theory (FRAMEWORK.md): share of the placement variance explained by size, and its limit when gain balances loss."""
+import numpy as np, pandas as pd; rng = np.random.default_rng(0); rows = []
+def theory(a, b, sg, sl, r): cov = a * sg ** 2 + b * sl ** 2 - (a + b) * r * sg * sl; vs = sg ** 2 + sl ** 2 - 2 * r * sg * sl; vp = a * a * sg ** 2 + b * b * sl ** 2 - 2 * a * b * r * sg * sl; return cov / vs, cov * cov / (vs * vp), 1 - (a - b) ** 2 * sg ** 2 * sl ** 2 * (1 - r * r) / (vs * vp)
+for a, b, sg, sl, r in ((.1, .8, 1, 1, 0.), (.1, .8, 1, 1, .9), (.1, .8, 1, 1, .99), (.1, .8, 1, .2, .5), (.1, .8, .2, 1, .5), (.5, .5, 1, 1, .5), (-.4, .6, 1, 1, .7)):
+    G = rng.multivariate_normal([0, 0], [[sg ** 2, r * sg * sl], [r * sg * sl, sl ** 2]], 400000); S = G[:, 0] - G[:, 1]; P = a * G[:, 0] - b * G[:, 1]; th = theory(a, b, sg, sl, r); rows.append(dict(a=a, b=b, sd_gain=sg, sd_loss=sl, correlation=r, slope=th[0], slope_sim=np.polyfit(S, P, 1)[0], r2=th[1], r2_second_form=th[2], r2_sim=np.corrcoef(S, P)[0, 1] ** 2))
+d = pd.DataFrame(rows); print(d.round(3).to_string()); d.to_csv("tables/two_dial_algebra.csv", index=False)

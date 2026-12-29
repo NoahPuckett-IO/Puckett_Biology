@@ -1,0 +1,16 @@
+Holm and duplicate-draw tests passed
+M2b n 12 contrast 0.004140190679469779 percentiles [-0.04191913  0.04509567] one-sided bootstrap tail 0.4150292485375731
+M6 n 12 contrast -0.08448172742800998 percentiles [-0.18349039  0.00201663] one-sided bootstrap tail 0.9713514324283786
+Shared test and control assembly codes (possible by design) []
+controls M1 and M2a usable counts [3, 3]
+test M1 and M2a usable counts [12, 12]
+Shared test and control assembly codes (possible by design) []
+controls M1 and M2a usable counts [3, 3]
+test M1 and M2a usable counts [12, 12]
+Holm adjusted {'M1 loss': np.float64(0.04), 'M2a terminal loss contrast': np.float64(0.003), 'M4 inheritance across chromosome halves': np.float64(0.04)}
+M2b n 12 contrast 0.004140190679469784 percentiles [-0.04191913  0.04509567] one-sided bootstrap tail 0.4150292485375731
+M6 n 12 contrast -0.08448172742800994 percentiles [-0.18349039  0.00201663] one-sided bootstrap tail 0.9713514324283786
+Shared test and control assembly codes (possible by design) []
+controls M1 and M2a usable counts [3, 3]
+test M1 and M2a usable counts [12, 12]
+Synthetic only. No mammal measurements read. Failed-control check passed.
